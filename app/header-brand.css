@@ -1,0 +1,49 @@
+/* Project BAYKUSH: supplied emblem and wordmark, optimized for header display. */
+.site-header .header-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
+  align-items: center;
+  gap: 24px;
+  min-height: 88px;
+  padding-block: 4px;
+}
+.site-header .baykush-brand {
+  display: grid;
+  grid-template-columns: minmax(96px, 240px) minmax(0, 1fr);
+  align-items: center;
+  justify-items: center;
+  gap: 20px;
+  min-width: 0;
+  width: 100%;
+}
+.baykush-brand .baykush-emblem {
+  display: block;
+  width: 84px;
+  height: auto;
+  max-width: 100%;
+  object-fit: contain;
+}
+.baykush-brand .baykush-wordmark {
+  display: block;
+  width: min(100%, 400px);
+  height: auto;
+  object-fit: contain;
+}
+.site-header .header-inner > nav {
+  justify-content: flex-end;
+  align-items: center;
+}
+@media (max-width: 1050px) and (min-width: 901px) {
+  .site-header .baykush-brand { grid-template-columns: 112px minmax(0, 1fr); }
+}
+@media (max-width: 900px) {
+  .site-header .header-inner { grid-template-columns: minmax(0, 1fr); gap: 12px; padding-block: 12px; }
+  .site-header .baykush-brand { grid-template-columns: 84px minmax(0, 1fr); gap: 16px; }
+  .site-header .header-inner > nav { justify-content: center; }
+}
+@media (max-width: 560px) {
+  .site-header .baykush-brand { grid-template-columns: 60px minmax(0, 1fr); gap: 12px; }
+  .baykush-brand .baykush-emblem { width: 60px; }
+  .baykush-brand .baykush-wordmark { width: min(100%, 260px); }
+  .site-header .header-inner > nav { gap: 15px; font-size: 12px; }
+}

@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import Link from "next/link";
 import Image from "next/image";
 import "./globals.css";
+import "./header-brand.css";
 
 export const metadata: Metadata = {
   title: { default: "Project BAYKUSH | Intelligence Research", template: "%s | Project BAYKUSH" },
@@ -16,9 +17,9 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <a className="skip-link" href="#main-content">Skip to content</a>
         <header className="site-header">
           <div className="header-inner">
-            <Link className="brand" href="/" aria-label="Project BAYKUSH home">
-              <Image src="/favicon.svg" width={48} height={48} alt="" priority />
-              <span className="brand-text"><span className="brand-word">BAYKUSH</span><span className="brand-subtitle">INTELLIGENCE RESEARCH PROJECT</span></span>
+            <Link className="brand baykush-brand" href="/" aria-label="Project BAYKUSH home">
+              <Image className="baykush-emblem" src="/branding/BAYKUSH_Emblem_Transparent.png" width={160} height={145} alt="" priority unoptimized />
+              <Image className="baykush-wordmark" src="/branding/BAYKUSH_Wordmark_Transparent.png" width={420} height={75} alt="BAYKUSH" priority unoptimized />
             </Link>
             <nav aria-label="Primary navigation">
               <Link href="/#systems">Ecosystem</Link>
