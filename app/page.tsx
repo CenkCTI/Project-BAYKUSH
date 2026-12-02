@@ -5,9 +5,11 @@ export default function Home() {
   return (
     <main className="site-main">
       <section className="intro" aria-labelledby="mission-title">
-        <p className="eyebrow">INDEPENDENT INTELLIGENCE RESEARCH &amp; DEVELOPMENT</p>
-        <h1 id="mission-title">From information<br />to <em>understanding.</em></h1>
-        <p className="intro-copy">Project BAYKUSH explores cyber intelligence at technical, tactical, operational and strategic levels, connects cyber developments to geopolitical context, and develops tools to support informed decisions.</p>
+        <h1 id="mission-title">Where Sight Ends,<br /> <em>Insight Begins.</em></h1>
+        <p className="intro-copy">BAYKUSH is an independent intelligence research and development project focused on understanding cyberspace within its technical, tactical, operational, strategic, and geopolitical dimensions.</p>
+        <p className="intro-copy">Its mission is to reduce the cognitive burden on analysts, transform complex information into meaningful intelligence, and strengthen analytical reasoning.</p>
+        <p className="intro-copy">Through an integrated ecosystem of intelligence collection, analysis, collaboration, and decision-support systems, BAYKUSH aims to bridge the gap between observation and strategic action.</p>
+        <p className="intro-copy">The ultimate objective is not merely to observe events, but to understand the forces shaping them and anticipate their potential consequences.</p>
       </section>
       <section id="systems" aria-labelledby="systems-title">
         <div className="section-heading"><h2 id="systems-title">Intelligence ecosystem</h2><span>01 — 05 / SYSTEMS</span></div>
