@@ -88,3 +88,13 @@ h1 em { color: var(--gold); font-style: normal; }
   .mission-panel, .detail-panel { padding: 20px; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } .system-card { transition: none; } .system-card:hover { transform: none; } }
+
+/* Homepage research epigraph, not a commercial slogan. */
+.intro .research-title { font-size: 13px; font-weight: 600; letter-spacing: .12em; line-height: 1.6; margin: 0 0 20px; }
+.research-quote { max-width: 930px; margin: 0 0 30px; border-left: 3px solid var(--gold); padding-left: clamp(16px, 3vw, 28px); }
+.research-quote blockquote { margin: 0; }
+.research-quote blockquote p { margin: 0; color: var(--ivory); font-size: clamp(25px, 3.8vw, 43px); line-height: 1.27; font-weight: 500; letter-spacing: -.025em; }
+.research-quote blockquote em { color: var(--gold); font-style: normal; }
+.research-quote figcaption { display: grid; gap: 4px; margin-top: 20px; color: var(--muted); font-size: 13px; line-height: 1.5; }
+.research-quote figcaption strong { color: var(--ivory); font-size: 15px; font-weight: 600; }
+.research-quote figcaption a { width: fit-content; color: var(--gold); font-size: 12px; text-decoration: underline; text-underline-offset: 3px; }
