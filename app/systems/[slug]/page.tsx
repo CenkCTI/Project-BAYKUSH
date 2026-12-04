@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { modules } from "../../modules";
 import CitemDetail from "./citem-detail";
+import IntelNodeDetail from "./intel-node-detail";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -24,11 +25,11 @@ export default async function SystemPage({ params }: Props) {
       <Link className="back-link" href="/#systems">← Back to ecosystem</Link>
       <section className="detail-hero">
         <p className="eyebrow">SYSTEM {module.number} / {module.label}</p>
-        <h1>{module.name}{slug === "rasat" && <em> / Reports</em>}</h1>
+        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : module.name}{slug === "rasat" && <em> / Reports</em>}</h1>
         <span className="status" data-planned={module.status === "PLANNED"}>{module.status}</span>
-        {slug !== "citem" && <p className="detail-lead">{module.purpose}</p>}
+        {slug !== "citem" && slug !== "intel-node" && <p className="detail-lead">{module.purpose}</p>}
       </section>
-      {slug === "citem" ? <CitemDetail /> : <>
+      {slug === "citem" ? <CitemDetail /> : slug === "intel-node" ? <IntelNodeDetail /> : <>
       <div className="detail-grid">
         <section className="detail-panel">
           <p className="eyebrow">CURRENT SCOPE</p>
