@@ -1,0 +1,35 @@
+.content { display: grid; gap: 24px; padding-top: 24px; }
+.content h2 { font-size: clamp(22px, 3vw, 32px); line-height: 1.2; margin: 0 0 14px; font-weight: 600; }
+.content h3 { font-size: 15px; color: var(--ivory); margin: 20px 0 10px; }
+.content p, .content li { font-size: 15px; line-height: 1.75; color: var(--muted); overflow-wrap: anywhere; }
+.content p { margin: 0 0 15px; }
+.content p:last-child { margin-bottom: 0; }
+.content section { scroll-margin-top: 20px; min-width: 0; }
+.overview { max-width: 100%; }
+.overview > p { max-width: 900px; }
+.contents { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 18px; padding: 18px; border-block: 1px solid var(--line); }
+.contents > span { flex-basis: 100%; }
+.contents a { font-size: 13px; color: var(--muted); }
+.contents a:hover { color: var(--gold); }
+.feature, .philosophy, .info, .explore { border: 1px solid var(--line); background: var(--surface-alt); padding: clamp(16px, 3vw, 30px); }
+.feature { border-left: 3px solid var(--gold); background: linear-gradient(120deg, var(--surface), var(--surface-alt) 70%); }
+.heading { border-bottom: 1px solid var(--line); padding-bottom: 12px; margin-bottom: 20px; }
+.heading h2 { margin-top: 8px; }
+.content .tagline { color: var(--gold); font-weight: 550; }
+.featureBody { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); align-items: start; gap: 28px; }
+.copy { min-width: 0; }
+.copy ul { padding-inline-start: 20px; margin: 0 0 18px; }
+.copy li { margin-bottom: 5px; }
+.copy li::marker { color: var(--gold); }
+.copy strong { color: var(--ivory); }
+.gallery { display: grid; gap: 14px; min-width: 0; }
+.screenshot { margin: 0; border: 1px dashed var(--line); background: var(--background); min-width: 0; }
+.overview .screenshot { margin-top: 24px; }
+.placeholder { min-height: 100px; aspect-ratio: 16 / 9; max-height: 340px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 12px; padding: 16px; color: var(--muted); font-size: 13px; text-align: center; }
+.placeholder svg { color: var(--gold); }
+.screenshot figcaption { padding: 10px 12px; border-top: 1px solid var(--line); font-size: 12px; color: var(--muted); }
+.philosophy { border-top: 3px solid var(--red-line); }
+.links { display: flex; flex-wrap: wrap; gap: 12px; }
+.links a { margin-top: 0; }
+.content .motto { border-top: 1px solid var(--line); padding-top: 24px; margin-top: 28px; text-align: center; color: var(--gold); font-size: clamp(20px, 3vw, 32px); font-weight: 550; }
+@media (max-width: 760px) { .featureBody { grid-template-columns: minmax(0, 1fr); gap: 12px; } .contents { padding: 12px 0; } }

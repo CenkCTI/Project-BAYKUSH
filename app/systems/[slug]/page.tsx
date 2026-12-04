@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { modules } from "../../modules";
+import CitemDetail from "./citem-detail";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -25,8 +26,9 @@ export default async function SystemPage({ params }: Props) {
         <p className="eyebrow">SYSTEM {module.number} / {module.label}</p>
         <h1>{module.name}{slug === "rasat" && <em> / Reports</em>}</h1>
         <span className="status" data-planned={module.status === "PLANNED"}>{module.status}</span>
-        <p className="detail-lead">{module.purpose}</p>
+        {slug !== "citem" && <p className="detail-lead">{module.purpose}</p>}
       </section>
+      {slug === "citem" ? <CitemDetail /> : <>
       <div className="detail-grid">
         <section className="detail-panel">
           <p className="eyebrow">CURRENT SCOPE</p>
@@ -44,6 +46,7 @@ export default async function SystemPage({ params }: Props) {
         </section>
       </div>
       {module.repository && <a className="repo-link" href={module.repository}>Explore source repository ↗</a>}
+      </>}
       <nav className="detail-nav" aria-label="Other systems">
         {modules.filter((entry) => entry.slug !== slug).map((entry) => <Link key={entry.slug} href={"/systems/" + entry.slug}>{entry.name} ↗</Link>)}
       </nav>

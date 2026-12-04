@@ -6,7 +6,7 @@ export type Module = {
 
 export const modules: Module[] = [
   {
-    slug: "citem", number: "01", name: "CİTEM", label: "CYBER THREAT INTELLIGENCE",
+    slug: "citem", number: "01", name: "CİTEM", label: "CYBER INTELLIGENCE, THREAT EVALUATION & MONITORING",
     description: "Evidence-led investigation, technical threat monitoring and structured intelligence production.",
     status: "IN DEVELOPMENT",
     purpose: "CİTEM is designed to reduce cognitive load and help analysts transform fragmented cyber information into traceable technical, tactical and operational intelligence.",
