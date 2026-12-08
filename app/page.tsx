@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { modules } from "./modules";
 
@@ -10,10 +11,13 @@ export default function Home() {
           <blockquote cite="https://atam.gov.tr/yasam-gorusu/">
             <p>“Everything that lives leaves traces. <em>If we are intelligent enough to interpret them, those traces become meaningful.”</em></p>
           </blockquote>
-          <figcaption>
-            <strong>Mustafa Kemal Atatürk</strong>
-            <span>1937 · English translation</span>
-            <a href="https://atam.gov.tr/yasam-gorusu/">Source: Atatürk Research Center ↗</a>
+          <figcaption className="research-attribution">
+            <Image className="research-portrait" src="/branding/ataturk-portrait.webp" alt="" width={120} height={166} unoptimized />
+            <div className="research-attribution-text">
+              <strong>Gazi Mustafa Kemal Atatürk</strong>
+              <span>1937 · English translation</span>
+              <a href="https://atam.gov.tr/yasam-gorusu/">Source: Atatürk Research Center ↗</a>
+            </div>
           </figcaption>
         </figure>
         <p className="intro-copy">BAYKUSH is an independent intelligence research and development project focused on understanding cyberspace within its technical, tactical, operational, strategic, and geopolitical dimensions.</p>
