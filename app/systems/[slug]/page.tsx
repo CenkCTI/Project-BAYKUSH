@@ -40,8 +40,8 @@ export default async function SystemPage({ params }: Props) {
           <p>This report examines a phishing campaign exploiting the context of a genuine Microsoft 365 outage. The likely objective was credential theft; successful theft, account compromise and actor identity remain unconfirmed.</p>
           <p>Includes technical analysis, 16 unverified indicators, MITRE ATT&amp;CK mappings, detection opportunities, incident response recommendations and intelligence gaps.</p>
           <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            <a className="repo-link" href="https://github.com/CenkCTI/Project-BAYKUSH/blob/main/RASAT-publishes/BAYKUSH-INT-001-v7-EN.pdf" target="_blank" rel="noopener noreferrer">View report (PDF) ↗</a>
-            <a className="repo-link" href="https://raw.githubusercontent.com/CenkCTI/Project-BAYKUSH/main/RASAT-publishes/BAYKUSH-INT-001-v7-EN.pdf" target="_blank" rel="noopener noreferrer">Download PDF ↗</a>
+            <Link className="repo-link" href="/systems/rasat/reports/baykush-int-001">View report (PDF) ↗</Link>
+            <a className="repo-link" href="/reports/BAYKUSH-INT-001-v7-EN.pdf" download>Download PDF ↓</a>
           </div>
         </article>
       </section>
