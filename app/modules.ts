@@ -42,8 +42,8 @@ export const modules: Module[] = [
   {
     slug: "rasat", number: "05", name: "RASAT", label: "REPORTS & RESEARCH",
     description: "Research papers, intelligence briefs and evidence-based assessments.",
-    status: "PUBLICATION AREA",
-    purpose: "RASAT is the planned public research and publication space of Project BAYKUSH. It is intended to make analytical work accessible, transparent and useful to readers.",
+    status: "PUBLICATIONS",
+    purpose: "RASAT is the public research and publication space of Project BAYKUSH, making analytical work accessible, transparent and useful to readers.",
     capabilities: [],
     roadmap: ["Technical and tactical cyber threat briefs", "Operational threat and campaign assessments", "Strategic and geopolitical research", "Source citations, confidence and limitations in each publication"],
   },
