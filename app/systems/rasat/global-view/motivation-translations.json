@@ -1,0 +1,254 @@
+{
+  "Finansal kazanç": {
+    "en": "Financial gain",
+    "pl": "Zysk finansowy"
+  },
+  "Zararlı yazılım dağıtımı": {
+    "en": "Malware distribution",
+    "pl": "Dystrybucja złośliwego oprogramowania"
+  },
+  "Muhalif hacktivizm": {
+    "en": "Opposition hacktivism",
+    "pl": "Haktywizm opozycyjny"
+  },
+  "Lukaşenko yönetimine karşı siyasi faaliyet": {
+    "en": "Political action against Lukashenko's government",
+    "pl": "Działania polityczne przeciw rządom Łukaszenki"
+  },
+  "Ukrayna dayanışması": {
+    "en": "Solidarity with Ukraine",
+    "pl": "Solidarność z Ukrainą"
+  },
+  "Diplomatik casusluk": {
+    "en": "Diplomatic espionage",
+    "pl": "Szpiegostwo dyplomatyczne"
+  },
+  "Stratejik bilgi toplama": {
+    "en": "Strategic information gathering",
+    "pl": "Pozyskiwanie informacji strategicznych"
+  },
+  "Siber casusluk": {
+    "en": "Cyber espionage",
+    "pl": "Cyberszpiegostwo"
+  },
+  "Siyasi ve askerî istihbarat": {
+    "en": "Political and military intelligence",
+    "pl": "Wywiad polityczny i wojskowy"
+  },
+  "Etki operasyonları": {
+    "en": "Influence operations",
+    "pl": "Operacje wpływu"
+  },
+  "Siyasi ve askerî casusluk": {
+    "en": "Political and military espionage",
+    "pl": "Szpiegostwo polityczne i wojskowe"
+  },
+  "Stratejik istihbarat toplama": {
+    "en": "Strategic intelligence collection",
+    "pl": "Pozyskiwanie wywiadu strategicznego"
+  },
+  "Dezenformasyonla mücadele": {
+    "en": "Countering disinformation",
+    "pl": "Przeciwdziałanie dezinformacji"
+  },
+  "Sivil aktivizm": {
+    "en": "Civil activism",
+    "pl": "Aktywizm obywatelski"
+  },
+  "Ulusal güvenlik": {
+    "en": "National security",
+    "pl": "Bezpieczeństwo narodowe"
+  },
+  "Askerî savunma": {
+    "en": "Military defense",
+    "pl": "Obrona wojskowa"
+  },
+  "İnternet özgürlüğü": {
+    "en": "Internet freedom",
+    "pl": "Wolność internetu"
+  },
+  "Sansür karşıtlığı": {
+    "en": "Opposition to censorship",
+    "pl": "Sprzeciw wobec cenzury"
+  },
+  "Siyasi aktivizm": {
+    "en": "Political activism",
+    "pl": "Aktywizm polityczny"
+  },
+  "Askerî istihbarat": {
+    "en": "Military intelligence",
+    "pl": "Wywiad wojskowy"
+  },
+  "Siber savunma": {
+    "en": "Cyber defense",
+    "pl": "Cyberobrona"
+  },
+  "Toplumsal dayanıklılık": {
+    "en": "Societal resilience",
+    "pl": "Odporność społeczna"
+  },
+  "Dış istihbarat": {
+    "en": "Foreign intelligence",
+    "pl": "Wywiad zagraniczny"
+  },
+  "Reklam dolandırıcılığı": {
+    "en": "Advertising fraud",
+    "pl": "Oszustwa reklamowe"
+  },
+  "Siyasi protesto": {
+    "en": "Political protest",
+    "pl": "Protest polityczny"
+  },
+  "Aşırı sağ karşıtlığı": {
+    "en": "Opposition to the far right",
+    "pl": "Sprzeciw wobec skrajnej prawicy"
+  },
+  "İstihbarat toplama": {
+    "en": "Intelligence collection",
+    "pl": "Pozyskiwanie informacji wywiadowczych"
+  },
+  "Teknik gözetim": {
+    "en": "Technical surveillance",
+    "pl": "Nadzór techniczny"
+  },
+  "Teknolojik savunma": {
+    "en": "Technological defense",
+    "pl": "Obrona technologiczna"
+  },
+  "İddia edilen finansal kazanç": {
+    "en": "Alleged financial gain",
+    "pl": "Zarzucany zysk finansowy"
+  },
+  "Ticari gelir": {
+    "en": "Commercial revenue",
+    "pl": "Przychody komercyjne"
+  },
+  "Rusya bağlantılı operasyonlara altyapı desteği": {
+    "en": "Infrastructure support for Russia-linked operations",
+    "pl": "Wsparcie infrastrukturalne operacji powiązanych z Rosją"
+  },
+  "Ukrayna ile siyasi dayanışma": {
+    "en": "Political solidarity with Ukraine",
+    "pl": "Solidarność polityczna z Ukrainą"
+  },
+  "Savaş karşıtlığı": {
+    "en": "Opposition to war",
+    "pl": "Sprzeciw wobec wojny"
+  },
+  "Bilgi operasyonları": {
+    "en": "Information operations",
+    "pl": "Operacje informacyjne"
+  },
+  "Ulusal savunma": {
+    "en": "National defense",
+    "pl": "Obrona narodowa"
+  },
+  "Siber caydırıcılık": {
+    "en": "Cyber deterrence",
+    "pl": "Odstraszanie cybernetyczne"
+  },
+  "Karşı istihbarat": {
+    "en": "Counterintelligence",
+    "pl": "Kontrwywiad"
+  },
+  "Ukrayna savaşıyla ilişkili istihbarat toplama": {
+    "en": "Intelligence collection related to the war in Ukraine",
+    "pl": "Wywiad związany z wojną w Ukrainie"
+  },
+  "Bilgi toplama": {
+    "en": "Information gathering",
+    "pl": "Pozyskiwanie informacji"
+  },
+  "Etki faaliyetleri": {
+    "en": "Influence activity",
+    "pl": "Działania wpływu"
+  },
+  "Rusya yanlısı etki faaliyetleri": {
+    "en": "Pro-Russian influence activity",
+    "pl": "Prorosyjskie działania wpływu"
+  },
+  "Hacktivizm": {
+    "en": "Hacktivism",
+    "pl": "Haktywizm"
+  },
+  "İstihbarat": {
+    "en": "Intelligence",
+    "pl": "Wywiad"
+  },
+  "Sivil toplum gözetimi (Amnesty değerlendirmesi)": {
+    "en": "Civil society surveillance (Amnesty assessment)",
+    "pl": "Nadzór społeczeństwa obywatelskiego (ocena Amnesty)"
+  },
+  "Finansal kazanç (analitik değerlendirme)": {
+    "en": "Financial gain (analytic assessment)",
+    "pl": "Zysk finansowy (ocena analityczna)"
+  },
+  "Misilleme": {
+    "en": "Retaliation",
+    "pl": "Odwet"
+  },
+  "Sabotaj": {
+    "en": "Sabotage",
+    "pl": "Sabotaż"
+  },
+  "Askerî destek": {
+    "en": "Military support",
+    "pl": "Wsparcie wojskowe"
+  },
+  "Siyasi ve ekonomik baskı": {
+    "en": "Political and economic pressure",
+    "pl": "Presja polityczna i gospodarcza"
+  },
+  "Askerî ve siyasi casusluk": {
+    "en": "Military and political espionage",
+    "pl": "Szpiegostwo wojskowe i polityczne"
+  },
+  "Askerî casusluk": {
+    "en": "Military espionage",
+    "pl": "Szpiegostwo wojskowe"
+  },
+  "Stratejik istihbarat": {
+    "en": "Strategic intelligence",
+    "pl": "Wywiad strategiczny"
+  },
+  "Savaş zamanı sabotaj": {
+    "en": "Wartime sabotage",
+    "pl": "Sabotaż w czasie wojny"
+  },
+  "Siyasi sabotaj": {
+    "en": "Political sabotage",
+    "pl": "Sabotaż polityczny"
+  },
+  "Muhtemel finansal kazanç": {
+    "en": "Possible financial gain",
+    "pl": "Możliwy zysk finansowy"
+  },
+  "Siyasi dayanışma": {
+    "en": "Political solidarity",
+    "pl": "Solidarność polityczna"
+  },
+  "Ekonomik baskı": {
+    "en": "Economic pressure",
+    "pl": "Presja gospodarcza"
+  },
+  "Ulusal savunma desteği": {
+    "en": "National defense support",
+    "pl": "Wsparcie obrony narodowej"
+  },
+  "Askerî istihbarat desteği": {
+    "en": "Military intelligence support",
+    "pl": "Wsparcie wywiadu wojskowego"
+  },
+  "Muhtemel finansal motivasyon": {
+    "en": "Possible financial motivation",
+    "pl": "Możliwa motywacja finansowa"
+  },
+  "Rusya yanlısı hacktivizm": {
+    "en": "Pro-Russian hacktivism",
+    "pl": "Prorosyjski haktywizm"
+  },
+  "Propaganda ve görünürlük": {
+    "en": "Propaganda and visibility",
+    "pl": "Propaganda i rozgłos"
+  }
+}

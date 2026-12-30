@@ -1,27 +1,18 @@
 import type { Metadata } from "next";
 import { publicActors, UNASSIGNED_COUNTRY_CODE } from "../global-view/public-actors";
-
+import {RasatText as T} from "../rasat-language";
 export const metadata: Metadata = { title: "Methodology | RASAT" };
 const countryCount = new Set(publicActors.map(actor=>actor.countryCode).filter(code=>code!==UNASSIGNED_COUNTRY_CODE)).size;
-
+const missing = publicActors.filter(a=>a.countryCode===UNASSIGNED_COUNTRY_CODE).length;
 export default function RasatMethodology() {
-  return <main className="site-main rasat-reading-page">
-    <section className="detail-hero">
-      <h1>Methodology</h1>
-      <p className="detail-lead">An evidence-led public research catalogue, not a live attack feed or a country risk ranking.</p>
-    </section>
-    <section className="detail-panel" id="coverage">
-      <h2>Research coverage</h2>
-      <p>Current catalogue: {publicActors.length} profiles, {countryCount} mapped countries, and {publicActors.filter(a=>a.countryCode===UNASSIGNED_COUNTRY_CODE).length} profiles without a recorded country. Unhighlighted countries have no published profiles in this catalogue; this is not evidence that cyber activity is absent.</p>
-    </section>
-    <section className="detail-panel">
-      <h2>Country associations and attribution</h2>
-      <p>Country associations describe connections reported by sources. They do not establish physical origin, state sponsorship, responsibility or malicious intent. Government institutions, defensive units, cybercrime groups and hacktivists are distinguished by profile category.</p>
-    </section>
-    <section className="detail-panel">
-      <h2>Evidence and publication</h2>
-      <p>This catalogue reproduces the selected CİTEM global research profiles as recorded on 30 December 2026. Their original descriptions and source references are retained; they have not been independently reverified for this release. Records without a source link or country assignment are marked accordingly. The catalogue records reported motivations, targeting, activity status, techniques, source links and review dates where established. Unknowns remain explicit. Targeting summaries describe source-reported associations rather than measured attack counts.</p>
-      <p>Private CİTEM research remains separate from the public catalogue. Map outlines use reference geography from the CİTEM atlas; boundaries are not political endorsements. Historical satellite imagery is decorative and does not indicate current cyber operations.</p>
-    </section>
-  </main>;
+ return <main className="site-main rasat-reading-page">
+  <section className="detail-hero"><h1><T en="Methodology" tr="Metodoloji" pl="Metodyka"/></h1><p className="detail-lead"><T en="An evidence-led public research catalogue, not a live attack feed or a country risk ranking." tr="Kanıta dayalı kamuya açık araştırma kataloğu; canlı saldırı akışı veya ülke risk sıralaması değildir." pl="Publiczny katalog badań oparty na dowodach, nie strumień ataków na żywo ani ranking ryzyka krajów."/></p></section>
+  <section className="detail-panel" id="coverage"><h2><T en="Research coverage" tr="Araştırma kapsamı" pl="Zakres badań"/></h2>
+  <p><T en={`Current catalogue: ${publicActors.length} profiles, ${countryCount} mapped countries, and ${missing} profiles without a recorded country. Unhighlighted countries have no published profiles in this catalogue; this is not evidence that cyber activity is absent.`} tr={`Mevcut katalog: ${publicActors.length} profil, ${countryCount} haritalandırılmış ülke ve ülke kaydı bulunmayan ${missing} profil. İşaretlenmemiş ülkelerin katalogda yayımlanmış profili yoktur; bu, siber faaliyet olmadığı anlamına gelmez.`} pl={`Obecny katalog: ${publicActors.length} profili, ${countryCount} krajów na mapie i ${missing} profile bez przypisanego kraju. Niewyróżnione kraje nie mają opublikowanych profili; nie oznacza to braku aktywności cybernetycznej.`}/></p></section>
+  <section className="detail-panel"><h2><T en="Country associations and attribution" tr="Ülke bağlantıları ve atıf" pl="Powiązania krajów i atrybucja"/></h2>
+  <p><T en="Country associations describe connections reported by sources. They do not establish physical origin, state sponsorship, responsibility or malicious intent. Government institutions, defensive units, cybercrime groups and hacktivists are distinguished by profile category." tr="Ülke bağlantıları kaynaklarda bildirilen ilişkilerdir; fiziksel kökeni, devlet sponsorluğunu, sorumluluğu veya kötü niyeti kanıtlamaz. Devlet kurumları, savunma birimleri, siber suç grupları ve hacktivistler profil kategorilerine göre ayrılır." pl="Powiązania krajów opisują relacje raportowane przez źródła. Nie ustalają fizycznego pochodzenia, sponsoringu państwowego, odpowiedzialności ani złośliwych zamiarów. Instytucje państwowe, jednostki obronne, grupy cyberprzestępcze i haktywiści są rozróżniane według kategorii."/></p></section>
+  <section className="detail-panel"><h2><T en="Evidence and publication" tr="Kanıt ve yayın" pl="Dowody i publikacja"/></h2>
+  <p><T en="The catalogue reproduces selected CİTEM research as recorded on 30 December 2026. Original Turkish records and source links are preserved; English and Polish profiles contain translated overviews. Claims have not been independently reverified for this release. Missing links and country assignments are marked. Targeting summaries are not measured attack counts." tr="Katalog 30 Aralık 2026 tarihli CİTEM araştırma kayıtlarını içerir. Özgün Türkçe kayıtlar ve kaynak bağlantıları korunmuştur; İngilizce ve Lehçe profiller çevrilmiş özetlerdir. İddialar bu yayın için bağımsız olarak yeniden doğrulanmamıştır. Eksik bağlantılar ve ülke atamaları işaretlenir. Hedefleme özetleri ölçülmüş saldırı sayıları değildir." pl="Katalog odtwarza wybrane badania CİTEM zapisane 30 grudnia 2026 r. Zachowano oryginalne zapisy tureckie oraz linki źródłowe; profile angielskie i polskie zawierają przetłumaczone opisy skrócone. Twierdzenia nie zostały ponownie niezależnie zweryfikowane. Brakujące linki i przypisania krajów są oznaczone. Podsumowania celów nie stanowią pomiaru liczby ataków."/></p>
+  <p><T en="Private CİTEM research remains separate. Reference map boundaries are not political endorsements. Historical satellite imagery does not indicate current cyber operations." tr="Özel CİTEM araştırmaları ayrı kalır. Referans harita sınırları siyasi onay anlamına gelmez. Tarihsel uydu görüntüleri güncel siber operasyonları göstermez." pl="Prywatne badania CİTEM pozostają odrębne. Granice mapy referencyjnej nie stanowią poparcia politycznego. Historyczne obrazy satelitarne nie wskazują bieżących operacji cybernetycznych."/></p></section>
+ </main>;
 }

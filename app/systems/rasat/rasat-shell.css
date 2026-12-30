@@ -40,3 +40,10 @@ body:has(.rasat-dashboard) > #main-content { height:100dvh; }
  .rasat-coverage-label { font-size:9px; }
  .rasat-main-nav { gap:22px; }
 }
+
+.rasat-language-content { display:contents; }
+.rasat-header-right { display:flex; align-items:center; justify-self:end; gap:16px; }
+.rasat-language-picker select { background:#151c20; border:1px solid var(--atlas-line); color:var(--atlas-text); padding:7px 8px; border-radius:5px; font-size:12px; cursor:pointer; }
+.rasat-language-picker select:focus-visible { outline:2px solid var(--atlas-gold); outline-offset:3px; }
+@media(max-width:850px){.rasat-header-right{gap:9px;} .rasat-language-picker select{font-size:11px;padding:5px;}}
+@media(max-width:520px){.rasat-header-right .rasat-coverage{display:none;} .rasat-main-nav{gap:18px;}}

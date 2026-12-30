@@ -111,3 +111,7 @@
 .rasat-actor-description { white-space: pre-line; }
 .rasat-unassigned-link { background: transparent; padding: 3px 0 0; border: 0; color: var(--atlas-gold); cursor: pointer; font: inherit; text-align: left; }
 .rasat-unassigned-link:hover { text-decoration: underline; }
+.rasat-translation-note { font-size:11px!important;color:var(--atlas-muted)!important; }
+.rasat-original-profile { padding:12px 0; border-top:1px solid var(--atlas-line); margin-top:16px; }
+.rasat-original-profile summary { color:var(--atlas-gold); cursor:pointer; font-size:12px; }
+.rasat-target-list article p { color:var(--atlas-muted);font-size:13px;line-height:1.55; }

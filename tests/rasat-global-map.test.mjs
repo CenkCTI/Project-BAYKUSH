@@ -80,3 +80,24 @@ test("CİTEM snapshot includes mapped and unassigned profiles without falsely as
   assert.ok(groups.RU.length>=13);
   assert.equal(searchAtlas(countries,publicActors,"Winter Vivern",true).actorResults[0].countryCode,"BY");
 });
+
+test("every CİTEM profile has an English and Polish overview and relevant translated fields",()=>{
+  const translated=load("actor-translations.json"), motivations=load("motivation-translations.json");
+  assert.equal(Object.keys(translated).length,publicActors.length);
+  for(const actor of publicActors){
+    for(const lang of ["en","pl"]){
+      const entry=translated[actor.id]?.[lang];
+      assert.ok(entry?.category?.trim(),actor.id+" "+lang+" category");
+      assert.ok(entry?.overview?.trim(),actor.id+" "+lang+" overview");
+      assert.notEqual(entry.overview,actor.description);
+      if(actor.techniques.length)assert.ok(entry.techniques?.trim(),actor.id+" "+lang+" techniques");
+      if(actor.targets.length||actor.sectors.length)assert.ok(entry.targets?.trim(),actor.id+" "+lang+" targets");
+      for(const motivation of actor.motivations)assert.ok(motivations[motivation]?.[lang]?.trim(),motivation+" "+lang);
+    }
+  }
+});
+test("country search matches Turkish, Polish and English names",()=>{
+  for(const [query,code] of [["Rusya","RU"],["Rosja","RU"],["Russia","RU"],["Polonya","PL"],["Polska","PL"],["Białoruś","BY"],["Ukrayna","UA"]]){
+    assert.equal(searchAtlas(countries,publicActors,query,true).countryResults[0]?.iso2,code,query);
+  }
+});
