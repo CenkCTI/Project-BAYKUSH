@@ -13,22 +13,22 @@ export function generateStaticParams() {
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
-  const module = modules.find((entry) => entry.slug === slug);
-  return module ? { title: module.name, description: module.description } : {};
+  const system = modules.find((entry) => entry.slug === slug);
+  return system ? { title: system.name, description: system.description } : {};
 }
 export default async function SystemPage({ params }: Props) {
   const { slug } = await params;
-  const module = modules.find((entry) => entry.slug === slug);
-  if (!module) notFound();
+  const system = modules.find((entry) => entry.slug === slug);
+  if (!system) notFound();
 
   return (
     <main className="site-main">
       <Link className="back-link" href="/#systems">← Back to ecosystem</Link>
       <section className="detail-hero">
-        <p className="eyebrow">SYSTEM {module.number} / {module.label}</p>
-        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : module.name}{slug === "rasat" && <em> / Research</em>}</h1>
-        <span className="status" data-planned={module.status === "PLANNED"}>{module.status}</span>
-        {slug !== "citem" && slug !== "intel-node" && <p className="detail-lead">{module.purpose}</p>}
+        <p className="eyebrow">SYSTEM {system.number} / {system.label}</p>
+        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : system.name}{slug === "rasat" && <em> / Research</em>}</h1>
+        <span className="status" data-planned={system.status === "PLANNED"}>{system.status}</span>
+        {slug !== "citem" && slug !== "intel-node" && <p className="detail-lead">{system.purpose}</p>}
       </section>
       {slug === "citem" ? <CitemDetail /> : slug === "intel-node" ? <IntelNodeDetail /> : slug === "rasat" ? (
       <>
@@ -58,8 +58,8 @@ export default async function SystemPage({ params }: Props) {
         <section className="detail-panel">
           <p className="eyebrow">CURRENT SCOPE</p>
           <h2>{slug === "rasat" ? "Publication status" : "Documented capabilities"}</h2>
-          {module.capabilities.length ? (
-            <ul>{module.capabilities.map((item) => <li key={item}>{item}</li>)}</ul>
+          {system.capabilities.length ? (
+            <ul>{system.capabilities.map((item) => <li key={item}>{item}</li>)}</ul>
           ) : (
             <p>{slug === "rasat" ? "The publication area is being prepared. No published report archive is claimed here." : "This system is a project concept. No operational capability is claimed yet."}</p>
           )}
@@ -67,10 +67,10 @@ export default async function SystemPage({ params }: Props) {
         <section className="detail-panel roadmap-panel">
           <p className="eyebrow">DEVELOPMENT DIRECTION</p>
           <h2>Objectives</h2>
-          <ul>{module.roadmap.map((item) => <li key={item}>{item}</li>)}</ul>
+          <ul>{system.roadmap.map((item) => <li key={item}>{item}</li>)}</ul>
         </section>
       </div>
-      {module.repository && <a className="repo-link" href={module.repository}>Explore source repository ↗</a>}
+      {system.repository && <a className="repo-link" href={system.repository}>Explore source repository ↗</a>}
       </>}
       <nav className="detail-nav" aria-label="Other systems">
         {modules.filter((entry) => entry.slug !== slug).map((entry) => <Link key={entry.slug} href={"/systems/" + entry.slug}>{entry.name} ↗</Link>)}
