@@ -1,3 +1,4 @@
+import Image from "next/image";
 import Link from "next/link";
 import { modules } from "./modules";
 
@@ -5,7 +6,20 @@ export default function Home() {
   return (
     <main className="site-main">
       <section className="intro" aria-labelledby="mission-title">
-        <h1 id="mission-title">Where Sight Ends,<br /> <em>Insight Begins.</em></h1>
+        <h1 id="mission-title" className="eyebrow research-title">PROJECT BAYKUSH</h1>
+        <figure className="research-quote">
+          <blockquote cite="https://atam.gov.tr/yasam-gorusu/">
+            <p>“Everything that lives leaves traces. <em>If we are intelligent enough to interpret them, those traces become meaningful.”</em></p>
+          </blockquote>
+          <figcaption className="research-attribution">
+            <Image className="research-portrait" src="/branding/ataturk-portrait.webp" alt="" width={120} height={166} unoptimized />
+            <div className="research-attribution-text">
+              <strong>Gazi Mustafa Kemal Atatürk</strong>
+              <span>1937 · English translation</span>
+              <a href="https://atam.gov.tr/yasam-gorusu/">Source: Atatürk Research Center ↗</a>
+            </div>
+          </figcaption>
+        </figure>
         <p className="intro-copy">BAYKUSH is an independent intelligence research and development project focused on understanding cyberspace within its technical, tactical, operational, strategic, and geopolitical dimensions.</p>
         <p className="intro-copy">Its mission is to reduce the cognitive burden on analysts, transform complex information into meaningful intelligence, and strengthen analytical reasoning.</p>
         <p className="intro-copy">Through an integrated ecosystem of intelligence collection, analysis, collaboration, and decision-support systems, BAYKUSH aims to bridge the gap between observation and strategic action.</p>
