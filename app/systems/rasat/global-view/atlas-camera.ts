@@ -3,8 +3,10 @@ export const WORLD_WIDTH=960;
 export const WORLD_HEIGHT=480;
 export type CameraPoint=[number,number];
 
-export function viewportFor(width:number,height:number,zoom:number) {
-  const scale=Math.min(Math.max(1,width)/WORLD_WIDTH,Math.max(1,height)/WORLD_HEIGHT)*zoom;
+export type CameraMode="fit"|"fill";
+
+export function viewportFor(width:number,height:number,zoom:number,mode:CameraMode="fit") {
+  const scale=(mode==="fill"?Math.max:Math.min)(Math.max(1,width)/WORLD_WIDTH,Math.max(1,height)/WORLD_HEIGHT)*zoom;
   return { scale, width:Math.max(1,width)/scale, height:Math.max(1,height)/scale };
 }
 

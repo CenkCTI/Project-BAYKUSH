@@ -7,7 +7,7 @@ import { MAP_WIDTH, MAP_HEIGHT, geometryPath, getWorldLabels, visibleMapLabels, 
 import { publicActors,groupActors } from "./public-actors";
 import { CountryActorPanel } from "./country-actor-panel";
 import { AtlasIcon } from "./atlas-icon";
-import { clampCenter, viewportFor, type CameraPoint } from "./atlas-camera";
+import { clampCenter, viewportFor, type CameraPoint, type CameraMode } from "./atlas-camera";
 import { searchAtlas } from "./atlas-search";
 import "./global-map.css";
 
@@ -33,6 +33,7 @@ export function RasatGlobalMap(){
  const previousFocus=useRef<HTMLElement|SVGElement|null>(null);
  const [dimensions,setDimensions]=useState<[number,number]>([960,480]);
  const [zoom,setZoom]=useState(1);
+ const [cameraMode,setCameraMode]=useState<CameraMode>("fill");
  const [center,setCenter]=useState<CameraPoint>(worldCenter);
  const [query,setQuery]=useState("");
  const [searchOpen,setSearchOpen]=useState(false);
@@ -44,7 +45,7 @@ export function RasatGlobalMap(){
  const [hover,setHover]=useState("");
  const gesture=useRef<{x:number;y:number;cx:number;cy:number;dragged:boolean}|null>(null);
  const suppressClick=useRef(false);
- const viewport=viewportFor(...dimensions,zoom);
+ const viewport=viewportFor(...dimensions,zoom,cameraMode);
  const camera=clampCenter(center,viewport);
  const selected=countries.find(c=>c.iso2===countryCode);
  const labelPriority=useMemo(()=>new Set([...(showActors?linkedCodes:[]),...(countryCode?[countryCode]:[])]),[showActors,countryCode]);
@@ -55,7 +56,8 @@ export function RasatGlobalMap(){
   const active=document.activeElement;
   previousFocus.current=active instanceof HTMLElement||active instanceof SVGElement?active:null;
   setCountryCode(code);setInitialActor(actorId);setPanelKey(n=>n+1);setSearchOpen(false);setQuery("");
-  if(focusMap){const label=mapLabels.find(l=>l.code===code);if(label){setZoom(2.5);setCenter([label.x,label.y]);}}
+  const label=mapLabels.find(l=>l.code===code);
+  if(label){if(focusMap)setZoom(2.5);setCenter([label.x,label.y]);}
  },[]);
  const close=useCallback(()=>{
   setCountryCode("");setInitialActor("");
@@ -83,7 +85,7 @@ export function RasatGlobalMap(){
  },[countryCode,close,searchOpen,layersOpen]);
  const zoomBy=(amount:number)=>{
   const next=Math.min(8,Math.max(1,zoom*amount));
-  setZoom(next);setCenter(clampCenter(camera,viewportFor(...dimensions,next)));
+  setZoom(next);setCenter(clampCenter(camera,viewportFor(...dimensions,next,cameraMode)));
  };
  const onPointerDown=(e:React.PointerEvent<SVGSVGElement>)=>{
   if(e.button!==0)return;
@@ -149,7 +151,7 @@ export function RasatGlobalMap(){
    </svg>
    <div className="rasat-map-top-tools">
     <div className="rasat-tool-rail" ref={layersBox}>
-     <button type="button" aria-label="Reset world view" title="Reset world view" onClick={reset}><AtlasIcon name="map"/></button>
+     <button type="button" aria-label={cameraMode==="fill"?"Fit entire world":"Fill map canvas"} title={cameraMode==="fill"?"Fit entire world":"Fill map canvas"} aria-pressed={cameraMode==="fit"} onClick={()=>{setCameraMode(v=>v==="fill"?"fit":"fill");reset();}}><AtlasIcon name="map"/></button>
      <button type="button" aria-label="Map layers" title="Map layers" aria-expanded={layersOpen} onClick={()=>{setLayersOpen(v=>!v);setSearchOpen(false);}}><AtlasIcon name="layers"/></button>
      <button type="button" aria-label="Search map" title="Search map" onClick={openSearch}><AtlasIcon name="search"/></button>
      {layersOpen&&<div className="rasat-layer-popover">

@@ -56,3 +56,14 @@ test("search prioritizes exact country aliases and supports reviewed actor alias
   assert.equal(searchAtlas(countries,fixture,"Russia",true).countryResults.length,0);
   assert.equal(searchAtlas(countries,[],"",true).countryResults.length,0);
 });
+test("fill mode covers the entire canvas and still permits geographic panning",()=>{
+  for(const [w,h] of [[1600,800],[1000,800],[390,740],[1920,600]]){
+    const viewport=viewportFor(w,h,1,"fill");
+    assert.ok(viewport.width<=WORLD_WIDTH+0.01);
+    assert.ok(viewport.height<=WORLD_HEIGHT+0.01);
+    assert.ok(Math.abs(viewport.width/viewport.height-w/h)<.001);
+  }
+  const viewport=viewportFor(1000,800,1,"fill");
+  assert.ok(clampCenter([0,240],viewport)[0]<WORLD_WIDTH/2);
+  assert.ok(clampCenter([960,240],viewport)[0]>WORLD_WIDTH/2);
+});

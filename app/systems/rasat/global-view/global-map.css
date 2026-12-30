@@ -4,7 +4,7 @@
 .rasat-map-svg:active { cursor:grabbing; }
 .rasat-map-terrain { filter:grayscale(.95) brightness(.46) contrast(.9); opacity:.58; }
 .rasat-map-country { outline:none; cursor:pointer; transition:fill .15s,stroke .15s; }
-.rasat-map-country:hover,.rasat-map-country:focus-visible { stroke:#f0c77e; stroke-width:1.5; stroke-opacity:1; fill:rgba(207,163,91,.18); }
+.rasat-map-country:hover,.rasat-map-country:focus-visible { stroke:#c7d1d6; stroke-width:1.4; stroke-opacity:1; fill:rgba(193,207,215,.12); }
 .rasat-map-country.is-selected { stroke:#f1c47b; stroke-opacity:1; filter:drop-shadow(0 0 2px #d1a35380); }
 .rasat-country-labels { text-transform:uppercase; font-weight:550; }
 .rasat-ocean-labels { font-family:Georgia,serif; font-style:italic; }
@@ -16,7 +16,7 @@
 .rasat-atlas button:disabled { opacity:.34; cursor:default; }
 .rasat-tool-rail > button { display:grid; place-items:center; width:35px; height:37px; border-radius:4px; color:#aab6bd; }
 .rasat-tool-rail > button:hover,.rasat-tool-rail > button[aria-expanded=true] { color:var(--atlas-gold); background:#d0aa6914; }
-.rasat-tool-rail > button:first-child { color:var(--atlas-gold); }
+.rasat-tool-rail > button[aria-pressed=true] { color:var(--atlas-gold); background:#d0aa6914; }
 .rasat-map-search { position:relative; width:min(340px,calc(100vw - 90px)); }
 .rasat-search-field { display:flex; align-items:center; gap:10px; height:43px; padding:0 12px; color:#9daab1; }
 .rasat-search-field:focus-within { border-color:var(--atlas-gold); }
