@@ -30,21 +30,31 @@ export const publicActors: readonly PublicActor[] = [
       "Mealybug"
     ],
     "countryCode": "RU",
-    "category": "Cybercrime / reported cluster",
-    "description": "28.12.2026 — GÜNCEL FAALİYET DOĞRULANMADI — ORTA güven. Emotet 2021 kolluk operasyonu sonrası geri döndü; ESET 2023'te 2022–2023 etkinliğini belgeledi. 28.12.2026 itibarıyla güncel operatör faaliyetini doğrulayan güçlü kaynak bulunmadı; izleme veri boşluğu inaktifliği ispatlamaz. CISA Rusya yanlısı aktörler bağlamında listeliyor; köken/devlet bağı kesin değil. İzleme: yeni Emotet kampanyasının bağımsız doğrulanması.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "Siber suç / bildirilen küme",
+    "description": "Kategori: Siber suç / bildirilen küme. Ülke bağlantısı: CISA Rusya yanlısı aktörler bağlamında listeler; fiziksel köken ve devlet sponsorluğu kesin değil.\nEmotet'i işleten TA542/Mealybug olarak bilinen finansal motivasyonlu küme; botnet 2014'ten beri belgelenir. Stratejik amaç finansal kazanç, taktik amaç veri hırsızlığı ve zararlı yazılım dağıtımıdır. ESET'in gözlemlediği 2022–2023 hedefler bölgesel örneklerdir; evrensel öncelik değildir. Daha yeni operatör faaliyeti bu incelemede güçlü kaynakla doğrulanmadı; veri boşluğu inaktifliği ispatlamaz.\nHedef coğrafya: Küresel, Japonya, İtalya, İspanya, Meksika, Güney Afrika. Sektörler: Kurumsal ve bireysel kullanıcılar. Motivasyonlar: Finansal kazanç; Zararlı yazılım dağıtımı.\nDurum (30.12.2026): GÜNCEL FAALİYET DOĞRULANMADI. Son gözlem / kaynak dönemi: Nisan 2023 (ESET telemetrisi). Son belgelenen faaliyet veya önemli gelişme: ESET 2022–2023 spam kampanyalarını ve Nisan 2023 başında gözlemlenen duraklamayı raporladı. Ocak 2021 kolluk operasyonu sonrası botnet Kasım 2021'de geri dönmüştü.\nGenel yöntemler: Zararlı e-posta, Emotet botnet ve üçüncü taraf zararlı yazılım dağıtımı (tarihsel).",
+    "association": "CISA Rusya yanlısı aktörler bağlamında listeler; fiziksel köken ve devlet sponsorluğu kesin değil.",
     "motivations": [
-      "Finansal kazanç"
+      "Finansal kazanç",
+      "Zararlı yazılım dağıtımı"
     ],
-    "targets": [],
-    "sectors": [],
+    "targets": [
+      "Küresel",
+      "Japonya",
+      "İtalya",
+      "İspanya",
+      "Meksika",
+      "Güney Afrika"
+    ],
+    "sectors": [
+      "Kurumsal ve bireysel kullanıcılar"
+    ],
     "activityStatus": "GÜNCEL FAALİYET DOĞRULANMADI",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
+    "lastObserved": "Nisan 2023 (ESET telemetrisi)",
+    "lastOperation": "ESET 2022–2023 spam kampanyalarını ve Nisan 2023 başında gözlemlenen duraklamayı raporladı. Ocak 2021 kolluk operasyonu sonrası botnet Kasım 2021'de geri dönmüştü.",
     "techniques": [
-      "Tarihsel zararlı e-posta ve Emotet botnet."
+      "Zararlı e-posta, Emotet botnet ve üçüncü taraf zararlı yazılım dağıtımı (tarihsel)."
     ],
-    "reviewedOn": "28.12.2026",
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "cisa.gov — aa22 110a",
@@ -61,6 +71,10 @@ export const publicActors: readonly PublicActor[] = [
       {
         "title": "feodotracker.abuse.ch — faq",
         "url": "https://feodotracker.abuse.ch/faq/"
+      },
+      {
+        "title": "www.eset.com — whats up with emotet",
+        "url": "https://www.eset.com/blog/en/research/whats-up-with-emotet/"
       }
     ]
   },
@@ -1263,21 +1277,60 @@ export const publicActors: readonly PublicActor[] = [
       "STRONTIUM",
       "Swallowtail",
       "TG-4127",
-      "Threat Group-4127 ve Tsar"
+      "Forest Blizzard",
+      "FROZENLAKE",
+      "Tsar Team",
+      "Threat Group-4127"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "GRU, 85. Ana Özel Hizmet Merkezi\r\nGenel bakış: GTsSS veya Birim 26165, en az 2004'ten beri faaliyet gösteren bir APT grubudur. Diğer\r\nkritik altyapı kuruluşlarının yanı sıra ağırlıklı olarak kamu kuruluşlarını, turizm ve konaklama\r\nişletmelerini, araştırma kurumlarını ve sivil toplum kuruluşlarını hedefler.\r\nSektör raporlarına göre GTsSS aktörleri hedef kuruluşlara ilk erişimi sağlamak için sıklıkla kimlik bilgisi\r\ntoplar. Mağdurun e-posta sağlayıcısından gelen gerçek güvenlik uyarısı görünümündeki, popüler web\r\nposta hizmetlerinin taklit giriş sayfalarına yönlendiren bağlantılar içeren hedefli kimlik avı\r\n(spearphishing) e-postalarıyla mağdur kimlik bilgilerini toplamışlardır. Kimlik bilgisi toplama\r\noperasyonları için alan adları da kaydetmişlerdir. Bu alan adları popüler uluslararası sosyal medya\r\nplatformlarını taklit eder ve turizm, spor, müzik ile video yayın hizmetleri gibi görünür.\r\nÖne çıkan faaliyet: ABD hükümeti, GTsSS siber aktörlerinin siber casusluk operasyonlarının parçası\r\nolarak mağdur cihazlarında Drovorub zararlı yazılımını kullandığını değerlendirmektedir.[16] ABD ve\r\nBirleşik Krallık hükümetleri, GTsSS aktörlerinin dünya genelinde yüzlerce kamu ve özel sektör hedefine\r\ngeniş çaplı, dağıtık ve anonimleştirilmiş kaba kuvvet erişim girişimleri gerçekleştirmek için bir\r\nKubernetes kümesi kullandığını değerlendirmektedir.[17]\r\nDiğer adları: APT28, FANCY BEAR, Group 74, IRON TWILIGHT, PawnStorm, Sednit,\r\nSNAKEMACKEREL, Sofacy, STRONTIUM, Swallowtail, TG-4127, Threat Group-4127 ve Tsar\r\nTeam.[18]\r\nKaynak: MITRE ATT&CK APT28 sayfası",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "ABD hükümeti, GTsSS siber aktörlerinin siber casusluk operasyonlarının parçası",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
-    "sources": []
+    "category": "APT, MITRE G0007",
+    "description": "Kategori: APT, MITRE G0007. Ülke bağlantısı: Rusya GRU Birim 26165 (GTsSS); resmî atıf, yüksek güven.\nEn az 2004'ten beri faaliyet gösteren Rus askerî istihbaratı bağlantılı APT. Stratejik amacı askerî ve siyasi kararları desteklemek, rakiplerin niyetleri ile Ukrayna'ya sağlanan desteği anlamak; bazı tarihsel operasyonlar siyasi etkiyle ilişkilidir. Taktik odak hassas bilgiye yetkisiz erişim ve istihbarat toplamadır. 2026 telemetrisi faaliyeti destekliyor; her operasyonun sonuçları kamuya açık değil.\nHedef coğrafya: Ukrayna, NATO ülkeleri, Avrupa, ABD. Sektörler: Kamu, Savunma, Lojistik, Ulaştırma, Teknoloji, Araştırma, Sivil toplum. Motivasyonlar: Siber casusluk; Askerî istihbarat; Etki operasyonları.\nDurum (30.12.2026): FAAL — 2026 dönemi. Son gözlem / kaynak dönemi: Nisan–Eylül 2026. Son belgelenen faaliyet veya önemli gelişme: ESET'in 2026 Nisan–Eylül raporu Sednit faaliyetini gözlemledi; NSA'nın Mayıs 2025 duyurusunda Ukrayna'ya destek veren Batılı lojistik ve teknoloji kuruluşlarına yönelik casusluk kampanyası belgelenmiştir.\nGenel yöntemler: Hedefli kimlik avı, kimlik bilgisi hırsızlığı, ağ erişimi ve casusluk amaçlı veri toplama.",
+    "association": "Rusya GRU Birim 26165 (GTsSS); resmî atıf, yüksek güven.",
+    "motivations": [
+      "Siber casusluk",
+      "Askerî istihbarat",
+      "Etki operasyonları"
+    ],
+    "targets": [
+      "Ukrayna",
+      "NATO ülkeleri",
+      "Avrupa",
+      "ABD"
+    ],
+    "sectors": [
+      "Kamu",
+      "Savunma",
+      "Lojistik",
+      "Ulaştırma",
+      "Teknoloji",
+      "Araştırma",
+      "Sivil toplum"
+    ],
+    "activityStatus": "FAAL — 2026 dönemi",
+    "lastObserved": "Nisan–Eylül 2026",
+    "lastOperation": "ESET'in 2026 Nisan–Eylül raporu Sednit faaliyetini gözlemledi; NSA'nın Mayıs 2025 duyurusunda Ukrayna'ya destek veren Batılı lojistik ve teknoloji kuruluşlarına yönelik casusluk kampanyası belgelenmiştir.",
+    "techniques": [
+      "Hedefli kimlik avı, kimlik bilgisi hırsızlığı, ağ erişimi ve casusluk amaçlı veri toplama."
+    ],
+    "reviewedOn": "30.12.2026",
+    "sources": [
+      {
+        "title": "attack.mitre.org — G0007",
+        "url": "https://attack.mitre.org/groups/G0007/"
+      },
+      {
+        "title": "www.cisa.gov — aa22 110a",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+      },
+      {
+        "title": "www.nsa.gov — nsa and others publish advisory warning of russian state sponsored cyber campai",
+        "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/article/4193749/nsa-and-others-publish-advisory-warning-of-russian-state-sponsored-cyber-campai/"
+      },
+      {
+        "title": "web-assets.esetstatic.com — apt activity report q2 2026 q3 2026.pdf#page=21",
+        "url": "https://web-assets.esetstatic.com/dsg/apt-activity-report-q2-2026-q3-2026.pdf#page=21"
+      }
+    ]
   },
   {
     "id": "ru-apt29-dis-istihbarat-servisi",
@@ -1292,21 +1345,51 @@ export const publicActors: readonly PublicActor[] = [
       "NobleBaron",
       "StellarParticle",
       "UNC2452",
-      "YTTRIUM"
+      "YTTRIUM",
+      "Midnight Blizzard"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "Rusya Dış İstihbarat Servisi\r\nGenel bakış: SVR, en az 2008'den beri birçok kritik altyapı kuruluşunu hedefleyen bir APT grubu\r\nişletmektedir. SVR aktörleri, farklı gelişmişlik düzeylerindeki ilk istismar yöntemlerini, ele geçirilmiş\r\nağlarda gizli faaliyet yürütme becerileriyle birleştirmiştir. Yeni araç ve teknikleri şunlardır:\r\n• Windows ve Linux'u hedefleyen özel geliştirilmiş, gelişmiş, çok platformlu zararlı yazılımlar (ör.\r\nGoldMax ve TrailBlazer).\r\n• Ayrıcalıklı bulut hesaplarında çok faktörlü kimlik doğrulamayı aşmak amacıyla tarayıcı çerezlerinin\r\nçalınmasını da içeren kimlik bilgileri arasında geçiş (credential hopping) yöntemiyle yatay hareket\r\n(lateral movement).[11]\r\nÖne çıkan faaliyet: ABD, Kanada ve Birleşik Krallık hükümetleri, ABD kamu kurumlarını, kritik altyapı\r\nkuruluşlarını ve özel sektörü etkileyen SolarWinds Orion tedarik zinciri ihlali ve bağlantılı kampanyadan\r\nSVR siber tehdit aktörlerinin sorumlu olduğunu değerlendirmektedir.[12][13][14]\r\nDiğer adları: APT29, COZY BEAR, CozyDuke, Dark Halo, The Dukes, NOBELIUM, NobleBaron,\r\nStellarParticle, UNC2452, YTTRIUM.[15]",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "ABD, Kanada ve Birleşik Krallık hükümetleri, ABD kamu kurumlarını, kritik altyapı",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
-    "sources": []
+    "category": "APT, MITRE G0016",
+    "description": "Kategori: APT, MITRE G0016. Ülke bağlantısı: Rusya Dış İstihbarat Servisi (SVR); ABD ve Birleşik Krallık resmî atfı.\nEn az 2008'den beri belgelenen devlet bağlantılı APT. Stratejik amacı dış politika, diplomatik ilişkiler, savunma ve teknoloji alanlarında uzun vadeli istihbarat edinmektir; kısa vadeli taktik amaç hassas ağ ve hesaplara erişimdir. Bu incelemede 2026 için bağımsız yeni olay teyit edilmedi; bu inaktiflik kanıtı değildir.\nHedef coğrafya: Avrupa, NATO ülkeleri, ABD. Sektörler: Kamu, Diplomasi, Araştırma, Düşünce kuruluşları, Teknoloji. Motivasyonlar: Siber casusluk; Dış istihbarat; Stratejik istihbarat toplama.\nDurum (30.12.2026): 2025 faaliyet doğrulandı; 2026 durumu belirsiz. Son gözlem / kaynak dönemi: Nisan 2025 (rapor). Son belgelenen faaliyet veya önemli gelişme: Check Point 15 Nisan 2025'te Avrupa diplomatik kuruluşlarını hedefleyen yenilenen kimlik avı kampanyasını raporladı. 2020 SolarWinds ihlali 2021'de SVR'ye resmen atfedildi.\nGenel yöntemler: Hedefli kimlik avı, tedarik zinciri ihlali, bulut kimliği kötüye kullanımı ve casusluk.",
+    "association": "Rusya Dış İstihbarat Servisi (SVR); ABD ve Birleşik Krallık resmî atfı.",
+    "motivations": [
+      "Siber casusluk",
+      "Dış istihbarat",
+      "Stratejik istihbarat toplama"
+    ],
+    "targets": [
+      "Avrupa",
+      "NATO ülkeleri",
+      "ABD"
+    ],
+    "sectors": [
+      "Kamu",
+      "Diplomasi",
+      "Araştırma",
+      "Düşünce kuruluşları",
+      "Teknoloji"
+    ],
+    "activityStatus": "2025 faaliyet doğrulandı; 2026 durumu belirsiz",
+    "lastObserved": "Nisan 2025 (rapor)",
+    "lastOperation": "Check Point 15 Nisan 2025'te Avrupa diplomatik kuruluşlarını hedefleyen yenilenen kimlik avı kampanyasını raporladı. 2020 SolarWinds ihlali 2021'de SVR'ye resmen atfedildi.",
+    "techniques": [
+      "Hedefli kimlik avı, tedarik zinciri ihlali, bulut kimliği kötüye kullanımı ve casusluk."
+    ],
+    "reviewedOn": "30.12.2026",
+    "sources": [
+      {
+        "title": "attack.mitre.org — G0016",
+        "url": "https://attack.mitre.org/groups/G0016/"
+      },
+      {
+        "title": "www.cisa.gov — aa22 110a",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+      },
+      {
+        "title": "research.checkpoint.com — apt29 phishing campaign",
+        "url": "https://research.checkpoint.com/2025/apt29-phishing-campaign/"
+      }
+    ]
   },
   {
     "id": "ru-apt44-gru-ana-ozel-teknolojiler-merkezi",
@@ -1317,39 +1400,117 @@ export const publicActors: readonly PublicActor[] = [
       "Quedagh",
       "Sandworm Team",
       "Telebots",
-      "VOODOO BEAR."
+      "VOODOO BEAR",
+      "APT44",
+      "Seashell Blizzard",
+      "FROZENBARENTS"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "GRU Ana Özel Teknolojiler Merkezi (devam)\r\nBu operasyonlar NATO üyesi ülkeleri, Batılı kamu ve askerî kuruluşları, enerji sektörü dahil kritik\r\naltyapıyla bağlantılı kuruluşları hedeflemiştir.\r\nGrubun temel ayırt edici özelliği, hedef kuruluşlarda DDoS saldırıları veya veri silici (wiper) zararlı\r\nyazılımlar aracılığıyla kesintiye ya da yıkıma neden olacak yöntemler kullanmasıdır. Yıkıcı\r\noperasyonlarında fidye yazılımı veya hacktivizm görünümündeki veri silicileri de kullanmıştır; bunlar\r\nbirincil hedeflerin dışındaki kuruluşlarda da dolaylı zarara yol açabilir. Bazı operasyonlarda ikincil veya\r\nüçüncül etkilerin göz ardı edildiği veya bilinmediği görülmüştür",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
-    "sources": []
+    "category": "APT, MITRE G0034",
+    "description": "Kategori: APT, MITRE G0034. Ülke bağlantısı: Rusya GRU Birim 74455 (GTsST); resmî atıf.\nEn az 2009'dan beri izlenen, askerî amaçlı casusluk, sabotaj ve etki yeteneklerini birleştiren APT. Stratejik amacı Rusya'nın savaş ve güvenlik hedeflerini desteklemek, rakiplerin operasyonel kapasitesini zayıflatmak; taktik amacı bilgi edinme ve operasyonel kesinti olabilir. 2015–2016 Ukrayna elektrik sektörü ve NotPetya önemli tarihsel vakalardır. Alt kümelerin tüm eylemleri otomatik olarak bütün APT44'e atfedilmemelidir.\nHedef coğrafya: Ukrayna, NATO ülkeleri, Gürcistan, Küresel (dolaylı etkiler). Sektörler: Enerji, Kamu, Savunma, Lojistik, Kritik altyapı. Motivasyonlar: Siber casusluk; Askerî istihbarat; Siber sabotaj; Etki operasyonları.\nDurum (30.12.2026): FAAL — 2026 dönemi. Son gözlem / kaynak dönemi: 12.08.2026 (resmî duyuru). Son belgelenen faaliyet veya önemli gelişme: Ukrayna SSSCIP 12 Ağustos 2026'da Sandworm alt kümesi UAC-0145'in BT uzmanlarına yönelik sosyal mühendisliğini raporladı. 2017 NotPetya, küresel ticari ve lojistik kesintilerin tarihsel örneğidir.\nGenel yöntemler: Casusluk, hizmet kesintisi, veri silici zararlı yazılımlar ve bilgi operasyonları.",
+    "association": "Rusya GRU Birim 74455 (GTsST); resmî atıf.",
+    "motivations": [
+      "Siber casusluk",
+      "Askerî istihbarat",
+      "Siber sabotaj",
+      "Etki operasyonları"
+    ],
+    "targets": [
+      "Ukrayna",
+      "NATO ülkeleri",
+      "Gürcistan",
+      "Küresel (dolaylı etkiler)"
+    ],
+    "sectors": [
+      "Enerji",
+      "Kamu",
+      "Savunma",
+      "Lojistik",
+      "Kritik altyapı"
+    ],
+    "activityStatus": "FAAL — 2026 dönemi",
+    "lastObserved": "12.08.2026 (resmî duyuru)",
+    "lastOperation": "Ukrayna SSSCIP 12 Ağustos 2026'da Sandworm alt kümesi UAC-0145'in BT uzmanlarına yönelik sosyal mühendisliğini raporladı. 2017 NotPetya, küresel ticari ve lojistik kesintilerin tarihsel örneğidir.",
+    "techniques": [
+      "Casusluk, hizmet kesintisi, veri silici zararlı yazılımlar ve bilgi operasyonları."
+    ],
+    "reviewedOn": "30.12.2026",
+    "sources": [
+      {
+        "title": "attack.mitre.org — G0034",
+        "url": "https://attack.mitre.org/groups/G0034/"
+      },
+      {
+        "title": "www.cisa.gov — aa22 110a",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+      },
+      {
+        "title": "cloud.google.com — apt44 unearthing sandworm",
+        "url": "https://cloud.google.com/blog/topics/threat-intelligence/apt44-unearthing-sandworm?linkId=9627235"
+      },
+      {
+        "title": "www.kmu.gov.ua — derzhspetszviazku zasterihaie pro khakerske uhrupovannia iake zastosovuie prosunuti metody sotsialnoi inzhenerii pid zah",
+        "url": "https://www.kmu.gov.ua/news/derzhspetszviazku-zasterihaie-pro-khakerske-uhrupovannia-iake-zastosovuie-prosunuti-metody-sotsialnoi-inzhenerii-pid-zahrozoiu-fakhivtsi-it-sfery"
+      }
+    ]
   },
   {
     "id": "ru-berserk-bear-federal-guvenlik-servisi",
     "name": "Berserk Bear / Federal Güvenlik Servisi",
-    "aliases": [],
+    "aliases": [
+      "Dragonfly (ilişkili küme)",
+      "Energetic Bear",
+      "Crouching Yeti",
+      "TEMP.Isotope"
+    ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "Rusya Federal Güvenlik Servisi\r\nGenel bakış: KGB'nin halefi olan FSB, Birleşik Krallık ve ABD enerji şirketleri dahil enerji sektörüne,\r\nABD havacılık kuruluşlarına, ABD kamu ve askerî personeline, özel kuruluşlara, siber güvenlik\r\nşirketlerine ve gazetecilere yönelik kötü niyetli siber operasyonlar yürütmüştür. FSB'nin siber casusluk\r\nodaklı görevleri suçlu bilgisayar korsanlarına verdiği bilinmektedir; aynı kişiler bağımsız olarak kesintiye\r\nyol açan fidye yazılımı ve kimlik avı kampanyalarından da sorumlu olmuştur.\r\nSektör raporları FSB ile ilişkilendirilen üç faaliyet kümesi (intrusion set) tanımlamaktadır. Ancak ABD ve\r\nBirleşik Krallık hükümetleri bunlardan yalnızca BERSERK BEAR olarak bilinen kümeyi resmen FSB'ye\r\natfetmiştir.\r\n• BERSERK BEAR (Crouching Yeti, Dragonfly, Energetic Bear ve Temp.Isotope olarak da bilinir) sektör\r\nraporlarına göre geçmişte Batı Avrupa ve Kuzey Amerika'daki kuruluşları; eyalet, yerel, kabile ve\r\nbölgesel yönetimleri, enerji, ulaşım ve savunma sanayii sektörlerini hedeflemiştir. Su ve atık su\r\nsistemleri ile diğer kritik altyapıları da hedeflemiştir. Yaygın TTP'ler internete açık altyapı ve ağ\r\ncihazlarındaki açıkları aramayı, dışarıya açık web uygulamalarına kaba kuvvet (brute force) saldırıları\r\nyürütmeyi ve ele geçirilmiş altyapıyı (sıklıkla hedefin ziyaret ettiği veya sahibi olduğu siteleri)\r\nkullanmayı içerir (devamı sonraki sayfada).",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
-    "sources": []
+    "category": "APT, MITRE G0035 (ilişkili küme)",
+    "description": "Kategori: APT, MITRE G0035 (ilişkili küme). Ülke bağlantısı: FSB Merkez 16; Berserk Bear ve Dragonfly adları tam eşanlamlı kabul edilmemelidir.\nDragonfly ile ilişkili faaliyetler en az 2010'a uzanır. Stratejik amaç kritik sektörler ve hükümetlere ilişkin istihbarat edinmek, ileride kullanılabilecek erişim elde etmektir. Taktik odak ağ erişimi ve veri toplamadır; erişim, sabotajın gerçekleştiğinin kanıtı değildir. 2026'da bu belirli kümenin yeni operasyonu doğrulanmadı.\nHedef coğrafya: ABD, Birleşik Krallık, Batı Avrupa, Kuzey Amerika. Sektörler: Enerji, Su ve atık su, Ulaştırma, Havacılık, Savunma, Kamu. Motivasyonlar: Siber casusluk; Stratejik istihbarat toplama; Kritik altyapı erişimi.\nDurum (30.12.2026): 2025 ilişkili FSB faaliyeti; 2026 küme durumu belirsiz. Son gözlem / kaynak dönemi: 20.08.2025 (FSB Merkez 16 uyarısı). Son belgelenen faaliyet veya önemli gelişme: FBI 20 Ağustos 2025'te FSB Merkez 16'nın ağ cihazları ve kritik altyapıya yönelik faaliyetleri hakkında uyardı; Berserk Bear ve Dragonfly ayrı ama ilişkili kümeler olarak belirtilmiştir.\nGenel yöntemler: Ağ altyapısı kompromizesi, tedarik zinciri ihlali, hedefli kimlik avı ve casusluk.",
+    "association": "FSB Merkez 16; Berserk Bear ve Dragonfly adları tam eşanlamlı kabul edilmemelidir.",
+    "motivations": [
+      "Siber casusluk",
+      "Stratejik istihbarat toplama",
+      "Kritik altyapı erişimi"
+    ],
+    "targets": [
+      "ABD",
+      "Birleşik Krallık",
+      "Batı Avrupa",
+      "Kuzey Amerika"
+    ],
+    "sectors": [
+      "Enerji",
+      "Su ve atık su",
+      "Ulaştırma",
+      "Havacılık",
+      "Savunma",
+      "Kamu"
+    ],
+    "activityStatus": "2025 ilişkili FSB faaliyeti; 2026 küme durumu belirsiz",
+    "lastObserved": "20.08.2025 (FSB Merkez 16 uyarısı)",
+    "lastOperation": "FBI 20 Ağustos 2025'te FSB Merkez 16'nın ağ cihazları ve kritik altyapıya yönelik faaliyetleri hakkında uyardı; Berserk Bear ve Dragonfly ayrı ama ilişkili kümeler olarak belirtilmiştir.",
+    "techniques": [
+      "Ağ altyapısı kompromizesi, tedarik zinciri ihlali, hedefli kimlik avı ve casusluk."
+    ],
+    "reviewedOn": "30.12.2026",
+    "sources": [
+      {
+        "title": "attack.mitre.org — G0035",
+        "url": "https://attack.mitre.org/groups/G0035/"
+      },
+      {
+        "title": "www.cisa.gov — aa22 110a",
+        "url": "https://www.cisa.gov/news-events/cybersecurity-advisories/aa22-110a"
+      },
+      {
+        "title": "www.fbi.gov — russian government cyber actors targeting networking devices critical infrastructure",
+        "url": "https://www.fbi.gov/investigate/cyber/alerts/2025/russian-government-cyber-actors-targeting-networking-devices-critical-infrastructure"
+      },
+      {
+        "title": "www.justice.gov — four russian government employees charged two historical hacking campaigns targeting critical",
+        "url": "https://www.justice.gov/archives/opa/pr/four-russian-government-employees-charged-two-historical-hacking-campaigns-targeting-critical"
+      }
+    ]
   },
   {
     "id": "ru-gamaredon-group-aqua-blizzard",
@@ -1366,26 +1527,30 @@ export const publicActors: readonly PublicActor[] = [
       "NastyShrew"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "MITRE ATT&CK: G0047. En az 2013'ten beri faaliyet gösteren, Ukrayna hükümeti tarafından Rusya FSB Merkez 18'e atfedilen APT. Operasyon konumu olarak işgal altındaki Kırım değerlendiriliyor; bu coğrafi değerlendirme siyasi statü iddiası değildir. Hedef coğrafya: öncelikle Ukrayna. Sektörler: kamu, askeri, kolluk, yargı ve STK. 29.12.2026 değerlendirmesi: FAAL, ETKİNLİK HACMİ AZALMIŞ — yüksek güven (ESET'in kapsadığı dönem için). 2025 yoğun faaliyet, 2026 Mayıs ortası–Eylül telemetrisinde düşüşe rağmen yeni araç ve Turla işbirliği gözlemi. Düşüşün nedeni kesinleşmedi. İzleme: faaliyet hacmi, yeni hedeflemeler ve aktör işbirliği.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "APT, MITRE G0047",
+    "description": "Kategori: APT, MITRE G0047. Ülke bağlantısı: Ukrayna tarafından Rusya FSB Merkez 18'e atfedildi; işgal altındaki Kırım'dan faaliyet değerlendirmesi siyasi statü iddiası değildir.\nEn az 2013'ten beri belgelenen APT. Stratejik amacı Ukrayna'nın askerî, siyasi ve güvenlik faaliyetlerine ilişkin istihbarat toplamak; taktik amacı hassas dosya ve kurumsal bilgiye erişmektir. 2026 ESET gözlemi yüksek güvenli dönemsel faaliyet kanıtıdır; hacim düşüşünün nedeni kesinleşmedi.\nHedef coğrafya: Ukrayna. Sektörler: Kamu, Savunma, Kolluk, Yargı, Sivil toplum. Motivasyonlar: Siber casusluk; Ukrayna savaşıyla ilişkili istihbarat toplama.\nDurum (30.12.2026): FAAL — 2026 döneminde hacim düşüşü. Son gözlem / kaynak dönemi: Mayıs ortası–Eylül 2026. Son belgelenen faaliyet veya önemli gelişme: ESET'in bu dönemdeki telemetrisi Gamaredon faaliyetinde düşüşe rağmen Turla ile işbirliğini ve yeni araç kullanımını belgeledi.\nGenel yöntemler: Hedefli kimlik avı, casus yazılım ve hassas veri toplama.",
+    "association": "Ukrayna tarafından Rusya FSB Merkez 18'e atfedildi; işgal altındaki Kırım'dan faaliyet değerlendirmesi siyasi statü iddiası değildir.",
     "motivations": [
       "Siber casusluk",
       "Ukrayna savaşıyla ilişkili istihbarat toplama"
     ],
     "targets": [
-      "öncelikle Ukrayna"
+      "Ukrayna"
     ],
     "sectors": [
-      "kamu, askeri, kolluk, yargı ve STK. 29.12.2026 değerlendirmesi: FAAL, ETKİNLİK HACMİ AZALMIŞ — yüksek güven (ESET'in kapsadığı dönem için). 2025 yoğun faaliyet, 2026 Mayıs ortası–Eylül telemetrisinde düşüşe rağmen yeni araç ve Turla işbirliği gözlemi"
+      "Kamu",
+      "Savunma",
+      "Kolluk",
+      "Yargı",
+      "Sivil toplum"
     ],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
+    "activityStatus": "FAAL — 2026 döneminde hacim düşüşü",
+    "lastObserved": "Mayıs ortası–Eylül 2026",
+    "lastOperation": "ESET'in bu dönemdeki telemetrisi Gamaredon faaliyetinde düşüşe rağmen Turla ile işbirliğini ve yeni araç kullanımını belgeledi.",
     "techniques": [
-      "Genel tarihsel yöntemler: hedefli kimlik avı, zararlı yazılım, hassas veri ve dosya hırsızlığı."
+      "Hedefli kimlik avı, casus yazılım ve hassas veri toplama."
     ],
-    "reviewedOn": "Not specified separately in CİTEM",
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "attack.mitre.org — G0047",
@@ -1410,21 +1575,26 @@ export const publicActors: readonly PublicActor[] = [
     "name": "SCULLY SPIDER",
     "aliases": [],
     "countryCode": "RU",
-    "category": "Cybercrime / reported cluster",
-    "description": "28.12.2026 — MALWARE EKOSİSTEMİNDE DÖNÜŞ — YÜKSEK güven (DanaBot); aktör devamlılığı ORTA/DÜŞÜK. Mayıs 2025 kolluk operasyonundan sonra Lumen Kasım 2025'te DanaBot'un geri dönüşünü raporladı. DOJ Rusya merkezli suç örgütü suçlamalarını açıkladı; hüküm değildir. Aynı operatörler veya 2026 saldırı başarısı doğrulanmadı. İzleme: yeni kampanya ve operatör bağlantıları.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "Siber suç / bildirilen küme",
+    "description": "Kategori: Siber suç / bildirilen küme. Ülke bağlantısı: DOJ, Rusya merkezli suç örgütü iddiası; yargı süreci, mahkûmiyet veya devlet sponsorluğu kanıtı değildir.\nDanaBot ile ilişkilendirilen finansal motivasyonlu suç kümesi. Stratejik amaç dolandırıcılık ve suç altyapısından gelir elde etmek; taktik amaç kimlik ve finansal bilgileri ele geçirmek. Küresel mağdurların olduğu DOJ tarafından bildirildi. 2026 yeni operasyon başarısı ve örgütsel devamlılık bu incelemede doğrulanmadı.\nHedef coğrafya: Küresel. Sektörler: Finansal hizmetler, Kurumsal ve bireysel kullanıcılar. Motivasyonlar: Finansal kazanç.\nDurum (30.12.2026): 2025 malware dönüşü bildirildi; operatör devamlılığı belirsiz. Son gözlem / kaynak dönemi: Kasım 2025 (DanaBot dönüşü; kayıtlı Lumen raporu). Son belgelenen faaliyet veya önemli gelişme: ABD DOJ 22 Mayıs 2025'te Rusya merkezli olduğu iddia edilen DanaBot suç örgütüne ilişkin suçlamaları açıkladı. CİTEM'deki Lumen raporu Kasım 2025 dönüşünü kaydediyor; aynı operatörler doğrulanmadı.\nGenel yöntemler: Finansal zararlı yazılım, bilgi hırsızlığı ve suç amaçlı botnet erişimi (tarihsel).",
+    "association": "DOJ, Rusya merkezli suç örgütü iddiası; yargı süreci, mahkûmiyet veya devlet sponsorluğu kanıtı değildir.",
     "motivations": [
       "Finansal kazanç"
     ],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "MALWARE EKOSİSTEMİNDE DÖNÜŞ",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [
-      "Tarihsel finansal zararlı yazılım ve bilgi hırsızlığı."
+    "targets": [
+      "Küresel"
     ],
-    "reviewedOn": "28.12.2026",
+    "sectors": [
+      "Finansal hizmetler",
+      "Kurumsal ve bireysel kullanıcılar"
+    ],
+    "activityStatus": "2025 malware dönüşü bildirildi; operatör devamlılığı belirsiz",
+    "lastObserved": "Kasım 2025 (DanaBot dönüşü; kayıtlı Lumen raporu)",
+    "lastOperation": "ABD DOJ 22 Mayıs 2025'te Rusya merkezli olduğu iddia edilen DanaBot suç örgütüne ilişkin suçlamaları açıkladı. CİTEM'deki Lumen raporu Kasım 2025 dönüşünü kaydediyor; aynı operatörler doğrulanmadı.",
+    "techniques": [
+      "Finansal zararlı yazılım, bilgi hırsızlığı ve suç amaçlı botnet erişimi (tarihsel)."
+    ],
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "cisa.gov — aa22 110a",
@@ -1458,27 +1628,34 @@ export const publicActors: readonly PublicActor[] = [
       "Gossamer Bear"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "MITRE ATT&CK: G1033. Rusya bağlantılı devlet destekli tehdit aktörü; UK NCSC ve ortak kurumlar FSB Merkez 18'e bağlılığını neredeyse kesin olarak değerlendirir. MITRE en az 2019, GTIG kimlik avı takibi 2015'ten itibaren bildiriyor; başlangıç farklılığı kaynak kapsamından kaynaklanabilir. Hedef coğrafya: ABD, Birleşik Krallık, diğer NATO ve Rusya'ya komşu ülkeler. Sektörler: kamu, savunma, akademi, düşünce kuruluşları, STK ve politika uzmanları. 29.12.2026 değerlendirmesi: FAAL — yüksek güven (2026 dönemi için). Mandiant 17.11.2026 raporunda COLD RELIC adlandırmasını ve ABD merkezli ayrı kuruluşlardaki 2025 sonu/2026 olaylarını bildirdi. Kesin 2026 olay günü açıklanmadı. İzleme: yeni doğrulanmış hedefleme ve sağlayıcı adlandırma değişiklikleri.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "APT, MITRE G1033",
+    "description": "Kategori: APT, MITRE G1033. Ülke bağlantısı: UK NCSC ve ortakları FSB Merkez 18 ile bağlantısını neredeyse kesin olarak değerlendirir.\nGTIG en az 2015'ten beri kimlik avı faaliyetini takip ediyor; MITRE başlangıcı en az 2019 olarak verir. Stratejik amaç Rus hükümeti için siyasi ve stratejik öneme sahip bilgi edinmek, seçilmiş bilgi ifşalarıyla etkiye zemin hazırlamak; taktik odak bireylerin ve kuruluşların hesaplarından istihbarat toplamaktır. 2026 Mandiant olay incelemesi yüksek güvenli faaliyet kanıtıdır; tüm etki sonuçları bilinmiyor.\nHedef coğrafya: ABD, Birleşik Krallık, NATO ülkeleri, Rusya'ya komşu ülkeler. Sektörler: Kamu, Savunma, Akademi, Düşünce kuruluşları, Sivil toplum. Motivasyonlar: Siber casusluk; Bilgi toplama; Etki faaliyetleri.\nDurum (30.12.2026): FAAL — 2026 dönemi. Son gözlem / kaynak dönemi: 2026 (17.11.2026 raporu). Son belgelenen faaliyet veya önemli gelişme: Mandiant, 2025 sonu ve 2026'da ayrı ABD kuruluşlarında gerçekleşen bağlantılı bulut kompromizelerini raporladı; kesin olay günü açıklanmadı.\nGenel yöntemler: Hedefli kimlik avı, kurumsal kimlik taklidi, hesap kompromizesi ve casusluk.",
+    "association": "UK NCSC ve ortakları FSB Merkez 18 ile bağlantısını neredeyse kesin olarak değerlendirir.",
     "motivations": [
       "Siber casusluk",
       "Bilgi toplama",
       "Etki faaliyetleri"
     ],
     "targets": [
-      "ABD, Birleşik Krallık, diğer NATO ve Rusya'ya komşu ülkeler"
+      "ABD",
+      "Birleşik Krallık",
+      "NATO ülkeleri",
+      "Rusya'ya komşu ülkeler"
     ],
     "sectors": [
-      "kamu, savunma, akademi, düşünce kuruluşları, STK ve politika uzmanları. 29.12.2026 değerlendirmesi: FAAL — yüksek güven (2026 dönemi için)"
+      "Kamu",
+      "Savunma",
+      "Akademi",
+      "Düşünce kuruluşları",
+      "Sivil toplum"
     ],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
+    "activityStatus": "FAAL — 2026 dönemi",
+    "lastObserved": "2026 (17.11.2026 raporu)",
+    "lastOperation": "Mandiant, 2025 sonu ve 2026'da ayrı ABD kuruluşlarında gerçekleşen bağlantılı bulut kompromizelerini raporladı; kesin olay günü açıklanmadı.",
     "techniques": [
-      "Genel tarihsel yöntemler: hedefli kimlik avı, kimlik bilgisi hırsızlığı, taklit ve bulut hesabı kompromizesi."
+      "Hedefli kimlik avı, kurumsal kimlik taklidi, hesap kompromizesi ve casusluk."
     ],
-    "reviewedOn": "Not specified separately in CİTEM",
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "attack.mitre.org — G1033",
@@ -1498,38 +1675,72 @@ export const publicActors: readonly PublicActor[] = [
     "id": "ru-temp-veles-rusya-savunma-bakanligi-kimya-ve-mekanik-merkezi-bilimsel-arastirma-enstitusu",
     "name": "Temp.Veles / Rusya Savunma Bakanlığı, Kimya ve Mekanik Merkezi Bilimsel Araştırma Enstitüsü",
     "aliases": [
-      "XENOTIME."
+      "XENOTIME"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "Rusya Savunma Bakanlığı, Kimya ve Mekanik Merkezi Bilimsel Araştırma Enstitüsü\r\nGenel bakış: TsNIIKhM, kendi internet sayfasında belirtildiği üzere Rusya Savunma Bakanlığına (MOD)\r\nbağlı bir araştırma kuruluşudur. Enstitüyle ilişkilendirilen aktörler yıkıcı ICS zararlı yazılımları\r\ngeliştirmiştir.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
-    "sources": []
+    "category": "APT / ICS, MITRE G0088",
+    "description": "Kategori: APT / ICS, MITRE G0088. Ülke bağlantısı: Rusya Savunma Bakanlığına bağlı TsNIIKhM ile ilişkilendirildi; XENOTIME örtüşen sağlayıcı adlandırmasıdır.\nTRITON vakasıyla 2017'den itibaren kamuya açık belgelerde izlenen kritik altyapı odaklı küme. Stratejik amacı endüstriyel tesislerin kontrol ve güvenlik işlevlerine yönelik zarar verme kabiliyeti elde etmek olarak değerlendirilir; amaç ve gerçekleşen etki ayrı değerlendirilmelidir. DOJ 2022'de enstitü çalışanı hakkında suçlama açıkladı; bu mahkûmiyet değildir. Daha yeni saldırı veya güncel operatör durumu doğrulanmadı.\nHedef coğrafya: Orta Doğu, ABD. Sektörler: Petrol ve gaz, Enerji, Endüstriyel kontrol sistemleri. Motivasyonlar: Siber sabotaj; Kritik altyapı erişimi.\nDurum (30.12.2026): BELİRSİZ — yeni faaliyet doğrulanmadı. Son gözlem / kaynak dönemi: 2019 (şüpheli ilişkili kampanya). Son belgelenen faaliyet veya önemli gelişme: 2017'de Orta Doğu'daki bir petrol rafinerisinin endüstriyel güvenlik sistemleri TRITON ile hedeflendi. MITRE 2019'da ilişkili olabileceği değerlendirilen ayrı bir IT erişim kampanyasını kaydeder. 2022 iddianamesi tarihsel olaylara ilişkindir.\nGenel yöntemler: Endüstriyel kontrol sistemlerine yetkisiz erişim ve güvenlik sistemi manipülasyonu (tarihsel).",
+    "association": "Rusya Savunma Bakanlığına bağlı TsNIIKhM ile ilişkilendirildi; XENOTIME örtüşen sağlayıcı adlandırmasıdır.",
+    "motivations": [
+      "Siber sabotaj",
+      "Kritik altyapı erişimi"
+    ],
+    "targets": [
+      "Orta Doğu",
+      "ABD"
+    ],
+    "sectors": [
+      "Petrol ve gaz",
+      "Enerji",
+      "Endüstriyel kontrol sistemleri"
+    ],
+    "activityStatus": "BELİRSİZ — yeni faaliyet doğrulanmadı",
+    "lastObserved": "2019 (şüpheli ilişkili kampanya)",
+    "lastOperation": "2017'de Orta Doğu'daki bir petrol rafinerisinin endüstriyel güvenlik sistemleri TRITON ile hedeflendi. MITRE 2019'da ilişkili olabileceği değerlendirilen ayrı bir IT erişim kampanyasını kaydeder. 2022 iddianamesi tarihsel olaylara ilişkindir.",
+    "techniques": [
+      "Endüstriyel kontrol sistemlerine yetkisiz erişim ve güvenlik sistemi manipülasyonu (tarihsel)."
+    ],
+    "reviewedOn": "30.12.2026",
+    "sources": [
+      {
+        "title": "attack.mitre.org — G0088",
+        "url": "https://attack.mitre.org/groups/G0088/"
+      },
+      {
+        "title": "attack.mitre.org — C0032",
+        "url": "https://attack.mitre.org/campaigns/C0032/"
+      },
+      {
+        "title": "www.cisa.gov — AA22 083A TTPs of Indicted State Sponsored Russian Cyber Actors Targeting the Energy Sector.pdf",
+        "url": "https://www.cisa.gov/sites/default/files/publications/AA22-083A_TTPs_of_Indicted_State-Sponsored_Russian_Cyber_Actors_Targeting_the_Energy_Sector.pdf"
+      },
+      {
+        "title": "www.justice.gov — four russian government employees charged two historical hacking campaigns targeting critical",
+        "url": "https://www.justice.gov/archives/opa/pr/four-russian-government-employees-charged-two-historical-hacking-campaigns-targeting-critical"
+      }
+    ]
   },
   {
     "id": "ru-the-coomingproject",
     "name": "The CoomingProject",
     "aliases": [],
     "countryCode": "RU",
-    "category": "Cybercrime / reported cluster",
-    "description": "The CoomingProject\r\nGenel bakış: CoomingProject, sızdırılmış verileri yayımlayarak veya yayımlama tehdidinde bulunarak\r\nmağdurlardan şantajla para alan suç grubudur. Veri sızıntısı sitesi Ağustos 2021'de açılmıştır.[\n\n28.12.2026 — MUHTEMELEN İNAKTİF — DÜŞÜK/ORTA güven. 2023 raporunda iletişim kanalının inaktif olduğu bildirildi. 28.12.2026 itibarıyla daha yeni güvenilir operasyon kanıtı bu taramada bulunmadı. Rusya yanlısı olarak CISA kapsamına alınmış; operatörlerin fiziksel kökeni ve devlet bağı doğrulanmadı. İzleme: güvenilir araştırmada yeniden ortaya çıkış veya doğrulanmış saldırı.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
-    "motivations": [],
+    "category": "Siber suç / veri şantajı",
+    "description": "Kategori: Siber suç / veri şantajı. Ülke bağlantısı: CISA Rusya yanlısı bağlamında listeler; operatör kökeni ve devlet bağı doğrulanmadı.\n2021 Ağustos'ta veri sızıntısı sitesi açılan suç grubu. Stratejik amacı finansal kazanç, taktik amacı ifşa tehdidiyle mağdurlardan ödeme almaktır. Hedef ülke ve sektör dağılımını belirleyecek yeterli doğrulanmış veri yoktur. Daha yeni güçlü faaliyet kanıtı bulunmadı; inaktiflik kesin değildir.\nHedef coğrafya: Doğrulanmış dağılım bilinmiyor. Sektörler: Doğrulanmış dağılım bilinmiyor. Motivasyonlar: Finansal kazanç; Veri şantajı.\nDurum (30.12.2026): MUHTEMELEN İNAKTİF — düşük/orta güven. Son gözlem / kaynak dönemi: 2023 (kanal durumu raporu). Son belgelenen faaliyet veya önemli gelişme: Recorded Future Şubat 2023'te iletişim kanalının artık etkin olmadığını bildirdi; bu bir saldırı tarihi değildir. Son doğrulanmış saldırı günü bilinmiyor.\nGenel yöntemler: Veri sızıntısı ve sızdırma tehdidiyle şantaj (tarihsel).",
+    "association": "CISA Rusya yanlısı bağlamında listeler; operatör kökeni ve devlet bağı doğrulanmadı.",
+    "motivations": [
+      "Finansal kazanç",
+      "Veri şantajı"
+    ],
     "targets": [],
     "sectors": [],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [],
-    "reviewedOn": "Not specified separately in CİTEM",
+    "activityStatus": "MUHTEMELEN İNAKTİF — düşük/orta güven",
+    "lastObserved": "2023 (kanal durumu raporu)",
+    "lastOperation": "Recorded Future Şubat 2023'te iletişim kanalının artık etkin olmadığını bildirdi; bu bir saldırı tarihi değildir. Son doğrulanmış saldırı günü bilinmiyor.",
+    "techniques": [
+      "Veri sızıntısı ve sızdırma tehdidiyle şantaj (tarihsel)."
+    ],
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "nsarchive.gwu.edu — 2023 02 24 Recorded Future Russia%27s War against Ukraine Disrupts Cybercriminal Ecosystem via websi",
@@ -1548,22 +1759,27 @@ export const publicActors: readonly PublicActor[] = [
       "XakNet"
     ],
     "countryCode": "RU",
-    "category": "Hacktivist / reported cluster",
-    "description": "28.12.2026 — GÜNCEL FAALİYET BELİRSİZ — ORTA güven. Mandiant Nisan 2024 güncellemesi bazı sahiplenilen operasyonları APT44 ile ilişkilendiriyor. 19.12.2024 Ukrayna olayına LevelBlue XakNet atfı yapıyor; SBU Rus askeri istihbaratı bağlantısı bildiriyor ama XakNet adını vermiyor. Google 2026 geçmiş persona olarak anıyor. Güncel operasyon ve fiziksel köken teyit edilmedi. İzleme: bağımsız olay atfı, yeni kanal faaliyeti ve devlet bağlantısının kapsamı.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "Hacktivizm / ilişkili persona",
+    "description": "Kategori: Hacktivizm / ilişkili persona. Ülke bağlantısı: Rusya yanlısı persona; Mandiant APT44 ile koordinasyonu orta güvenle değerlendirdi; fiziksel köken ve tüm olayların atfı belirsiz.\n2022'de Ukrayna savaşı bağlamında belgelenen persona. Stratejik amaç Rusya yanlısı bilgi etkisini ve savaş bağlamında baskıyı desteklemek olarak değerlendirilir; taktik amaç sızdırılan verileri yayımlamak ve operasyonları sahiplenmektir. 2026 yeni saldırı kanıtı bu incelemede doğrulanmadı; kanal iddiaları tek başına başarı ispatı değildir.\nHedef coğrafya: Ukrayna. Sektörler: Kamu, Kritik altyapı. Motivasyonlar: Rusya yanlısı etki faaliyetleri; Hacktivizm.\nDurum (30.12.2026): GÜNCEL FAALİYET BELİRSİZ. Son gözlem / kaynak dönemi: 2024 Aralık (ikincil atıf). Son belgelenen faaliyet veya önemli gelişme: Mandiant 2022 araştırması ve 2024 güncellemesi APT44 ile koordinasyona ilişkin kanıt sundu. LevelBlue Aralık 2024 Ukrayna olayını XakNet ile ilişkilendirdi; SBU Rus istihbaratı bağlantısı bildirdi ancak XakNet'i adlandırmadı.\nGenel yöntemler: Veri sızıntısı, kamuya açık saldırı sahiplenmeleri ve bilgi etkisi (tarihsel).",
+    "association": "Rusya yanlısı persona; Mandiant APT44 ile koordinasyonu orta güvenle değerlendirdi; fiziksel köken ve tüm olayların atfı belirsiz.",
     "motivations": [
       "Rusya yanlısı etki faaliyetleri",
       "Hacktivizm"
     ],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "GÜNCEL FAALİYET BELİRSİZ",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
-    "techniques": [
-      "Tarihsel veri sızdırma ve kamuya açık sahiplenme; tüm olaylar için devlet atfı yapılmamalı."
+    "targets": [
+      "Ukrayna"
     ],
-    "reviewedOn": "28.12.2026",
+    "sectors": [
+      "Kamu",
+      "Kritik altyapı"
+    ],
+    "activityStatus": "GÜNCEL FAALİYET BELİRSİZ",
+    "lastObserved": "2024 Aralık (ikincil atıf)",
+    "lastOperation": "Mandiant 2022 araştırması ve 2024 güncellemesi APT44 ile koordinasyona ilişkin kanıt sundu. LevelBlue Aralık 2024 Ukrayna olayını XakNet ile ilişkilendirdi; SBU Rus istihbaratı bağlantısı bildirdi ancak XakNet'i adlandırmadı.",
+    "techniques": [
+      "Veri sızıntısı, kamuya açık saldırı sahiplenmeleri ve bilgi etkisi (tarihsel)."
+    ],
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "cisa.gov — aa22 110a",
@@ -1603,26 +1819,33 @@ export const publicActors: readonly PublicActor[] = [
       "BELUGASTURGEON"
     ],
     "countryCode": "RU",
-    "category": "State-linked / APT",
-    "description": "MITRE ATT&CK: G0010. Rusya FSB Merkez 16 ile ilişkilendirilen devlet destekli APT; en az 2004'ten beri kayıtlı. Hedef coğrafya: küresel; NATO hükümetleri, Ukrayna, Moskova'daki yabancı diplomatik kuruluşlar (konum ile kurum aidiyeti ayrıdır). Sektörler: kamu, diplomasi, savunma, araştırma ve eğitim. 29.12.2026 değerlendirmesi: FAAL — yüksek güven (2026 dönemi için). ESET Nisan–Eylül 2026 döneminde Gamaredon ile operasyonel işbirliğinin sürdüğünü raporluyor; Microsoft 11.12.2026 yeni teknik araştırma yayımladı. Aralık yayın tarihi yeni saldırı tarihi değildir. İzleme: yeni bağımsız olaylar, diplomatik hedefleme ve GAMAREDON işbirliği.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "APT, MITRE G0010",
+    "description": "Kategori: APT, MITRE G0010. Ülke bağlantısı: Rusya FSB Merkez 16 ile ilişkili; diplomatik kurumların bulunduğu konum ile aidiyeti ayrıdır.\nEn az 2004'ten beri belgelenen APT. Stratejik amacı yabancı hükümet ve diplomatik ilişkiler hakkında uzun süreli istihbarat edinmek; taktik odak hassas ağlara kalıcı erişim ve veri toplamadır. 2026 ESET telemetrisi dönemsel faaliyet için yüksek güven sağlıyor; her hedefin etkilenme sonucu bilinmiyor.\nHedef coğrafya: Küresel, NATO ülkeleri, Ukrayna, Moskova'daki yabancı diplomatik kuruluşlar. Sektörler: Kamu, Diplomasi, Savunma, Araştırma, Eğitim. Motivasyonlar: Siber casusluk; Stratejik istihbarat toplama.\nDurum (30.12.2026): FAAL — 2026 dönemi. Son gözlem / kaynak dönemi: Nisan–Eylül 2026. Son belgelenen faaliyet veya önemli gelişme: ESET Nisan–Eylül 2026'da Gamaredon ile operasyonel işbirliğini raporladı. Microsoft'un 11 Aralık 2026 teknik araştırması yeni saldırı tarihi olarak alınmamalıdır.\nGenel yöntemler: Hedefli kimlik avı, casus yazılım, uzun süreli ağ erişimi ve bilgi toplama.",
+    "association": "Rusya FSB Merkez 16 ile ilişkili; diplomatik kurumların bulunduğu konum ile aidiyeti ayrıdır.",
     "motivations": [
       "Siber casusluk",
       "Stratejik istihbarat toplama"
     ],
     "targets": [
-      "küresel; NATO hükümetleri, Ukrayna, Moskova'daki yabancı diplomatik kuruluşlar (konum ile kurum aidiyeti ayrıdır)"
+      "Küresel",
+      "NATO ülkeleri",
+      "Ukrayna",
+      "Moskova'daki yabancı diplomatik kuruluşlar"
     ],
     "sectors": [
-      "kamu, diplomasi, savunma, araştırma ve eğitim. 29.12.2026 değerlendirmesi: FAAL — yüksek güven (2026 dönemi için)"
+      "Kamu",
+      "Diplomasi",
+      "Savunma",
+      "Araştırma",
+      "Eğitim"
     ],
-    "activityStatus": "Not specified separately in CİTEM",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
+    "activityStatus": "FAAL — 2026 dönemi",
+    "lastObserved": "Nisan–Eylül 2026",
+    "lastOperation": "ESET Nisan–Eylül 2026'da Gamaredon ile operasyonel işbirliğini raporladı. Microsoft'un 11 Aralık 2026 teknik araştırması yeni saldırı tarihi olarak alınmamalıdır.",
     "techniques": [
-      "Genel tarihsel yöntemler: hedefli kimlik avı, stratejik web sitesi kompromizesi, zararlı yazılımlar ve uzun süreli casusluk erişimi."
+      "Hedefli kimlik avı, casus yazılım, uzun süreli ağ erişimi ve bilgi toplama."
     ],
-    "reviewedOn": "Not specified separately in CİTEM",
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "attack.mitre.org — G0010",
@@ -1657,21 +1880,29 @@ export const publicActors: readonly PublicActor[] = [
       "TrickBot group"
     ],
     "countryCode": "RU",
-    "category": "Cybercrime / reported cluster",
-    "description": "28.12.2026 — PARÇALANMIŞ / FAALİYET DEVAMLILIĞI BELİRSİZ — YÜKSEK güven (tarihsel Rusya bağlantısı), ORTA güven (güncel yapı). IBM 2023 Conti sonrası ekosistem ilişkilerini belgeledi; AB 11.05.2026 yaptırım gerekçesinde faaliyet gelişimini belirtiyor, belirli yeni saldırı sunmuyor. Halef gruplar otomatik olarak WIZARD SPIDER sayılmaz. İzleme: bağımsız aktör atıfları ve örgütsel devamlılık.",
-    "association": "Russia — reported association; see profile for attribution caveats.",
+    "category": "Siber suç / fidye yazılımı ekosistemi",
+    "description": "Kategori: Siber suç / fidye yazılımı ekosistemi. Ülke bağlantısı: Tarihsel Rusya bağlantılı suç ekosistemi; halef gruplar otomatik olarak WIZARD SPIDER değildir.\nTrickBot/Conti ile ilişkili finansal motivasyonlu yapı 2016'dan itibaren belgelenmiştir. Stratejik amaç haksız finansal kazanç, taktik amaç veri ve sistem erişimi yoluyla dolandırıcılık veya şantajdır. 2022 sonrası yapılanma parçalanmıştır; eski üyelerin devam eden faaliyetleri özgün grubun bütünlüğünü kanıtlamaz. 2026 için yeni özgün grup operasyonu doğrulanmadı.\nHedef coğrafya: Küresel, Ukrayna. Sektörler: Finansal hizmetler, Kamu, Özel sektör. Motivasyonlar: Finansal kazanç; Veri şantajı.\nDurum (30.12.2026): PARÇALANMIŞ — örgütsel devamlılık belirsiz. Son gözlem / kaynak dönemi: 2023 (IBM örgütsel değerlendirmesi; 2026 yaptırım kaydı ayrı). Son belgelenen faaliyet veya önemli gelişme: IBM 2023'te Conti sonrası parçalanmayı ve üyelerin farklı yapılarda etkinliğini belgeledi. CİTEM'deki 11 Mayıs 2026 AB yaptırım kaydı yeni bir saldırı tarihi değildir.\nGenel yöntemler: TrickBot botnet, fidye yazılımı, bilgi hırsızlığı ve şantaj (tarihsel).",
+    "association": "Tarihsel Rusya bağlantılı suç ekosistemi; halef gruplar otomatik olarak WIZARD SPIDER değildir.",
     "motivations": [
-      "Finansal kazanç"
+      "Finansal kazanç",
+      "Veri şantajı"
     ],
-    "targets": [],
-    "sectors": [],
-    "activityStatus": "PARÇALANMIŞ / FAALİYET DEVAMLILIĞI BELİRSİZ",
-    "lastObserved": "Not specified separately in CİTEM",
-    "lastOperation": "Not specified separately in CİTEM",
+    "targets": [
+      "Küresel",
+      "Ukrayna"
+    ],
+    "sectors": [
+      "Finansal hizmetler",
+      "Kamu",
+      "Özel sektör"
+    ],
+    "activityStatus": "PARÇALANMIŞ — örgütsel devamlılık belirsiz",
+    "lastObserved": "2023 (IBM örgütsel değerlendirmesi; 2026 yaptırım kaydı ayrı)",
+    "lastOperation": "IBM 2023'te Conti sonrası parçalanmayı ve üyelerin farklı yapılarda etkinliğini belgeledi. CİTEM'deki 11 Mayıs 2026 AB yaptırım kaydı yeni bir saldırı tarihi değildir.",
     "techniques": [
-      "Tarihsel TrickBot botnet ve fidye yazılımı ekosistemi; Ukrayna hedeflemesi."
+      "TrickBot botnet, fidye yazılımı, bilgi hırsızlığı ve şantaj (tarihsel)."
     ],
-    "reviewedOn": "28.12.2026",
+    "reviewedOn": "30.12.2026",
     "sources": [
       {
         "title": "cisa.gov — aa22 110a",
