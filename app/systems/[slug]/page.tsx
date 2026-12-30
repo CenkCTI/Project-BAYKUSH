@@ -4,6 +4,7 @@ import { notFound } from "next/navigation";
 import { modules } from "../../modules";
 import CitemDetail from "./citem-detail";
 import IntelNodeDetail from "./intel-node-detail";
+import { RasatGlobalMap } from "../rasat/global-view/global-map";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
@@ -25,11 +26,17 @@ export default async function SystemPage({ params }: Props) {
       <Link className="back-link" href="/#systems">← Back to ecosystem</Link>
       <section className="detail-hero">
         <p className="eyebrow">SYSTEM {module.number} / {module.label}</p>
-        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : module.name}{slug === "rasat" && <em> / Reports</em>}</h1>
+        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : module.name}{slug === "rasat" && <em> / Research</em>}</h1>
         <span className="status" data-planned={module.status === "PLANNED"}>{module.status}</span>
         {slug !== "citem" && slug !== "intel-node" && <p className="detail-lead">{module.purpose}</p>}
       </section>
       {slug === "citem" ? <CitemDetail /> : slug === "intel-node" ? <IntelNodeDetail /> : slug === "rasat" ? (
+      <>
+      <section className="rasat-global-section" aria-labelledby="global-view-title">
+        <h2 id="global-view-title">Global Cyber Landscape</h2>
+        <p>Explore published cyber actor profiles by country, including reported associations, motivations, targeting and sources. This is a research catalogue, not a live attack feed.</p>
+        <RasatGlobalMap />
+      </section>
       <section className="detail-panel" aria-labelledby="publication-title">
         <p className="eyebrow">PUBLICATION ARCHIVE / 01</p>
         <article>
@@ -45,6 +52,7 @@ export default async function SystemPage({ params }: Props) {
           </div>
         </article>
       </section>
+      </>
       ) : <>
       <div className="detail-grid">
         <section className="detail-panel">
