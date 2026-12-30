@@ -1,0 +1,838 @@
+{
+  "ru-mummy-spider": {
+    "en": {
+      "category": "Cybercrime / reported cluster",
+      "overview": "Financially motivated cluster tracked as TA542/Mealybug, associated with Emotet since 2014. Strategic objective: profit; tactical focus: information theft and malware distribution. CISA lists it in a Russia-aligned context, not proof of origin or sponsorship. ESET reported 2022–2023 spam campaigns mainly targeting Japan, Italy, Spain, Mexico and South Africa, with activity pausing in early April 2023. Emotet returned in November 2021 after the January 2021 takedown. Targets globally include organizations and individuals. Techniques: malicious email, Emotet botnet and third-party malware distribution. Current operators unconfirmed; lack of observations does not prove inactivity.",
+      "techniques": "malicious email, Emotet botnet and third-party malware distribution",
+      "targets": "Global, Japan, Italy, Spain, Mexico, South Africa; organizations and individuals"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Klaster motywowany finansowo, śledzony jako TA542/Mealybug, związany z Emotet od 2014 r. Cel strategiczny: zysk; cel taktyczny: kradzież informacji i dystrybucja malware. CISA wskazuje kontekst prorosyjski, nie dowód pochodzenia ani sponsoringu. ESET opisał kampanie spamowe z lat 2022–2023 kierowane głównie na Japonię, Włochy, Hiszpanię, Meksyk i RPA; na początku kwietnia 2023 r. aktywność ustała w telemetrii. Emotet powrócił w listopadzie 2021 r. po operacji ze stycznia 2021 r. Cele globalne: organizacje i osoby. Techniki: złośliwe e-maile, botnet Emotet i dystrybucja malware osób trzecich. Bieżąca działalność operatorów niepotwierdzona; brak obserwacji nie dowodzi nieaktywności.",
+      "techniques": "złośliwe e-maile, botnet Emotet i dystrybucja malware osób trzecich",
+      "targets": "Globalnie, Japonia, Włochy, Hiszpania, Meksyk, RPA; organizacje i osoby"
+    }
+  },
+  "by-andromeda-spider": {
+    "en": {
+      "category": "Cybercrime infrastructure",
+      "overview": "Andromeda and Gamarue are malware/botnet names, not an established operator identity. Active since at least 2011; global opportunistic targeting of users and organizations for profit and malware distribution. A suspect was arrested in Belarus during the 29 November 2017 international takedown. This geographic link does not establish state sponsorship or all operators' origin. As of 29 December 2026, the original infrastructure was dismantled; renewed activity, operator continuity and the last attack date are unconfirmed.",
+      "techniques": "Malware distribution through botnets, opportunistic infections and financial crime",
+      "targets": "Worldwide; opportunistic targeting of users and organizations"
+    },
+    "pl": {
+      "category": "Infrastruktura cyberprzestępcza",
+      "overview": "Andromeda i Gamarue to nazwy złośliwego oprogramowania i botnetu, nie ustalona tożsamość operatorów. Działalność od co najmniej 2011 r.; globalne, oportunistyczne cele wśród użytkowników i organizacji, zysk i dystrybucja malware. Podczas międzynarodowej operacji 29 listopada 2017 r. zatrzymano podejrzanego na Białorusi. Nie dowodzi to sponsorowania państwowego ani pochodzenia wszystkich operatorów. Na 29 grudnia 2026 r. pierwotna infrastruktura pozostaje zlikwidowana; wznowienie działalności, ciągłość operatorów i data ostatniego ataku są niepotwierdzone.",
+      "techniques": "Dystrybucja malware przez botnety, oportunistyczne infekcje i przestępstwa finansowe",
+      "targets": "Globalnie; oportunistyczne cele wśród użytkowników i organizacji"
+    }
+  },
+  "by-belarusian-cyber-partisans": {
+    "en": {
+      "category": "Opposition hacktivists",
+      "overview": "Belarusian opposition collective active since 2020, not a state-sponsored APT; many members may be abroad. Targets Belarus and Russia, including government, transport, media and industry. Seeks pressure on Lukashenko's government and opposition to Russia's war (group claims and observed targeting). Activity signal in 2026: claimed the 29 October–1 November Rosstat incident with Silent Crow. Rosstat acknowledged the incident and publication delays; not all leak and impact claims were independently verified.",
+      "techniques": "Reported data leaks, website defacement, disruption and political influence",
+      "targets": "Belarus and Russia; government, transport, media, industry"
+    },
+    "pl": {
+      "category": "Haktywiści opozycyjni",
+      "overview": "Białoruski kolektyw opozycyjny aktywny od 2020 r., nie państwowa grupa APT; wielu członków może przebywać za granicą. Cele na Białorusi i w Rosji: administracja, transport, media i przemysł. Dąży do nacisku na rządy Łukaszenki i sprzeciwu wobec rosyjskiej wojny (deklaracje grupy i obserwowane cele). Sygnał aktywności w 2026 r.: wraz z Silent Crow przypisał sobie incydent Rosstatu z 29 października–1 listopada. Rosstat potwierdził incydent i opóźnienie publikacji, ale nie wszystkie twierdzenia o wycieku i skutkach zostały niezależnie zweryfikowane.",
+      "techniques": "Zgłaszane wycieki, modyfikacja stron, zakłócenia i wpływ polityczny",
+      "targets": "Białoruś i Rosja; administracja, transport, media, przemysł"
+    }
+  },
+  "by-moustachedbouncer": {
+    "en": {
+      "category": "APT",
+      "overview": "MITRE G1019; ESET assesses alignment with Belarusian interests with medium confidence, not proven state control or operator origin. Active since at least 2014; targeted foreign embassies in Belarus (two European, one South Asian and one African country, unnamed) for diplomatic and political intelligence. Activity in 2014–2022 is documented in ESET's 10 August 2023 report. Status on 29 December 2026: unclear; no newer operation confirmed in this review.",
+      "techniques": "Selective network traffic interference, spyware and sensitive data collection",
+      "targets": "Foreign embassies in Belarus; countries unnamed"
+    },
+    "pl": {
+      "category": "APT",
+      "overview": "MITRE G1019; ESET z umiarkowaną pewnością ocenia zgodność z interesami Białorusi, bez dowodu kontroli państwowej ani pochodzenia operatorów. Aktywność od co najmniej 2014 r.; celem były zagraniczne ambasady na Białorusi (dwa państwa europejskie, jedno południowoazjatyckie i jedno afrykańskie, bez nazw), w celu pozyskania wywiadu dyplomatycznego i politycznego. Działalność w latach 2014–2022 opisał ESET 10 sierpnia 2023 r. Status na 29 grudnia 2026 r.: niejasny, nie potwierdzono nowszej operacji.",
+      "techniques": "Selektywna ingerencja w ruch sieciowy, spyware i zbieranie danych wrażliwych",
+      "targets": "Zagraniczne ambasady na Białorusi; kraje nieujawnione"
+    }
+  },
+  "by-unc1151-frostyneighbor": {
+    "en": {
+      "category": "State-linked APT",
+      "overview": "Mandiant assesses Belarusian links with high confidence and military ties with medium confidence; Ghostwriter is a separate related influence campaign. Active since at least 2016, targeting Poland, Ukraine, Lithuania and Latvia: government, defense, media and political organizations. Collects political/military intelligence and supports influence operations. Active in 2026 (high confidence); exact scope unknown. ESET reported a destructive attack on a Ukrainian transport-related manufacturer in late May 2026; sabotage versus trace removal and Russian command remain unconfirmed.",
+      "techniques": "Spearphishing, credential theft, sensitive data collection, influence support and observed data deletion"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem",
+      "overview": "Mandiant ocenia powiązanie z Białorusią z wysoką pewnością, a z wojskiem ze średnią; Ghostwriter to odrębna, powiązana kampania wpływu. Aktywność od co najmniej 2016 r., cele w Polsce, Ukrainie, Litwie i Łotwie: administracja, obronność, media i organizacje polityczne. Pozyskuje wywiad polityczny i wojskowy oraz wspiera operacje wpływu. Aktywna w 2026 r. (wysoka pewność), dokładna skala nieznana. ESET opisał niszczący atak na ukraińskiego producenta związanego z transportem pod koniec maja 2026 r.; sabotaż lub zacieranie śladów oraz rosyjskie dowodzenie niepotwierdzone.",
+      "techniques": "Spearphishing, kradzież danych logowania, zbieranie danych wrażliwych, wsparcie wpływu i zaobserwowane usuwanie danych"
+    }
+  },
+  "by-winter-vivern": {
+    "en": {
+      "category": "APT",
+      "overview": "MITRE G1035. Aligned with Belarusian and Russian interests; state sponsorship and physical origin unknown. Map association does not exclude Russia. Active since at least December 2020. Targets Poland, Ukraine, Georgia, Lithuania, Italy, Slovakia, Uzbekistan and the US; government, defense, diplomacy, telecommunications and critical infrastructure. Seeks regional political and military intelligence. Last documented campaign targeted email systems of over 80 organizations in October–December 2023 (reported in 2024), especially Georgia, Poland and Ukraine. No 2025–2026 operation confirmed. TAG-70 is an overlapping activity cluster.",
+      "techniques": "Phishing, exploitation of internet-facing email systems, email collection",
+      "targets": "Poland, Ukraine, Georgia, Lithuania, Italy, Slovakia, Uzbekistan, USA; government, defense, diplomacy, telecom and critical infrastructure"
+    },
+    "pl": {
+      "category": "APT",
+      "overview": "MITRE G1035. Zgodność z interesami Białorusi i Rosji; sponsorowanie państwowe i fizyczne pochodzenie nieznane. Powiązanie na mapie nie wyklucza Rosji. Aktywność od co najmniej grudnia 2020 r. Cele: Polska, Ukraina, Gruzja, Litwa, Włochy, Słowacja, Uzbekistan i USA; administracja, obronność, dyplomacja, telekomunikacja i infrastruktura krytyczna. Cel strategiczny: regionalny wywiad polityczny i wojskowy. Ostatnia udokumentowana kampania dotyczyła poczty ponad 80 organizacji w październiku–grudniu 2023 r. (raport z 2024 r.), zwłaszcza w Gruzji, Polsce i Ukrainie. Brak potwierdzenia operacji w latach 2025–2026. TAG-70 to częściowo pokrywający się klaster aktywności.",
+      "techniques": "Phishing, wykorzystanie podatności publicznie dostępnych systemów pocztowych, zbieranie poczty",
+      "targets": "Polska, Ukraina, Gruzja, Litwa, Włochy, Słowacja, Uzbekistan, USA; administracja, obronność, dyplomacja, telekomunikacja i infrastruktura krytyczna"
+    }
+  },
+  "bg-bg-elves": {
+    "en": {
+      "category": "Civil society / OSINT",
+      "overview": "Civil OSINT and cyber-activism community, not an offensive APT or criminal group. AFP reports formation in 2023 to counter pro-Kremlin disinformation in Bulgaria and Romania. Researches networks, publishes findings and supports journalism to expose manipulation. December 2024 propaganda funding figures are group claims. AFP reported OSINT support for a Romania-related investigation and a Bulgarian animal abuse investigation in March 2025; June 2025 coverage supports activity. Continuity in 2026, state sponsorship and unauthorized intrusion were not confirmed.",
+      "techniques": "OSINT, information analysis, network relationship analysis, counter-disinformation"
+    },
+    "pl": {
+      "category": "Społeczeństwo obywatelskie / OSINT",
+      "overview": "Społeczność obywatelska OSINT i aktywizmu cyfrowego, nie ofensywna APT ani grupa przestępcza. AFP podaje, że powstała w 2023 r. do zwalczania prokremlowskiej dezinformacji w Bułgarii i Rumunii. Bada sieci, publikuje ustalenia i wspiera dziennikarstwo, ujawniając manipulacje. Kwoty finansowania propagandy z grudnia 2024 r. to deklaracje grupy. AFP opisała wsparcie OSINT w sprawie związanej z Rumunią i sprawie znęcania się nad zwierzętami w Bułgarii w marcu 2025 r.; publikacje z czerwca 2025 r. potwierdzają działalność. Ciągłość w 2026 r., sponsorowanie państwowe i nieautoryzowany dostęp niepotwierdzone.",
+      "techniques": "OSINT, analiza informacji i relacji sieciowych, przeciwdziałanie dezinformacji"
+    }
+  },
+  "bg-bulgarian-cyber-defence-command": {
+    "en": {
+      "category": "Military cyber defense",
+      "overview": "Bulgarian Armed Forces military communications, information support and cyber defense command, reportedly established in 2021. Not an offensive APT. Builds cyber defense and secure command-and-control capacity; protects military networks, monitors threats, responds to incidents and coordinates with allies. Previous research reported MilCERT and incident-response capabilities. No specific offensive operation or last operation date confirmed; institutional role and operational activity are separate. Sources await analyst review.",
+      "techniques": "Military network defense, threat monitoring, incident response, secure communications"
+    },
+    "pl": {
+      "category": "Wojskowa cyberobrona",
+      "overview": "Dowództwo łączności wojskowej, wsparcia informacyjnego i cyberobrony Sił Zbrojnych Bułgarii, według źródeł utworzone w 2021 r. Nie jest ofensywną APT. Rozwija cyberobronę i bezpieczne dowodzenie; chroni sieci wojskowe, monitoruje zagrożenia, reaguje na incydenty i współpracuje z sojusznikami. Wcześniejsze badanie wskazało MilCERT i możliwości reagowania. Nie potwierdzono konkretnej ofensywy ani daty ostatniej operacji; rola instytucjonalna nie oznacza aktywności operacyjnej. Źródła oczekują na przegląd analityka.",
+      "techniques": "Obrona sieci wojskowych, monitoring zagrożeń, reagowanie na incydenty, bezpieczna łączność"
+    }
+  },
+  "cz-anonymous-czech": {
+    "en": {
+      "category": "Hacktivists",
+      "overview": "Czech collective associated with Anonymous, active from at least May 2016; central affiliation and state sponsorship unconfirmed. Targets Czech public institutions, legislature, police, political parties and agriculture/food companies. Protests website-blocking legislation by disruption and publicity. Agrofert confirmed outages in the 1 August 2016 DDoS against Agrofert and Penam. November 2016 BIS record concerns plans, not a completed attack. Status 29 December 2026: unclear, no recent operation or organizational continuity confirmed; sources await review.",
+      "techniques": "DDoS, website defacement, digital protest",
+      "targets": "Czechia; public institutions, legislature, police, parties, agriculture and food"
+    },
+    "pl": {
+      "category": "Haktywiści",
+      "overview": "Czeski kolektyw związany z Anonymous, aktywny od co najmniej maja 2016 r.; centralne powiązanie organizacyjne i sponsorowanie państwowe niepotwierdzone. Cele: czeskie instytucje, parlament, policja, partie i branże rolno-spożywcze. Protest przeciw przepisom o blokowaniu stron poprzez zakłócenia i rozgłos. Agrofert potwierdził przerwy w działaniu po DDoS na Agrofert i Penam 1 sierpnia 2016 r. Zapis BIS z listopada 2016 r. dotyczy planów, nie wykonanego ataku. Status na 29 grudnia 2026 r.: niejasny, brak potwierdzenia nowych operacji lub ciągłości; źródła oczekują na przegląd.",
+      "techniques": "DDoS, modyfikacja stron, protest cyfrowy",
+      "targets": "Czechy; instytucje publiczne, parlament, policja, partie, rolnictwo i żywność"
+    }
+  },
+  "cz-vojenske-zpravodajstvi-vz": {
+    "en": {
+      "category": "Military intelligence",
+      "overview": "Official Czech military intelligence institution, not an APT or criminal group. Start of cyber operations unknown. Supports national security and defense against foreign malicious infrastructure; no confirmed general target list. Previous research reported Czech support for US-led Operation Dying Ember against APT28-linked compromised infrastructure in January 2024. VZ's precise role requires primary-source reconfirmation. No newer specific operation confirmed as of 29 December 2026; institutional existence is separate from operational activity.",
+      "techniques": "Cyber defense and coordinated infrastructure disruption; detailed methods unconfirmed",
+      "targets": "Foreign cyber infrastructure threatening Czech national security; no general country or sector list established"
+    },
+    "pl": {
+      "category": "Wywiad wojskowy",
+      "overview": "Oficjalna czeska instytucja wywiadu wojskowego, nie APT ani grupa przestępcza. Początek operacji cybernetycznych nieustalony. Wspiera bezpieczeństwo narodowe i obronę przed zagraniczną złośliwą infrastrukturą; brak potwierdzonej listy ogólnych celów. Wcześniejsze badanie wskazało czeski udział w kierowanej przez USA operacji Dying Ember przeciw infrastrukturze powiązanej z APT28 w styczniu 2024 r. Dokładna rola VZ wymaga ponownego potwierdzenia w źródle pierwotnym. Na 29 grudnia 2026 r. brak potwierdzenia nowszej operacji; istnienie instytucji nie dowodzi aktywności operacyjnej.",
+      "techniques": "Cyberobrona i skoordynowane neutralizowanie infrastruktury; szczegółowe metody niepotwierdzone",
+      "targets": "Zagraniczna infrastruktura zagrażająca bezpieczeństwu Czech; brak ustalonej listy krajów lub sektorów"
+    }
+  },
+  "ee-defence-league-cyber-defence-unit-kku": {
+    "en": {
+      "category": "Volunteer cyber defense",
+      "overview": "Estonian Defence League volunteer cyber defense unit, not independent hacktivists or APT. Emerged from cooperation after the 2007 attacks, institutionalized on 20 January 2011. Brings public/private/civil expertise into national defense through advice, training, exercises and expert support. Focuses on Estonia's resilience and Defence League security. Founding statement emphasized advisory support during attacks, not offensive authority. Ministry profile confirms existence; last actual operation unknown.",
+      "techniques": "Technical advice, cyber defense training, exercises, volunteer coordination"
+    },
+    "pl": {
+      "category": "Ochotnicza cyberobrona",
+      "overview": "Ochotnicza jednostka cyberobrony estońskiej Ligi Obrony, nie niezależni haktywiści ani APT. Wywodzi się ze współpracy po atakach z 2007 r., sformalizowana 20 stycznia 2011 r. Włącza kompetencje publiczne, prywatne i obywatelskie do obrony poprzez doradztwo, szkolenia, ćwiczenia i wsparcie ekspertów. Chroni odporność Estonii i Ligę Obrony. Deklaracja założycielska podkreślała doradztwo w razie ataku, nie uprawnienia ofensywne. Profil ministerstwa potwierdza istnienie; data ostatniej operacji nieznana.",
+      "techniques": "Doradztwo techniczne, szkolenia cyberobrony, ćwiczenia, koordynacja ochotników"
+    }
+  },
+  "ee-efis": {
+    "en": {
+      "category": "Foreign intelligence",
+      "overview": "Estonian foreign intelligence service under the Ministry of Defense, not an offensive APT. Roots in 1992; Information Board formed in 2001 and merged with a SIGINT unit; current name since 1 July 2017. Supports decisions on foreign threats and protects classified communications, information systems and diplomatic missions. SIGINT history supports a technical intelligence role, not evidence of network attacks. No specific foreign cyber targets, offensive campaigns or last operation date confirmed.",
+      "techniques": "Foreign intelligence, SIGINT history, confidential communications, information assurance"
+    },
+    "pl": {
+      "category": "Wywiad zagraniczny",
+      "overview": "Estońska służba wywiadu zagranicznego podległa Ministerstwu Obrony, nie ofensywna APT. Korzenie od 1992 r.; w 2001 r. utworzono Information Board i połączono z jednostką SIGINT; obecna nazwa od 1 lipca 2017 r. Wspiera decyzje dotyczące zagrożeń zewnętrznych oraz ochronę tajnej łączności, systemów i placówek dyplomatycznych. Historia SIGINT potwierdza rolę technicznego wywiadu, nie ataki na sieci. Konkretne zagraniczne cele, kampanie ofensywne i data ostatniej operacji niepotwierdzone.",
+      "techniques": "Wywiad zagraniczny, historia SIGINT, tajna łączność, bezpieczeństwo informacji"
+    }
+  },
+  "ee-estonian-cyber-command": {
+    "en": {
+      "category": "Military cyber command",
+      "overview": "Estonian Armed Forces command established on 1 August 2018 under the commander of the armed forces, not a conventional APT. Develops military cyber operations and secure information environment; protects systems, supports situational awareness, secure communication and planning. ICT, Cyber and INFOOPS and STRATCOM centers perform technical and information duties; trains personnel and reserves. 2026 official profile supports continuing responsibilities. Specific foreign offensive operation and last attack date unconfirmed.",
+      "techniques": "Cyber defense, situational awareness, cyber/information operations planning, strategic communications"
+    },
+    "pl": {
+      "category": "Wojskowe dowództwo cybernetyczne",
+      "overview": "Dowództwo Sił Zbrojnych Estonii utworzone 1 sierpnia 2018 r., podporządkowane dowódcy sił zbrojnych, nie klasyczna APT. Rozwija operacje cybernetyczne i bezpieczne środowisko informacyjne; chroni systemy, wspiera świadomość sytuacyjną, bezpieczną łączność i planowanie. Centra ICT, Cyber and INFOOPS oraz STRATCOM realizują zadania techniczne i informacyjne; szkoli personel i rezerwy. Oficjalny profil z 2026 r. wskazuje kontynuację zadań. Nie potwierdzono konkretnej ofensywy zagranicznej ani daty ostatniego ataku.",
+      "techniques": "Cyberobrona, świadomość sytuacyjna, planowanie operacji cybernetycznych i informacyjnych, komunikacja strategiczna"
+    }
+  },
+  "ee-rove-digital-criminal-network": {
+    "en": {
+      "category": "Historical cybercrime network",
+      "overview": "Historical multinational network linked to Estonia; Rove Digital is a company, DNSChanger malware, not proven aliases. Advertising fraud and traffic redirection in 2007–2011 affected public, education, business and individual targets, over four million computers in more than 100 countries. DOJ reported over $14 million in revenue. Six Estonian and one Russian nationals charged in 2011; leader Vladimir Tsastsin pleaded guilty in 2015 and was sentenced to 87 months in 2016. State sponsorship or renewed activity after 2011 unconfirmed.",
+      "techniques": "DNS manipulation, malware distribution, traffic redirection, advertising fraud",
+      "targets": "Worldwide; government, education, businesses and individuals"
+    },
+    "pl": {
+      "category": "Historyczna sieć cyberprzestępcza",
+      "overview": "Historyczna międzynarodowa sieć powiązana z Estonią; Rove Digital to firma, DNSChanger to malware, nie potwierdzone aliasy. Oszustwa reklamowe i przekierowanie ruchu w latach 2007–2011 dotknęły administrację, edukację, firmy i osoby prywatne: ponad cztery miliony komputerów w ponad 100 krajach. DOJ podał ponad 14 mln USD przychodów. W 2011 r. oskarżono sześciu obywateli Estonii i jednego Rosji; przywódca Vladimir Tsastsin przyznał się do winy w 2015 r. i został skazany na 87 miesięcy w 2016 r. Sponsorowanie państwowe i wznowienie po 2011 r. niepotwierdzone.",
+      "techniques": "Manipulacja DNS, dystrybucja malware, przekierowanie ruchu, oszustwa reklamowe",
+      "targets": "Globalnie; administracja, edukacja, przedsiębiorstwa i osoby prywatne"
+    }
+  },
+  "hu-anonymous-hungary": {
+    "en": {
+      "category": "Historical hacktivists",
+      "overview": "Historical hacktivist collective, not an APT; Hungary association based on 2012 police investigation and press reports. Active since at least 2012, targeting Hungarian institutions, political groups and companies to publicize protest and exert pressure through disruption. Last reported activity: August 2012 OpOligarcha campaign against Közgép; September investigation is not an attack. Membership continuity, sponsorship and present operations are unconfirmed as of 29 December 2026. Sources await review.",
+      "techniques": "DDoS, website defacement, digital protest",
+      "targets": "Hungary; public institutions, political groups and companies"
+    },
+    "pl": {
+      "category": "Historyczni haktywiści",
+      "overview": "Historyczny kolektyw haktywistów, nie APT; powiązanie z Węgrami wynika ze śledztwa policji i prasy z 2012 r. Aktywny od co najmniej 2012 r., cele: węgierskie instytucje, ugrupowania i firmy; rozgłos protestu i nacisk poprzez zakłócenia. Ostatnia opisana działalność: kampania OpOligarcha przeciw Közgép w sierpniu 2012 r.; wrześniowe śledztwo nie jest atakiem. Ciągłość członkostwa, sponsoring i obecne operacje niepotwierdzone na 29 grudnia 2026 r. Źródła oczekują na przegląd.",
+      "techniques": "DDoS, modyfikacja stron, protest cyfrowy",
+      "targets": "Węgry; instytucje publiczne, ugrupowania polityczne i firmy"
+    }
+  },
+  "hu-nbsz": {
+    "en": {
+      "category": "State technical intelligence",
+      "overview": "Official Hungarian technical intelligence and surveillance institution, not APT or cybercrime. Public reporting on surveillance since at least 2021, start date unknown. Reported targets include journalists, politicians, businesspeople and others in Hungary; not every case individually attributed to NBSZ. National security and intelligence collection through authorized technical surveillance; individual political motives unconfirmed. NAIH's 2022 Pegasus investigation is a principal source; March 2026 Webloc procurement research is not a new attack. Last specific operation not established; institutional role distinct from activity. Sources await review.",
+      "techniques": "Commercial spyware, technical surveillance, geolocation data analysis; specific techniques require verification",
+      "targets": "Reported journalists, politicians, businesspeople and others in Hungary; individual NBSZ attribution not fully verified"
+    },
+    "pl": {
+      "category": "Państwowy wywiad techniczny",
+      "overview": "Oficjalna węgierska instytucja wywiadu technicznego i nadzoru, nie APT ani grupa przestępcza. Publiczne doniesienia o nadzorze od co najmniej 2021 r., początek nieznany. Opisywane cele to dziennikarze, politycy, przedsiębiorcy i inne osoby na Węgrzech; nie każdy przypadek przypisano indywidualnie NBSZ. Bezpieczeństwo narodowe i wywiad poprzez autoryzowany nadzór techniczny; motywy polityczne poszczególnych przypadków niepotwierdzone. Śledztwo NAIH z 2022 r. dotyczące Pegasusa to główne źródło; badanie zakupów Webloc z marca 2026 r. nie dowodzi nowego ataku. Ostatnia operacja nieustalona; rola instytucjonalna odrębna od aktywności. Źródła oczekują na przegląd.",
+      "techniques": "Komercyjny spyware, nadzór techniczny, analiza danych geolokalizacyjnych; konkretne techniki wymagają weryfikacji",
+      "targets": "Zgłaszani dziennikarze, politycy, przedsiębiorcy i inne osoby na Węgrzech; indywidualna atrybucja NBSZ nie w pełni zweryfikowana"
+    }
+  },
+  "lv-midd": {
+    "en": {
+      "category": "Military intelligence",
+      "overview": "Latvian military intelligence and counterintelligence institution under the defense minister, not an APT. Roots in 1919; modern unit formed 12 June 1992, current status April 2004. Supports defense decisions, counters foreign intelligence, protects state secrets and provides SIGINT. Official national SIGINT authority sharing intelligence with NATO, EU and partners. Covers defense ministry, subordinate bodies and armed forces. SIGINT is not evidence of computer intrusion; foreign cyber targets, offensive campaigns and last operation date unknown.",
+      "techniques": "Military intelligence, SIGINT, counterintelligence, information security and intelligence sharing"
+    },
+    "pl": {
+      "category": "Wywiad wojskowy",
+      "overview": "Łotewska instytucja wywiadu i kontrwywiadu wojskowego podległa ministrowi obrony, nie APT. Korzenie od 1919 r.; współczesna jednostka od 12 czerwca 1992 r., obecny status od kwietnia 2004 r. Wspiera decyzje obronne, przeciwdziała obcemu wywiadowi, chroni tajemnice państwowe i prowadzi SIGINT. Oficjalny krajowy organ SIGINT wymienia informacje z NATO, UE i partnerami. Obejmuje ministerstwo, podległe jednostki i siły zbrojne. SIGINT nie dowodzi włamań do komputerów; zagraniczne cele, kampanie ofensywne i data ostatniej operacji nieznane.",
+      "techniques": "Wywiad wojskowy, SIGINT, kontrwywiad, bezpieczeństwo informacji i wymiana danych wywiadowczych"
+    }
+  },
+  "lv-national-guard-cyber-defence-and-electromagnetic-warfare-battalion": {
+    "en": {
+      "category": "Military cyber defense",
+      "overview": "Latvian National Guard cyber defense and electromagnetic warfare battalion, not offensive APT. Formed as Cyber Defence Unit 30 July 2013; battalion since January 2025. Volunteer private-sector expertise supports resilience, incident response, threat detection, authorized testing and CERT.LV/armed forces. Participated in July 2025 international threat hunting. Last documented defense mission: EU CRRT support for Armenia completed 10 June 2026, securing government networks and election monitoring. No offensive foreign operation confirmed.",
+      "techniques": "Threat hunting, incident response, authorized security testing, OSINT, cyber defense"
+    },
+    "pl": {
+      "category": "Wojskowa cyberobrona",
+      "overview": "Batalion cyberobrony i walki elektromagnetycznej łotewskiej Gwardii Narodowej, nie ofensywna APT. Jednostka Cyber Defence Unit od 30 lipca 2013 r.; batalion od stycznia 2025 r. Ochotnicy z sektora prywatnego wspierają odporność, reagowanie na incydenty, wykrywanie zagrożeń, autoryzowane testy i CERT.LV oraz siły zbrojne. Uczestniczył w międzynarodowym threat hunting w lipcu 2025 r. Ostatnia udokumentowana misja obronna: wsparcie Armenii przez unijny CRRT zakończone 10 czerwca 2026 r., ochrona sieci rządowych i monitoring wyborów. Brak potwierdzenia operacji ofensywnej.",
+      "techniques": "Threat hunting, reagowanie na incydenty, autoryzowane testy, OSINT, cyberobrona"
+    }
+  },
+  "lv-peteris-sahurovs": {
+    "en": {
+      "category": "Individual cybercrime operator",
+      "overview": "Latvian individual, not a group or APT. DOJ records a bulletproof hosting service in Latvia May 2009–June 2011 for illegal revenue; admitted knowing customers distributed malware, botnets, spam and fake antivirus. Supported scareware fraud targeting Minneapolis Star Tribune visitors February–September 2010. Arrested in Latvia June 2011, again in Poland November 2016 and extradited to the US in 2017. Pleaded guilty and sentenced to 33 months on 12 September 2018. No new crime after 2011 or state link confirmed.",
+      "techniques": "Bulletproof hosting, criminal infrastructure, technical support for scareware fraud"
+    },
+    "pl": {
+      "category": "Indywidualny operator cyberprzestępczy",
+      "overview": "Obywatel Łotwy, nie grupa ani APT. DOJ odnotował usługę hostingu odpornego na działania organów ścigania na Łotwie od maja 2009 do czerwca 2011 r. w celu nielegalnych zysków; przyznał wiedzę o dystrybucji malware, botnetów, spamu i fałszywych antywirusów przez klientów. Wspierał oszustwa scareware wobec czytelników Minneapolis Star Tribune w lutym–wrześniu 2010 r. Zatrzymany na Łotwie w czerwcu 2011 r., ponownie w Polsce w listopadzie 2016 r., ekstradycja do USA w 2017 r. Przyznał się do winy i 12 września 2018 r. został skazany na 33 miesiące. Brak potwierdzenia nowych przestępstw po 2011 r. lub powiązań państwowych.",
+      "techniques": "Hosting odporny na działania organów ścigania, infrastruktura przestępcza, wsparcie oszustw scareware"
+    }
+  },
+  "lv-simcartel-criminal-network": {
+    "en": {
+      "category": "Cybercrime-as-a-service",
+      "overview": "Latvia-linked organized crime infrastructure network; SIMCARTEL is a police operation name, not the group's name. Start unknown. Europol's 17 October 2025 statement reports infrastructure supporting digital fraud across Europe including Austria and Latvia for illicit revenue. Investigators linked over 1,700 Austrian and 1,500 Latvian cases, about €4.92m in damage. Five Latvian nationals arrested on 10 October 2025, seven suspects total; infrastructure disabled. Allegations are not final convictions. Last attack, network continuity and state sponsorship unconfirmed.",
+      "techniques": "Criminal infrastructure, telecommunications abuse, online fraud"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość jako usługa",
+      "overview": "Sieć infrastruktury przestępczej powiązana z Łotwą; SIMCARTEL to nazwa operacji policyjnej, nie grupy. Początek nieznany. Europol 17 października 2025 r. opisał infrastrukturę obsługującą oszustwa cyfrowe w Europie, m.in. w Austrii i na Łotwie, dla nielegalnych zysków. Śledczy powiązali ponad 1700 przypadków austriackich i 1500 łotewskich, ok. 4,92 mln euro szkód. 10 października 2025 r. zatrzymano pięciu obywateli Łotwy, łącznie siedmiu podejrzanych; infrastrukturę wyłączono. Zarzuty nie są prawomocnymi wyrokami. Ostatni atak, ciągłość i sponsorowanie państwowe niepotwierdzone.",
+      "techniques": "Infrastruktura przestępcza, nadużycia telekomunikacyjne, oszustwa online"
+    }
+  },
+  "lt-aotd": {
+    "en": {
+      "category": "Military intelligence",
+      "overview": "Lithuanian military intelligence/counterintelligence agency directly subordinated to the defense minister, not an APT. The official profile (updated 7 March 2024) covers military, political-military, economic, technological and information-environment intelligence. Supports defense decisions, detects threats, protects defense and diplomatic information, and publishes annual threat assessments. Establishment date, foreign cyber targets, specific offensive campaigns and last operation are unconfirmed; information security responsibilities do not prove offensive network access.",
+      "techniques": "Military intelligence, counterintelligence, threat assessment, information security"
+    },
+    "pl": {
+      "category": "Wywiad wojskowy",
+      "overview": "Litewski wywiad i kontrwywiad wojskowy bezpośrednio podległy ministrowi obrony, nie APT. Oficjalny profil (aktualizacja 7 marca 2024 r.) obejmuje wywiad wojskowy, polityczno-wojskowy, gospodarczy, technologiczny i środowisko informacyjne. Wspiera decyzje obronne, wykrywa zagrożenia, chroni informacje obronne i dyplomatyczne oraz publikuje coroczne oceny zagrożeń. Data powstania, zagraniczne cele, konkretne ofensywy i ostatnia operacja niepotwierdzone; odpowiedzialność za bezpieczeństwo informacji nie dowodzi ofensywnego dostępu do sieci.",
+      "techniques": "Wywiad wojskowy, kontrwywiad, ocena zagrożeń, bezpieczeństwo informacji"
+    }
+  },
+  "lt-lithuanian-carding-criminal-network": {
+    "en": {
+      "category": "Cybercrime network",
+      "overview": "Multinational Lithuania–Russia-linked criminal network; analytical label. Joint prosecutor/police statement of 27 July 2018 said most suspects were Lithuanian, the organizer Russian. Allegations since 2012 include online fraud, card misuse, compromised bank accounts and botnets targeting Western European commerce and finance, especially Germany. Goal: illicit profit and laundering. Investigators reported over 35,000 cases and estimated €18m losses; June 2018 police action in nine countries. Not final convictions; last attack, continuity and state sponsorship unconfirmed.",
+      "techniques": "Carding, botnets, financial fraud, money laundering (investigative allegations)"
+    },
+    "pl": {
+      "category": "Sieć cyberprzestępcza",
+      "overview": "Międzynarodowa sieć przestępcza powiązana z Litwą i Rosją; nazwa analityczna. Wspólny komunikat prokuratury i policji z 27 lipca 2018 r. wskazywał większość litewskich podejrzanych i rosyjskiego organizatora. Zarzuty od 2012 r. dotyczą oszustw internetowych, nadużyć kart, przejęć kont i botnetów wymierzonych w handel i finanse Europy Zachodniej, zwłaszcza Niemiec. Cel: nielegalne zyski i pranie pieniędzy. Ponad 35 tys. przypadków i szacunkowo 18 mln euro strat; akcja policji w dziewięciu krajach w czerwcu 2018 r. Nie są to prawomocne wyroki; ostatni atak, ciągłość i sponsorowanie państwowe niepotwierdzone.",
+      "techniques": "Carding, botnety, oszustwa finansowe, pranie pieniędzy (zarzuty śledczych)"
+    }
+  },
+  "lt-lithuanian-cyber-defence-command-ltcybercom": {
+    "en": {
+      "category": "Military cyber command",
+      "overview": "Lithuanian Armed Forces command legally established July 2024, operational 1 January 2025; not an APT. Ministry statement of 3 January 2025 assigns planning and conduct of cyber operations and strategic/operational communication systems. Goals: military capacity and NATO interoperability, integration, cyber defense and incident management. Includes command center, CIS battalion and IT Service; coordinates defense and allied systems. No specific foreign offensive campaign or last attack date documented.",
+      "techniques": "Cyber operations planning, military communications, systems integration, incident management"
+    },
+    "pl": {
+      "category": "Wojskowe dowództwo cybernetyczne",
+      "overview": "Dowództwo Sił Zbrojnych Litwy prawnie utworzone w lipcu 2024 r., działa od 1 stycznia 2025 r.; nie APT. Komunikat ministerstwa z 3 stycznia 2025 r. wskazuje planowanie i prowadzenie operacji cybernetycznych oraz strategiczne i operacyjne systemy łączności. Cele: zdolności wojskowe i interoperacyjność NATO, integracja systemów, cyberobrona i zarządzanie incydentami. Obejmuje centrum dowodzenia, batalion CIS i IT Service; koordynuje systemy obronne i sojusznicze. Brak udokumentowanej zagranicznej kampanii ofensywnej lub daty ostatniego ataku.",
+      "techniques": "Planowanie operacji cybernetycznych, łączność wojskowa, integracja systemów, zarządzanie incydentami"
+    }
+  },
+  "lt-lithuanian-elves": {
+    "en": {
+      "category": "Civil society / counter-disinformation",
+      "overview": "Lithuanian volunteer counter-disinformation network, not an offensive APT or hacktivist group. Debunk.org says it arose in 2014 after events in Ukraine with about 40 volunteers. Monitors pro-Kremlin disinformation across news and social platforms, verifies content and publicizes false narratives to build resilience. Debunk.org reports about 5,000 volunteers and 50 working actively with its team; numbers and census date are not independently verified. Describes itself as defensive; state control, unauthorized access and attacks unconfirmed.",
+      "techniques": "OSINT, fact-checking, social media monitoring, disinformation analysis"
+    },
+    "pl": {
+      "category": "Społeczeństwo obywatelskie / przeciwdziałanie dezinformacji",
+      "overview": "Litewska ochotnicza sieć przeciwdziałania dezinformacji, nie ofensywna APT ani grupa haktywistów. Według Debunk.org powstała w 2014 r. po wydarzeniach w Ukrainie z ok. 40 ochotnikami. Monitoruje prokremlowską dezinformację w mediach i sieciach społecznościowych, weryfikuje treści i ujawnia fałszywe narracje dla odporności społecznej. Debunk.org podaje ok. 5000 ochotników i 50 aktywnie współpracujących z zespołem; liczby i data pomiaru niepotwierdzone niezależnie. Określa się jako obronna; kontrola państwowa, nieautoryzowany dostęp i ataki niepotwierdzone.",
+      "techniques": "OSINT, weryfikacja faktów, monitoring mediów społecznościowych, analiza dezinformacji"
+    }
+  },
+  "lt-lizdeika": {
+    "en": {
+      "category": "Volunteer cyber defense",
+      "overview": "Volunteer cyber security and technology unit of Lithuanian Riflemen's Union. Its own profile says founded in 2022 and includes IT, cyber, web, drones and smart-system specialists. Brings civilian expertise into defense through training, technology development and exercises. Reports participation with armed forces and volunteer defense forces and success in Flaming Shield 2023 and Amber Mist exercises; self-reported, not independently verified. No known foreign attack targets or actual offensive operations.",
+      "techniques": "Cyber defense, technical training, technology development, exercises"
+    },
+    "pl": {
+      "category": "Ochotnicza cyberobrona",
+      "overview": "Ochotnicza jednostka cyberbezpieczeństwa i technologii Litewskiego Związku Strzelców. Według własnego profilu powstała w 2022 r. i skupia ekspertów IT, cyber, WWW, dronów i inteligentnych systemów. Włącza cywilne kompetencje do obrony poprzez szkolenia, rozwój technologii i ćwiczenia. Deklaruje udział z siłami zbrojnymi i ochotniczymi oraz sukcesy podczas Flaming Shield 2023 i Amber Mist; niezweryfikowane niezależnie. Brak znanych zagranicznych celów ataków lub rzeczywistych operacji ofensywnych.",
+      "techniques": "Cyberobrona, szkolenia techniczne, rozwój technologii, ćwiczenia"
+    }
+  },
+  "md-alipako": {
+    "en": {
+      "category": "Suspected individual operator",
+      "overview": "Suspected individual botnet operator, not an established APT or organized group. Moldova link from US DOJ indictment announcement. Alleged unauthorized access to compromised US computers and botnet management for financial gain in March–November 2021. Announcement on 16 April 2024 is not a new attack. Indictment is not proof of guilt; conviction, current activity and state sponsorship unconfirmed. Sources await review.",
+      "techniques": "Alleged botnet management and unauthorized access"
+    },
+    "pl": {
+      "category": "Podejrzany indywidualny operator",
+      "overview": "Podejrzany indywidualny operator botnetu, nie ustalona APT ani zorganizowana grupa. Powiązanie z Mołdawią z komunikatu DOJ o akcie oskarżenia. Zarzucany nieautoryzowany dostęp do przejętych komputerów w USA i zarządzanie botnetem dla zysku w marcu–listopadzie 2021 r. Komunikat z 16 kwietnia 2024 r. nie jest nowym atakiem. Akt oskarżenia nie dowodzi winy; skazanie, aktualna działalność i sponsoring państwowy niepotwierdzone. Źródła oczekują na przegląd.",
+      "techniques": "Zarzucane zarządzanie botnetem i nieautoryzowany dostęp"
+    }
+  },
+  "md-ipstorm": {
+    "en": {
+      "category": "Botnet / criminal infrastructure",
+      "overview": "Botnet infrastructure, not an independent APT. Moldova/Russia connection based on operator Sergei Makinin's citizenship, not operational location or sponsorship. Targeted Europe, Asia and the Americas, converting compromised devices into illicit proxy services for profit. DOJ says operator pleaded guilty September 2023; FBI announced dismantling in November 2023. No specific last attack date or renewed activity confirmed; disruption date is not an attack date. Sources await review.",
+      "techniques": "Malware distribution, botnet management, proxy infrastructure"
+    },
+    "pl": {
+      "category": "Botnet / infrastruktura przestępcza",
+      "overview": "Infrastruktura botnetu, nie samodzielna APT. Powiązanie z Mołdawią i Rosją wynika z obywatelstwa operatora Sergeia Makinina, nie miejsca operacji ani sponsoringu. Cele w Europie, Azji i obu Amerykach; przejęte urządzenia wykorzystywano jako nielegalne usługi proxy dla zysku. DOJ podaje przyznanie się do winy we wrześniu 2023 r.; FBI ogłosiło likwidację w listopadzie 2023 r. Brak potwierdzenia daty ostatniego ataku lub wznowienia; data likwidacji nie jest datą ataku. Źródła oczekują na przegląd.",
+      "techniques": "Dystrybucja malware, zarządzanie botnetem, infrastruktura proxy"
+    }
+  },
+  "md-stark-industries-solutions-neculiti-network": {
+    "en": {
+      "category": "Infrastructure provider",
+      "overview": "Cyber-operation infrastructure provider, not an APT. Moldova connection through owners Ivan and Iurie Neculiti; company registered in UK, founded February 2022. PQ Hosting-related network reportedly supported Russian-linked cyber and information manipulation operations in Europe and elsewhere. Hosting role and commercial motives must be distinguished from political intent. May 2025 EU sanctions are key evidence. A reported 2025 infrastructure transfer referenced in 2026 records is not a direct attack. Moldovan state sponsorship and current volume unknown; sources await review.",
+      "techniques": "Hosting and operational infrastructure provision"
+    },
+    "pl": {
+      "category": "Dostawca infrastruktury",
+      "overview": "Dostawca infrastruktury operacji cybernetycznych, nie APT. Powiązanie z Mołdawią przez właścicieli Ivana i Iurie Neculiti; firma zarejestrowana w Wielkiej Brytanii, założona w lutym 2022 r. Sieć związana z PQ Hosting miała wspierać rosyjskie operacje cybernetyczne i manipulację informacjami w Europie i poza nią. Rola hostingowa i motywy komercyjne wymagają odróżnienia od intencji politycznych. Kluczowym dowodem są sankcje UE z maja 2025 r. Transfer infrastruktury w 2025 r. wskazany w dokumentach z 2026 r. nie jest bezpośrednim atakiem. Sponsoring Mołdawii i obecna skala nieznane; źródła oczekują na przegląd.",
+      "techniques": "Hosting i dostarczanie infrastruktury operacyjnej"
+    }
+  },
+  "md-tyupkin-criminal-network": {
+    "en": {
+      "category": "Historical cybercrime network",
+      "overview": "Historical multinational criminal network; Tyupkin is malware, not a confirmed group alias. Moldova/Romania link from suspects' citizenship reported by Europol. European banking/financial targets, particularly ATMs, for illegal cash withdrawal. Europol announced international operation and eight arrests on 7 January 2016. Start date and last specific attack not established; no confirmed continuity or state sponsorship. Sources await review.",
+      "techniques": "ATM malware, physical access, system manipulation"
+    },
+    "pl": {
+      "category": "Historyczna sieć cyberprzestępcza",
+      "overview": "Historyczna międzynarodowa sieć przestępcza; Tyupkin to malware, nie potwierdzony alias grupy. Powiązanie z Mołdawią i Rumunią przez obywatelstwo podejrzanych wskazane przez Europol. Cele w europejskiej bankowości i finansach, szczególnie bankomaty, w celu nielegalnych wypłat. Europol ogłosił międzynarodową operację i osiem zatrzymań 7 stycznia 2016 r. Początek i data ostatniego ataku nieustalone; ciągłość ani sponsoring państwowy niepotwierdzone. Źródła oczekują na przegląd.",
+      "techniques": "Malware bankomatowe, fizyczny dostęp, manipulacja systemami"
+    }
+  },
+  "pl-squad303": {
+    "en": {
+      "category": "Hacktivists / information operations",
+      "overview": "International group, not an APT. Coordination through Poland reported by the group and press; sponsorship, member origins and formal Anonymous ties unconfirmed. Active from March 2022, targeting Russian public opinion and communications to bypass wartime information restrictions and raise awareness in support of Ukraine. Volunteers sent direct messages through the 1920.in initiative reportedly launched 6 March 2022. Group claimed over 110 million messages in 24 August 2022 interview, unverified independently. No verified system intrusion or 2026 operation found. Sources await review.",
+      "techniques": "Mass messaging, digital activism, volunteer coordination, use of contact data",
+      "targets": "Russia; public opinion and digital communications"
+    },
+    "pl": {
+      "category": "Haktywiści / operacje informacyjne",
+      "overview": "Międzynarodowa grupa, nie APT. Koordynacja z Polski według grupy i prasy; sponsoring, pochodzenie członków i formalne związki z Anonymous niepotwierdzone. Od marca 2022 r. kierowała działania informacyjne do rosyjskiej opinii publicznej, aby ominąć ograniczenia informacji wojennych i wesprzeć Ukrainę. Ochotnicy wysyłali bezpośrednie wiadomości w inicjatywie 1920.in, według doniesień uruchomionej 6 marca 2022 r. W wywiadzie 24 sierpnia 2022 r. grupa deklarowała ponad 110 mln wiadomości, bez niezależnej weryfikacji. Nie potwierdzono włamania do systemów ani operacji w 2026 r. Źródła oczekują na przegląd.",
+      "techniques": "Masowe wiadomości, aktywizm cyfrowy, koordynacja ochotników, wykorzystanie danych kontaktowych",
+      "targets": "Rosja; opinia publiczna i kanały komunikacji cyfrowej"
+    }
+  },
+  "ro-outlaw": {
+    "en": {
+      "category": "Cybercrime / botnet",
+      "overview": "Financially motivated group and botnet, Dota a related botnet name; documented since at least 2018. Romanian association probable: IBM X-Force reported Romanian-speaking ShellBot operators and technical overlap, not definitive identity. Targets Linux systems in USA, Germany, Italy, Thailand, Singapore, Taiwan, Canada and Brazil for illicit mining income. Kaspersky documented more victims in March 2025 and a Brazilian case in April. 2026 activity and sponsorship unconfirmed; not merged with RUBYCARP.",
+      "techniques": "Brute force, cryptojacking, botnet, persistence",
+      "targets": "USA, Germany, Italy, Thailand, Singapore, Taiwan, Canada, Brazil; Linux and network-connected systems"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / botnet",
+      "overview": "Grupa i botnet motywowane finansowo, Dota to powiązana nazwa botnetu; udokumentowana od co najmniej 2018 r. Prawdopodobny związek z Rumunią: IBM X-Force wskazał rumuńskojęzycznych operatorów ShellBot i podobieństwo techniczne, nie tożsamość. Cele: systemy Linux w USA, Niemczech, Włoszech, Tajlandii, Singapurze, Tajwanie, Kanadzie i Brazylii dla nielegalnych zysków z kopania kryptowalut. Kaspersky odnotował wzrost liczby ofiar w marcu 2025 r. i przypadek w Brazylii w kwietniu. Aktywność w 2026 r. i sponsoring niepotwierdzone; odrębna od RUBYCARP.",
+      "techniques": "Brute force, cryptojacking, botnet, utrzymanie dostępu",
+      "targets": "USA, Niemcy, Włochy, Tajlandia, Singapur, Tajwan, Kanada, Brazylia; Linux i systemy sieciowe"
+    }
+  },
+  "ro-romanian-cyber-defense-command": {
+    "en": {
+      "category": "Military cyber defense",
+      "overview": "Romanian military cyber defense command, not APT or crime group. Institutional duties under Article 30 of Law 58/2023: national military cyber defense, network protection, peacetime defensive operations and countering threats. Law also assigns development of offensive response capabilities, which does not establish attacks. Specific operation and establishment date not established; institutional role confirmed, no public attack attribution.",
+      "techniques": "Military network defense, defensive operations, capability development"
+    },
+    "pl": {
+      "category": "Wojskowa cyberobrona",
+      "overview": "Rumuńskie dowództwo cyberobrony wojskowej, nie APT ani grupa przestępcza. Zadania instytucjonalne zgodnie z art. 30 ustawy 58/2023: narodowa cyberobrona wojskowa, ochrona sieci, działania obronne w czasie pokoju i przeciwdziałanie zagrożeniom. Ustawa nakazuje także rozwój ofensywnych zdolności odpowiedzi, co nie dowodzi ataków. Konkretna operacja i data utworzenia nieustalone; rola instytucjonalna potwierdzona, brak publicznej atrybucji ataku.",
+      "techniques": "Obrona sieci wojskowych, operacje obronne, rozwój zdolności"
+    }
+  },
+  "ro-rubycarp": {
+    "en": {
+      "category": "Cybercrime / botnet",
+      "overview": "Financially motivated botnet group, estimated active since 2014 or earlier. Sysdig's 9 April 2024 report assesses Romanian connection as probable; citizenship, location and state sponsorship unconfirmed. Global targets: Linux servers, web applications, cloud infrastructure and credit card data through phishing. Seeks diversified illicit revenue through system resources and financial data. ShellBot and Outlaw similarities do not prove actor identity. Last documented period 2024; 2026 continuity unclear.",
+      "techniques": "Brute force, exploitation, cryptojacking, phishing, DDoS, botnet",
+      "targets": "Worldwide; Linux servers, web applications, cloud infrastructure and credit card data"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / botnet",
+      "overview": "Botnet motywowany finansowo, szacowana aktywność od 2014 r. lub wcześniej. Raport Sysdig z 9 kwietnia 2024 r. ocenia rumuński związek jako prawdopodobny; obywatelstwo, lokalizacja i sponsoring państwowy niepotwierdzone. Cele globalne: serwery Linux, aplikacje webowe, chmura i dane kart przez phishing. Zróżnicowane nielegalne przychody z zasobów i danych finansowych. Podobieństwa ShellBot i Outlaw nie dowodzą tożsamości aktora. Ostatni udokumentowany okres 2024 r.; ciągłość w 2026 r. niejasna.",
+      "techniques": "Brute force, wykorzystanie podatności, cryptojacking, phishing, DDoS, botnet",
+      "targets": "Globalnie; serwery Linux, aplikacje webowe, infrastruktura chmury i dane kart"
+    }
+  },
+  "ro-sri-national-cyberint-center": {
+    "en": {
+      "category": "State cyber intelligence",
+      "overview": "Romanian intelligence service cyber intelligence center, not an offensive APT. Under Law 58/2023 performs cyber intelligence, threat analysis, prevention and countermeasures to protect national security and critical systems. SRI stated on 8 April 2026 that it participated in Operation Masquerade disrupting GRU-linked APT28 infrastructure. Defensive operation; announcement date is not necessarily execution date. Institutionally active; no independent offensive campaign attribution.",
+      "techniques": "Cyber intelligence, threat analysis, defense and infrastructure disruption"
+    },
+    "pl": {
+      "category": "Państwowy wywiad cybernetyczny",
+      "overview": "Centrum wywiadu cybernetycznego rumuńskiej służby wywiadowczej, nie ofensywna APT. Na podstawie ustawy 58/2023 prowadzi wywiad cybernetyczny, analizę zagrożeń, prewencję i przeciwdziałanie dla bezpieczeństwa narodowego i systemów krytycznych. SRI 8 kwietnia 2026 r. poinformowała o udziale w operacji Masquerade przeciw infrastrukturze APT28 związanej z GRU. Operacja obronna; data komunikatu nie musi być datą wykonania. Instytucja aktywna; brak atrybucji samodzielnej kampanii ofensywnej.",
+      "techniques": "Wywiad cybernetyczny, analiza zagrożeń, obrona i neutralizacja infrastruktury"
+    }
+  },
+  "ru-apt28-gru-85-ana-ozel-hizmet-merkezi": {
+    "en": {
+      "category": "State-linked APT, MITRE G0007",
+      "overview": "State-linked APT, active since at least 2004; officially attributed to GRU Unit 26165. Strategic objectives are military and political intelligence, understanding adversary intentions and Western support for Ukraine; some historical operations involved political influence. April–September 2026 ESET telemetry documents Sednit activity; a May 2025 NSA advisory documented espionage targeting Western logistics and technology entities supporting Ukraine. Targets: Ukraine, NATO, Europe and the US; government, defence, logistics, transport, technology, research and civil society. Techniques: targeted phishing, credential theft and intelligence collection. Active during the 2026 reporting period; individual outcomes are not necessarily public.",
+      "techniques": "targeted phishing, credential theft and intelligence collection",
+      "targets": "Ukraine, NATO, Europe, US; government, defence, logistics, transport, technology, research, civil society"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0007",
+      "overview": "APT powiązana z rosyjskim wywiadem wojskowym, aktywna co najmniej od 2004 r.; oficjalnie przypisana jednostce GRU 26165. Cele strategiczne: wywiad wojskowy i polityczny, rozpoznanie zamiarów przeciwników i zachodniego wsparcia dla Ukrainy; część historycznych operacji dotyczyła wpływu politycznego. ESET odnotował działalność Sednit w kwietniu–wrześniu 2026 r.; komunikat NSA z maja 2025 r. udokumentował szpiegostwo wobec zachodnich firm logistycznych i technologicznych wspierających Ukrainę. Cele: Ukraina, NATO, Europa i USA; administracja, obronność, logistyka, transport, technologia, badania i społeczeństwo obywatelskie. Techniki: ukierunkowany phishing, kradzież danych uwierzytelniających i zbieranie informacji. Aktywność w okresie raportowania 2026; skutki poszczególnych operacji nie zawsze są jawne.",
+      "techniques": "ukierunkowany phishing, kradzież danych uwierzytelniających i zbieranie informacji",
+      "targets": "Ukraina, NATO, Europa, USA; administracja, obronność, logistyka, transport, technologia, badania, społeczeństwo obywatelskie"
+    }
+  },
+  "ru-apt29-dis-istihbarat-servisi": {
+    "en": {
+      "category": "State-linked APT, MITRE G0016",
+      "overview": "State-linked APT, active since at least 2008 and officially attributed to Russia's SVR. Strategic objective: long-term foreign policy, diplomatic, defence and technology intelligence; tactical focus: access to sensitive networks and accounts. Check Point documented renewed phishing against European diplomatic entities on 15 April 2025. The 2020 SolarWinds compromise was officially attributed to SVR in 2021. Targets: Europe, NATO and the US; government, diplomacy, research, think tanks and technology. Techniques: spearphishing, supply-chain compromise, cloud identity abuse and espionage. Activity documented in 2025; no independent new 2026 incident confirmed in this review, which does not establish inactivity.",
+      "techniques": "spearphishing, supply-chain compromise, cloud identity abuse and espionage",
+      "targets": "Europe, NATO, US; government, diplomacy, research, think tanks, technology"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0016",
+      "overview": "Państwowa grupa APT działająca co najmniej od 2008 r., oficjalnie przypisana rosyjskiej SWR. Cel strategiczny: długoterminowy wywiad dotyczący polityki zagranicznej, dyplomacji, obronności i technologii; cel taktyczny: dostęp do wrażliwych sieci i kont. Check Point opisał 15 kwietnia 2025 r. wznowioną kampanię phishingową wobec europejskiej dyplomacji. Atak SolarWinds z 2020 r. oficjalnie przypisano SWR w 2021 r. Cele: Europa, NATO i USA; administracja, dyplomacja, badania, think tanki i technologia. Techniki: spearphishing, kompromitacja łańcucha dostaw, nadużycia tożsamości w chmurze i szpiegostwo. Aktywność potwierdzona w 2025 r.; brak niezależnie potwierdzonego nowego incydentu w 2026 r. nie oznacza nieaktywności.",
+      "techniques": "spearphishing, kompromitacja łańcucha dostaw, nadużycia tożsamości w chmurze i szpiegostwo",
+      "targets": "Europa, NATO, USA; administracja, dyplomacja, badania, think tanki, technologia"
+    }
+  },
+  "ru-apt44-gru-ana-ozel-teknolojiler-merkezi": {
+    "en": {
+      "category": "State-linked APT, MITRE G0034",
+      "overview": "State-linked APT tracked since at least 2009, officially attributed to GRU Unit 74455. Combines espionage, sabotage and influence in support of Russian military and security objectives; seeks to reduce adversaries' operational capacity and collect intelligence. Ukraine's SSSCIP reported social engineering against IT professionals by the Sandworm subcluster UAC-0145 on 12 August 2026. Historical cases include Ukrainian power-sector incidents and 2017 NotPetya, with global collateral business and logistics disruption. Targets: Ukraine, NATO, Georgia and global spillover; energy, government, defence, logistics and critical infrastructure. Techniques: espionage, service disruption, wipers and information operations. Active in the 2026 reporting period; subcluster attribution must remain specific.",
+      "techniques": "espionage, service disruption, wipers and information operations",
+      "targets": "Ukraine, NATO, Georgia; global spillover; energy, government, defence, logistics, critical infrastructure"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0034",
+      "overview": "APT śledzona co najmniej od 2009 r., oficjalnie przypisana jednostce GRU 74455. Łączy szpiegostwo, sabotaż i operacje wpływu na rzecz rosyjskich celów wojskowych i bezpieczeństwa; dąży do osłabienia zdolności operacyjnych przeciwnika i pozyskiwania informacji. Ukraińska SSSCIP 12 sierpnia 2026 r. opisała socjotechnikę wobec specjalistów IT prowadzoną przez podklaster Sandworm UAC-0145. Historyczne przykłady to ataki na ukraińską energetykę i NotPetya z 2017 r., który wywołał globalne zakłócenia działalności i logistyki. Cele: Ukraina, NATO, Gruzja i skutki globalne; energetyka, administracja, obronność, logistyka i infrastruktura krytyczna. Techniki: szpiegostwo, zakłócenia usług, wipery i operacje informacyjne. Aktywność w okresie raportowania 2026; atrybucję podklastrów należy zachować odrębnie.",
+      "techniques": "szpiegostwo, zakłócenia usług, wipery i operacje informacyjne",
+      "targets": "Ukraina, NATO, Gruzja; skutki globalne; energetyka, administracja, obronność, logistyka, infrastruktura krytyczna"
+    }
+  },
+  "ru-berserk-bear-federal-guvenlik-servisi": {
+    "en": {
+      "category": "State-linked APT, MITRE G0035 (related cluster)",
+      "overview": "Russia-linked FSB Center 16 activity cluster; related Dragonfly activity dates to at least 2010 (MITRE G0035). Strategic objectives are intelligence collection and potential access to critical sectors; access alone does not establish sabotage. The FBI's 20 August 2025 warning described Center 16 targeting network devices and critical infrastructure, explicitly distinguishing Berserk Bear and Dragonfly as separate but related clusters. Targets: US, UK, Western Europe, North America; energy, water, transport, aviation, defence and government. Techniques: network compromise, supply-chain intrusion, targeted phishing and espionage. Related FSB activity documented in 2025; specific new 2026 cluster operation unconfirmed.",
+      "techniques": "network compromise, supply-chain intrusion, targeted phishing and espionage",
+      "targets": "US, UK, Western Europe, North America; energy, water, transport, aviation, defence, government"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0035",
+      "overview": "Klaster działań powiązany z Centrum 16 rosyjskiej FSB; działalność pokrewnego Dragonfly sięga co najmniej 2010 r. (MITRE G0035). Cele strategiczne: wywiad i potencjalny dostęp do sektorów krytycznych; sam dostęp nie dowodzi sabotażu. FBI 20 sierpnia 2025 r. ostrzegło przed działaniami Centrum 16 wobec urządzeń sieciowych i infrastruktury krytycznej, rozróżniając Berserk Bear i Dragonfly jako odrębne, powiązane klastry. Cele: USA, Wielka Brytania, Europa Zachodnia i Ameryka Północna; energetyka, woda, transport, lotnictwo, obronność i administracja. Techniki: kompromitacja sieci i łańcucha dostaw, ukierunkowany phishing i szpiegostwo. Powiązana aktywność FSB w 2025 r.; nowa operacja konkretnego klastra w 2026 r. niepotwierdzona.",
+      "techniques": "kompromitacja sieci i łańcucha dostaw, ukierunkowany phishing i szpiegostwo",
+      "targets": "USA, Wielka Brytania, Europa Zachodnia, Ameryka Północna; energetyka, woda, transport, lotnictwo, obronność, administracja"
+    }
+  },
+  "ru-gamaredon-group-aqua-blizzard": {
+    "en": {
+      "category": "State-linked APT, MITRE G0047",
+      "overview": "APT tracked since at least 2013 (MITRE G0047), attributed by Ukraine to FSB Center 18; suspected operations from occupied Crimea do not imply a territorial sovereignty claim. Strategic objective: intelligence on Ukraine's military, politics and security; tactical focus: sensitive information. Targets: Ukraine's government, military, law enforcement, justice and NGOs. ESET observed lower activity between mid-May and September 2026 but continued collaboration with Turla and new tools. Active during that period, high confidence; cause of decline unclear. Techniques: targeted phishing, spyware and data collection.",
+      "techniques": "targeted phishing, spyware and data collection",
+      "targets": "Ukraine; government, military, law enforcement, justice, NGOs"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0047",
+      "overview": "APT śledzona co najmniej od 2013 r. (MITRE G0047), przypisana przez Ukrainę Centrum 18 FSB; podejrzenie działalności z okupowanego Krymu nie oznacza uznania roszczeń terytorialnych. Cel strategiczny: wywiad o ukraińskim wojsku, polityce i bezpieczeństwie; cel taktyczny: dostęp do wrażliwych informacji. Cele: ukraińska administracja, wojsko, organy ścigania, wymiar sprawiedliwości i NGO. ESET odnotował spadek aktywności od połowy maja do września 2026 r., lecz dalszą współpracę z Turlą i nowe narzędzia. Aktywność w tym okresie z wysoką pewnością; przyczyna spadku niejasna. Techniki: ukierunkowany phishing, oprogramowanie szpiegowskie i zbieranie danych.",
+      "techniques": "ukierunkowany phishing, oprogramowanie szpiegowskie i zbieranie danych",
+      "targets": "Ukraina; administracja, wojsko, organy ścigania, wymiar sprawiedliwości, NGO"
+    }
+  },
+  "ru-scully-spider": {
+    "en": {
+      "category": "Cybercrime / reported cluster",
+      "overview": "Financially motivated cybercrime cluster associated with DanaBot. Strategic objective: fraud and revenue from criminal infrastructure; tactical focus: theft of financial and identity data. US DOJ announced charges on 22 May 2025 alleging Russia-based DanaBot operators and global victimization; charges are not convictions or proof of state sponsorship. A recorded Lumen report describes DanaBot returning in November 2025; operator continuity is unconfirmed. Targets: global organizations, individuals and financial services. Techniques: financial malware, information theft and criminal botnet access. New 2026 operational success not confirmed.",
+      "techniques": "financial malware, information theft and criminal botnet access",
+      "targets": "Global; financial services, organizations and individuals"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Klaster cyberprzestępczy związany z DanaBot i motywowany finansowo. Cel strategiczny: oszustwa i dochody z infrastruktury przestępczej; cel taktyczny: kradzież danych finansowych i tożsamości. DOJ 22 maja 2025 r. ogłosił zarzuty dotyczące rzekomych operatorów z Rosji i ofiar na świecie; zarzuty nie są wyrokiem ani dowodem sponsoringu państwowego. Raport Lumen zapisany w CİTEM opisuje powrót DanaBot w listopadzie 2025 r.; ciągłość operatorów niepotwierdzona. Cele: globalne organizacje, osoby i usługi finansowe. Techniki: malware finansowe, kradzież informacji i dostęp przez botnet. Nowy sukces operacyjny w 2026 r. niepotwierdzony.",
+      "techniques": "malware finansowe, kradzież informacji i dostęp przez botnet",
+      "targets": "Globalnie; usługi finansowe, organizacje i osoby"
+    }
+  },
+  "ru-star-blizzard-coldriver": {
+    "en": {
+      "category": "State-linked APT, MITRE G1033",
+      "overview": "State-linked APT (MITRE G1033), assessed by UK NCSC and partners as almost certainly linked to FSB Center 18. GTIG has tracked phishing since 2015; MITRE records activity since at least 2019. Strategic objective: politically and strategically relevant intelligence for Russia, with potential information influence; tactical focus is account compromise and information gathering. Mandiant reported linked cloud intrusions at separate US organizations in late 2025 and 2026 on 17 November 2026; exact incident dates undisclosed. Targets: US, UK, NATO and Russia's neighbours; government, defence, academia, think tanks and civil society. Active in 2026, high confidence. Techniques: targeted phishing, impersonation, account compromise and espionage.",
+      "techniques": "targeted phishing, impersonation, account compromise and espionage",
+      "targets": "US, UK, NATO, Russia's neighbours; government, defence, academia, think tanks, civil society"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G1033",
+      "overview": "Państwowa grupa APT (MITRE G1033), według NCSC i partnerów niemal na pewno powiązana z Centrum 18 FSB. GTIG śledzi phishing od 2015 r.; MITRE podaje aktywność od co najmniej 2019 r. Cel strategiczny: informacje o znaczeniu politycznym i strategicznym dla Rosji oraz potencjalny wpływ informacyjny; cel taktyczny: kompromitacja kont i pozyskiwanie informacji. Mandiant 17 listopada 2026 r. opisał powiązane włamania do chmury w dwóch organizacjach amerykańskich pod koniec 2025 i w 2026 r.; dokładne daty incydentów niejawne. Cele: USA, Wielka Brytania, NATO i sąsiedzi Rosji; administracja, obronność, nauka, think tanki i społeczeństwo obywatelskie. Aktywność w 2026 r. z wysoką pewnością. Techniki: ukierunkowany phishing, podszywanie się, kompromitacja kont i szpiegostwo.",
+      "techniques": "ukierunkowany phishing, podszywanie się, kompromitacja kont i szpiegostwo",
+      "targets": "USA, Wielka Brytania, NATO, sąsiedzi Rosji; administracja, obronność, nauka, think tanki, społeczeństwo obywatelskie"
+    }
+  },
+  "ru-temp-veles-rusya-savunma-bakanligi-kimya-ve-mekanik-merkezi-bilimsel-arastirma-enstitusu": {
+    "en": {
+      "category": "State-linked APT / ICS, MITRE G0088",
+      "overview": "Critical-infrastructure cluster associated with Russia's defence-linked TsNIIKhM; XENOTIME overlaps with this tracking label (MITRE G0088). Publicly documented in the 2017 TRITON compromise of a Middle Eastern refinery's industrial safety systems; MITRE describes a suspected related IT-access campaign in 2019. Strategic objective assessed as obtaining capability to disrupt industrial operations; intent and actual effect are distinct. A 2022 US indictment concerns historical activity, not a conviction or new attack. Targets: Middle East and US; oil and gas, energy and industrial control. Techniques: unauthorized ICS access and safety-system manipulation. Current operator activity unconfirmed.",
+      "techniques": "unauthorized ICS access and safety-system manipulation",
+      "targets": "Middle East, US; oil and gas, energy, industrial control systems"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0088",
+      "overview": "Klaster infrastruktury krytycznej powiązany z rosyjskim instytutem TsNIIKhM podlegającym resortowi obrony; XENOTIME to częściowo pokrywająca się nazwa (MITRE G0088). Udokumentowany w 2017 r. w incydencie TRITON dotyczącym systemów bezpieczeństwa rafinerii na Bliskim Wschodzie; MITRE opisuje podejrzewaną powiązaną kampanię dostępu do IT z 2019 r. Oceniany cel strategiczny: uzyskanie zdolności zakłócania procesów przemysłowych; zamiar i rzeczywiste skutki są odrębne. Amerykański akt oskarżenia z 2022 r. dotyczy historycznych działań, nie wyroku ani nowego ataku. Cele: Bliski Wschód i USA; ropa, gaz, energetyka i systemy sterowania. Techniki: nieuprawniony dostęp do ICS i manipulacja systemami bezpieczeństwa. Bieżąca aktywność operatorów niepotwierdzona.",
+      "techniques": "nieuprawniony dostęp do ICS i manipulacja systemami bezpieczeństwa",
+      "targets": "Bliski Wschód, USA; ropa i gaz, energetyka, systemy sterowania przemysłowego"
+    }
+  },
+  "ru-the-coomingproject": {
+    "en": {
+      "category": "Cybercrime / reported cluster",
+      "overview": "Data-extortion cybercrime group with a leak site launched in August 2021. Strategic objective: financial gain; tactical objective: extortion through disclosure threats. CISA lists it in a Russia-aligned context, not proof of physical origin or state sponsorship. Recorded Future reported in February 2023 that its communication channel was inactive; this is not an attack date. Reliable target geography, sectors and last attack date are unknown. Probably inactive (low-to-medium confidence); no strong new operational evidence found. Technique: data leaks and extortion threats.",
+      "techniques": "data leaks and extortion threats"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Grupa cyberprzestępcza zajmująca się wymuszeniami, której serwis wycieków uruchomiono w sierpniu 2021 r. Cel strategiczny: zysk; cel taktyczny: wymuszenie płatności groźbą ujawnienia danych. CISA wskazuje kontekst prorosyjski, nie dowód pochodzenia ani sponsoringu państwowego. Recorded Future w lutym 2023 r. podał, że kanał komunikacji nie był aktywny; nie jest to data ataku. Wiarygodne kraje i sektory celów oraz data ostatniego ataku nieznane. Prawdopodobnie nieaktywna (niska–średnia pewność); brak nowych mocnych dowodów. Technika: wycieki i groźby ujawnienia danych.",
+      "techniques": "wycieki i groźby ujawnienia danych"
+    }
+  },
+  "ru-the-xaknet-team": {
+    "en": {
+      "category": "Hacktivism / related persona",
+      "overview": "Pro-Russian hacktivist persona documented in 2022 in the context of the war in Ukraine. Mandiant assessed coordination with APT44 with moderate confidence, not universal attribution or proof of physical origin. Strategic objective assessed as pro-Russian influence and pressure; tactical focus on public leaks and claiming operations. Ukraine's government and critical infrastructure are reported targets. LevelBlue linked a December 2024 Ukrainian incident to XakNet; the SBU reported Russian intelligence involvement without naming XakNet. Current 2026 activity unconfirmed; claims alone do not prove success. Techniques: public leaks, attack claims and influence.",
+      "techniques": "public leaks, attack claims and influence",
+      "targets": "Ukraine; government, critical infrastructure"
+    },
+    "pl": {
+      "category": "Haktywizm / powiązana persona",
+      "overview": "Prorosyjska persona haktywistyczna udokumentowana w 2022 r. w kontekście wojny w Ukrainie. Mandiant ocenił koordynację z APT44 ze średnią pewnością; nie oznacza to atrybucji wszystkich działań ani dowodu pochodzenia. Oceniany cel strategiczny: prorosyjski wpływ i wywieranie presji; cel taktyczny: publikowanie wycieków i przyznawanie się do operacji. Raportowane cele: ukraińska administracja i infrastruktura krytyczna. LevelBlue powiązał incydent z grudnia 2024 r. z XakNet; SBU wskazała rosyjski wywiad bez wymienienia XakNet. Aktywność w 2026 r. niepotwierdzona; deklaracje nie dowodzą sukcesu. Techniki: publiczne wycieki, deklaracje ataków i wpływ.",
+      "techniques": "publiczne wycieki, deklaracje ataków i wpływ",
+      "targets": "Ukraina; administracja, infrastruktura krytyczna"
+    }
+  },
+  "ru-turla-secret-blizzard": {
+    "en": {
+      "category": "State-linked APT, MITRE G0010",
+      "overview": "State-linked APT (MITRE G0010) associated with FSB Center 16, documented since at least 2004. Strategic objective: long-term intelligence on foreign governments and diplomacy; tactical focus: persistent access and data collection. Targets: global, NATO, Ukraine and foreign diplomatic missions in Moscow; government, diplomacy, defence, research and education. ESET reported cooperation with Gamaredon in April–September 2026. A Microsoft technical publication on 11 December 2026 is not a new attack date. Active during the 2026 reporting period, high confidence. Techniques: targeted phishing, spyware, persistent access and data collection.",
+      "techniques": "targeted phishing, spyware, persistent access and data collection",
+      "targets": "Global, NATO, Ukraine, foreign missions in Moscow; government, diplomacy, defence, research, education"
+    },
+    "pl": {
+      "category": "APT powiązana z państwem · G0010",
+      "overview": "Państwowa grupa APT (MITRE G0010) powiązana z Centrum 16 FSB, udokumentowana od co najmniej 2004 r. Cel strategiczny: długoterminowy wywiad o zagranicznych rządach i dyplomacji; cel taktyczny: trwały dostęp i zbieranie danych. Cele: globalne, NATO, Ukraina i zagraniczne placówki dyplomatyczne w Moskwie; administracja, dyplomacja, obronność, badania i edukacja. ESET opisał współpracę z Gamaredonem w kwietniu–wrześniu 2026 r. Publikacja techniczna Microsoftu z 11 grudnia 2026 r. nie jest datą nowego ataku. Aktywność w okresie raportowania 2026 z wysoką pewnością. Techniki: ukierunkowany phishing, oprogramowanie szpiegowskie, trwały dostęp i zbieranie danych.",
+      "techniques": "ukierunkowany phishing, oprogramowanie szpiegowskie, trwały dostęp i zbieranie danych",
+      "targets": "Globalnie, NATO, Ukraina, zagraniczne placówki w Moskwie; administracja, dyplomacja, obronność, badania, edukacja"
+    }
+  },
+  "ru-wizard-spider": {
+    "en": {
+      "category": "Cybercrime / reported cluster",
+      "overview": "Russia-linked financial cybercrime ecosystem associated with TrickBot and Conti since 2016. Strategic objective: illicit profit; tactical focus: fraud and extortion through access to data and systems. Targets: global organizations including Ukraine; finance, government and private sector. IBM documented post-Conti fragmentation and activity of individual factions in 2023. The EU sanctions entry recorded for 11 May 2026 is not a new attack date. Original group continuity and new 2026 operations unconfirmed. Techniques: TrickBot botnet, ransomware, data theft and extortion. Successor groups must not automatically be attributed to WIZARD SPIDER.",
+      "techniques": "TrickBot botnet, ransomware, data theft and extortion",
+      "targets": "Global, Ukraine; financial services, government, private sector"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Powiązany z Rosją ekosystem cyberprzestępczy TrickBot/Conti, dokumentowany od 2016 r. Cel strategiczny: nielegalny zysk; cel taktyczny: oszustwa i wymuszenia za pomocą dostępu do danych i systemów. Cele: organizacje na świecie, w tym w Ukrainie; finanse, administracja i sektor prywatny. IBM w 2023 r. opisał rozpad po Conti oraz aktywność poszczególnych frakcji. Zapis sankcyjny UE z 11 maja 2026 r. nie jest datą nowego ataku. Ciągłość pierwotnej grupy i nowe operacje w 2026 r. niepotwierdzone. Techniki: botnet TrickBot, ransomware, kradzież danych i wymuszenia. Następców nie należy automatycznie przypisywać WIZARD SPIDER.",
+      "techniques": "botnet TrickBot, ransomware, kradzież danych i wymuszenia",
+      "targets": "Globalnie, Ukraina; usługi finansowe, administracja, sektor prywatny"
+    }
+  },
+  "rs-bia": {
+    "en": {
+      "category": "State intelligence / surveillance",
+      "overview": "Serbian civilian intelligence and security agency founded in 2002, not a conventional APT. Official mission constitutional order and security intelligence. Amnesty Security Lab's 16 December 2024 research attributed NoviSpy Android surveillance to BIA and Serbian authorities with high confidence, based on device forensics, samples, linked infrastructure and infections during interviews. Targets journalists and civil society; Amnesty assesses surveillance/social control and personal data collection. October 2024 Krokodil activist device documented. Attribution is Amnesty's assessment, not a final judgment; later operations and current continuity unconfirmed.",
+      "techniques": "Mobile spyware, digital surveillance, mobile data collection"
+    },
+    "pl": {
+      "category": "Wywiad państwowy / nadzór",
+      "overview": "Serbska cywilna agencja wywiadu i bezpieczeństwa założona w 2002 r., nie klasyczna APT. Oficjalna misja: ochrona porządku konstytucyjnego i wywiad bezpieczeństwa. Amnesty Security Lab 16 grudnia 2024 r. przypisał nadzór NoviSpy na Androidzie BIA i władzom Serbii z wysoką pewnością, na podstawie analizy urządzeń, próbek, infrastruktury i infekcji podczas przesłuchań. Cele: dziennikarze i społeczeństwo obywatelskie; Amnesty ocenia nadzór, kontrolę społeczną i zbieranie danych osobistych. Udokumentowano urządzenie aktywisty Krokodil w październiku 2024 r. Atrybucja jest oceną Amnesty, nie prawomocnym wyrokiem; nowsze operacje i ciągłość niepotwierdzone.",
+      "techniques": "Mobilny spyware, nadzór cyfrowy, zbieranie danych mobilnych"
+    }
+  },
+  "rs-information-security-centre-isc": {
+    "en": {
+      "category": "Military information security",
+      "overview": "Military information security unit in Serbian General Staff J-6 (telecommunications and IT), opened 25 February 2026 per Ministry of Defense. Improves resilience and capacity through continuous monitoring, analysis, early warning and protective measures for military and ministry communications. J-6 chief described it as a nucleus for future offensive capabilities: intent, not evidence of existing capability or attacks. Foreign targets and last offensive operation unknown; opening proves institutional activity, not an attack.",
+      "techniques": "Security monitoring, threat analysis, early warning, protection of military systems"
+    },
+    "pl": {
+      "category": "Wojskowe bezpieczeństwo informacji",
+      "overview": "Wojskowa jednostka bezpieczeństwa informacji w J-6 Sztabu Generalnego Serbii (telekomunikacja i IT), otwarta 25 lutego 2026 r. według ministerstwa. Zwiększa odporność i zdolności przez ciągły monitoring, analizę, wczesne ostrzeganie i środki ochronne łączności wojska i ministerstwa. Szef J-6 określił ją jako zalążek przyszłych zdolności ofensywnych: zamiar, nie dowód obecnych zdolności lub ataku. Cele zagraniczne i ostatnia ofensywa nieznane; otwarcie dowodzi działalności instytucjonalnej, nie ataku.",
+      "techniques": "Monitoring bezpieczeństwa, analiza zagrożeń, wczesne ostrzeganie, ochrona systemów wojskowych"
+    }
+  },
+  "rs-operation-operator-criminal-network": {
+    "en": {
+      "category": "Financial cybercrime network",
+      "overview": "Multinational Serbia/Bulgaria/Cyprus-linked financial crime network, analytical name based on law-enforcement operation. Eurojust 2023 report: German investigation started 2021; actual start unknown. Alleged investment fraud via Serbian call centers and Bulgarian infrastructure, with Cyprus used for laundering. Targets individual investors in Germany, Switzerland, Austria, Australia and Canada; losses tens of millions of euros. January 2023 operation: 15 arrests, 14 in Serbia; 16 additional suspects in February. Investigative findings, not final judgments. Last attack, state sponsorship and continuity unknown.",
+      "techniques": "Online investment fraud, social engineering, cryptocurrency fraud, alleged money laundering"
+    },
+    "pl": {
+      "category": "Sieć cyberprzestępczości finansowej",
+      "overview": "Międzynarodowa sieć przestępczości finansowej związana z Serbią, Bułgarią i Cyprem; nazwa analityczna operacji organów ścigania. Raport Eurojust 2023: niemieckie śledztwo od 2021 r., faktyczny początek nieznany. Zarzucane oszustwa inwestycyjne przez serbskie centra telefoniczne i bułgarską infrastrukturę, Cypr wykorzystywany do prania pieniędzy. Cele: inwestorzy indywidualni w Niemczech, Szwajcarii, Austrii, Australii i Kanadzie; straty dziesiątki milionów euro. W styczniu 2023 r. 15 zatrzymań, 14 w Serbii; kolejnych 16 podejrzanych w lutym. Ustalenia śledztwa, nie prawomocne wyroki. Ostatni atak, sponsoring i ciągłość nieznane.",
+      "techniques": "Oszustwa inwestycyjne online, socjotechnika, oszustwa kryptowalutowe, zarzuty prania pieniędzy"
+    }
+  },
+  "rs-webstresser-serbian-operational-cell": {
+    "en": {
+      "category": "Suspected cybercrime cell",
+      "overview": "Historical suspected Serbia-linked cell associated with Webstresser DDoS-for-hire service; analytical label, not a separate group name. Serbian submission in Council of Europe T-CY 2018 records two Serbian suspects arrested in April 2018 Operation Power Off. Nationality of two suspects does not establish entire organization's origin. Financial motivation inferred from paid disruption service. Establishment, specific targets/sectors, roles, last attack and final judgments unconfirmed. Police action is not attack date; sponsorship and continuity unknown.",
+      "techniques": "DDoS-for-hire and criminal infrastructure at related service level"
+    },
+    "pl": {
+      "category": "Podejrzana komórka cyberprzestępcza",
+      "overview": "Historyczna podejrzana komórka związana z Serbią i usługą DDoS na zlecenie Webstresser; nazwa analityczna, nie odrębna grupa. Serbskie zgłoszenie w zbiorze Rady Europy T-CY 2018 opisuje dwóch serbskich podejrzanych zatrzymanych w kwietniu 2018 r. w operacji Power Off. Obywatelstwo dwóch osób nie dowodzi pochodzenia całej organizacji. Motywacja finansowa wywnioskowana z odpłatnego zakłócania usług. Powstanie, konkretne cele/sektory, role, ostatni atak i prawomocne wyroki niepotwierdzone. Operacja policji nie jest datą ataku; sponsoring i ciągłość nieznane.",
+      "techniques": "DDoS na zlecenie i infrastruktura przestępcza na poziomie powiązanej usługi"
+    }
+  },
+  "sk-cko-sr": {
+    "en": {
+      "category": "Military cyber defense",
+      "overview": "Slovak military intelligence cyber defense institution, reportedly founded 1 April 2018, not offensive APT. Develops national/military cyber defense, protects military information systems, detects threats and responds to incidents. Covers defense ministry and armed forces. 2022 national strategy seeks defensive, offensive, support and intelligence capabilities; objectives do not prove actual offensive capacity or attacks. Locked Shields 2024 exercise demonstrates defense activity, not a real attack. Foreign offensive targets, campaigns and last real operation unconfirmed.",
+      "techniques": "Military network defense, threat monitoring, incident response, cyber defense exercises"
+    },
+    "pl": {
+      "category": "Wojskowa cyberobrona",
+      "overview": "Instytucja cyberobrony słowackiego wywiadu wojskowego, według doniesień utworzona 1 kwietnia 2018 r., nie ofensywna APT. Rozwija narodową i wojskową cyberobronę, chroni systemy, wykrywa zagrożenia i reaguje na incydenty. Obejmuje ministerstwo obrony i siły zbrojne. Strategia z 2022 r. zakłada zdolności obronne, ofensywne, wsparcia i wywiadowcze; cele nie dowodzą rzeczywistych zdolności ofensywnych lub ataków. Locked Shields 2024 to ćwiczenie obronne, nie faktyczny atak. Zagraniczne cele, kampanie i ostatnia rzeczywista operacja niepotwierdzone.",
+      "techniques": "Obrona sieci wojskowych, monitoring zagrożeń, reagowanie na incydenty, ćwiczenia cyberobrony"
+    }
+  },
+  "ua-blackjack": {
+    "en": {
+      "category": "Cyber volunteers",
+      "overview": "Ukraine-linked volunteer group, HUR acknowledged operation; SBU relationship alleged in media. Public records from January 2024. Targets Russian military facility data, including occupied Ukrainian territory, construction and telecom. Seeks intelligence and pressure by data collection/deletion. HUR on 19 January 2024 reported acquiring 1.2 TB and documents on over 500 facilities from Russian military construction organization, then deleting data; volumes and impact unverified independently. M9com incident on 9 January reportedly retaliatory. Twelve relationship separate hypothesis. No 2025–2026 operation confirmed; origin and sponsorship not established, sources await review.",
+      "techniques": "Data collection, deletion and disruption",
+      "targets": "Russian military facility data, including occupied Ukrainian territory; military construction and telecom"
+    },
+    "pl": {
+      "category": "Ochotnicy cybernetyczni",
+      "overview": "Ochotnicza grupa powiązana z Ukrainą; HUR uznał operację, związek z SBU deklarowany w mediach. Publiczne zapisy od stycznia 2024 r. Cele: dane rosyjskich obiektów wojskowych, także na okupowanych terytoriach Ukrainy, budownictwo i telekomunikacja. Cel: wywiad i nacisk poprzez zbieranie i usuwanie danych. HUR 19 stycznia 2024 r. podał pozyskanie 1,2 TB i dokumentów ponad 500 obiektów rosyjskiej organizacji budownictwa wojskowego, następnie usunięcie danych; rozmiar i skutki niezweryfikowane niezależnie. Incydent M9com z 9 stycznia opisano jako odwet. Związek z Twelve jest odrębną hipotezą. Brak potwierdzenia operacji 2025–2026, pochodzenia i sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "Zbieranie i usuwanie danych oraz zakłócanie usług",
+      "targets": "Dane rosyjskich obiektów wojskowych, w tym okupowanych terytoriów Ukrainy; budownictwo wojskowe i telekomunikacja"
+    }
+  },
+  "ua-bo-team": {
+    "en": {
+      "category": "Advanced pro-Ukrainian group",
+      "overview": "Pro-Ukrainian group active from early 2024, reported HUR cooperation; permanent state command unconfirmed. Targets Russia/Belarus: oil and gas, manufacturing, telecom, defense supply and software. Seeks to weaken economic/military capacity and gather intelligence through persistent access, collection and disruption. Kaspersky Q3 report of 17 December 2026 supports activity signal, not exact attack date. 20 organizations targeted Q1 2026; June 2025 software developer breach detailed November 2026. Head Mare overlap suggests cooperation, not identity. Country label is not proof of origin/sponsorship; sources await review.",
+      "techniques": "Spearphishing, backdoors, persistence, data collection, supply-chain compromise",
+      "targets": "Russia and Belarus; oil and gas, manufacturing, telecom, defense supply, software"
+    },
+    "pl": {
+      "category": "Zaawansowana grupa proukraińska",
+      "overview": "Grupa proukraińska aktywna od początku 2024 r., zgłaszana współpraca z HUR; stałe dowodzenie państwowe niepotwierdzone. Cele w Rosji i Białorusi: ropa i gaz, produkcja, telekomunikacja, dostawy obronne i oprogramowanie. Dąży do osłabienia gospodarki i zdolności wojskowych oraz zbierania wywiadu przez trwały dostęp, zbieranie danych i zakłócenia. Raport Kaspersky Q3 z 17 grudnia 2026 r. wskazuje sygnał aktywności, nie dokładną datę ataku. 20 organizacji w Q1 2026 r.; naruszenie producenta oprogramowania z czerwca 2025 r. opisano w listopadzie 2026 r. Podobieństwo do Head Mare sugeruje współpracę, nie tożsamość. Etykieta kraju nie dowodzi pochodzenia/sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "Spearphishing, backdoory, utrzymanie dostępu, zbieranie danych, naruszenie łańcucha dostaw",
+      "targets": "Rosja i Białoruś; ropa i gaz, produkcja, telekomunikacja, dostawy obronne, oprogramowanie"
+    }
+  },
+  "ua-cyber-corps": {
+    "en": {
+      "category": "Cyber volunteers",
+      "overview": "Pro-Ukrainian volunteers, HUR recognition but founding and command relationship unclear. Public emergence 1 July 2024. Russian defense, banks, ISPs, e-commerce and logistics targeted to support Ukrainian defense and disrupt Russian economy via service outages and collection. 2026 activity signal: Wildberries customer service/payment incident 10–11 August, HUR announced 15 August; impact not independently verified. Spring 2026 reports some IT Army members transferred. Origin and sponsorship not established; sources await review.",
+      "techniques": "DDoS, data collection, service disruption",
+      "targets": "Russia; defense, banks, ISPs, e-commerce and logistics"
+    },
+    "pl": {
+      "category": "Ochotnicy cybernetyczni",
+      "overview": "Proukraińscy ochotnicy, uznani przez HUR, lecz powstanie i relacja dowodzenia niejasne. Publiczne pojawienie 1 lipca 2024 r. Cele w Rosji: obronność, banki, ISP, e-commerce i logistyka; wsparcie obrony Ukrainy i zakłócenie rosyjskiej gospodarki przez przerwy usług i zbieranie informacji. Sygnał aktywności 2026: incydent obsługi klienta i płatności Wildberries 10–11 sierpnia, komunikat HUR 15 sierpnia; skutki niezweryfikowane niezależnie. Według doniesień wiosną 2026 r. przeszła część członków IT Army. Pochodzenie i sponsoring nieustalone; źródła oczekują na przegląd.",
+      "techniques": "DDoS, zbieranie danych, zakłócanie usług",
+      "targets": "Rosja; obronność, banki, ISP, e-commerce i logistyka"
+    }
+  },
+  "ua-cyber-resistance": {
+    "en": {
+      "category": "Pro-Ukrainian cyber group",
+      "overview": "Possibly state-coordinated pro-Ukrainian group, ETH Zurich researchers assess intelligence/special operations links, direct command not confirmed. Public emergence at least February 2023. Targets Russian military officers, relatives, politicians and intelligence-relevant individuals. Gathers military intelligence and supports information operations through private email account compromise and sharing. Lawfare 2024 research documents targeted account breaches but last operation date undetermined. No 2025–2026 attack confirmed; country label does not prove origin/sponsorship; sources await review.",
+      "techniques": "Account compromise, email data collection, information sharing",
+      "targets": "Russian officers, relatives, politicians and intelligence-relevant individuals"
+    },
+    "pl": {
+      "category": "Proukraińska grupa cybernetyczna",
+      "overview": "Proukraińska grupa prawdopodobnie koordynowana przez państwo; badacze ETH Zurich oceniają powiązania z wywiadem i siłami specjalnymi, bez potwierdzenia bezpośredniego dowodzenia. Publicznie od co najmniej lutego 2023 r. Cele: rosyjscy oficerowie, ich bliscy, politycy i osoby istotne wywiadowczo. Zbiera wywiad wojskowy i wspiera operacje informacyjne przez przejęcia prywatnych kont pocztowych i udostępnianie danych. Badanie Lawfare z 2024 r. dokumentuje przejęcia kont, lecz data ostatniej operacji nieustalona. Brak potwierdzenia ataku 2025–2026; etykieta kraju nie dowodzi pochodzenia/sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "Przejęcia kont, zbieranie danych pocztowych, udostępnianie informacji",
+      "targets": "Rosyjscy oficerowie, ich bliscy, politycy i osoby istotne wywiadowczo"
+    }
+  },
+  "ua-gur-hur-cyber-operations": {
+    "en": {
+      "category": "Military intelligence",
+      "overview": "Ukrainian Ministry of Defense military intelligence, not a standalone APT. Public statements on cyber operations since at least 2024. Russian military industry, suppliers, logistics and digital commerce targeted for intelligence/decision support and disruption of war capacity. HUR announced Cyber Corps attack on Wildberries of 10–11 August 2026 on 15 August; direct execution and damage extent not independently established. July 2025 Gaskar operation reportedly involved HUR, BO Team and UCA. 2026 activity signal; sources await analyst review.",
+      "techniques": "Data collection, deletion and service disruption; joint operations",
+      "targets": "Russia; military industry, suppliers, logistics and digital commerce"
+    },
+    "pl": {
+      "category": "Wywiad wojskowy",
+      "overview": "Wywiad wojskowy Ministerstwa Obrony Ukrainy, nie samodzielna APT. Publiczne komunikaty o operacjach od co najmniej 2024 r. Cele: rosyjski przemysł wojskowy, dostawcy, logistyka i handel cyfrowy, dla wywiadu, wsparcia decyzji i osłabiania potencjału wojennego. HUR 15 sierpnia 2026 r. ogłosił atak Cyber Corps na Wildberries z 10–11 sierpnia; bez niezależnego ustalenia bezpośredniego wykonania i skali szkód. Operacja Gaskar z lipca 2025 r. według doniesień obejmowała HUR, BO Team i UCA. Sygnał aktywności w 2026 r.; źródła oczekują na przegląd.",
+      "techniques": "Zbieranie i usuwanie danych oraz zakłócanie usług; wspólne operacje",
+      "targets": "Rosja; przemysł wojskowy, dostawcy, logistyka i handel cyfrowy"
+    }
+  },
+  "ua-head-mare": {
+    "en": {
+      "category": "Hacktivist cluster",
+      "overview": "Pro-Ukrainian attack cluster since 2023; physical origin and sponsorship unknown. Targets Russia and Belarus: government, manufacturing, technology, energy, transport and entertainment. Seeks economic/operational harm; ransom activity suggests possible financial motive. Uses network access, data acquisition, encryption and disruption. 2026 activity signal: F6's 8 April 2026 targeted phishing against a Russian industrial organization cited in Kaspersky Q2 report. BO Team overlap reported May 2026; shared command not proven. Sources await review.",
+      "techniques": "Spearphishing, backdoors, credential theft, ransomware",
+      "targets": "Russia and Belarus; government, manufacturing, technology, energy, transport and entertainment"
+    },
+    "pl": {
+      "category": "Klaster haktywistyczny",
+      "overview": "Proukraiński klaster ataków od 2023 r.; fizyczne pochodzenie i sponsoring nieznane. Cele w Rosji i Białorusi: administracja, produkcja, technologia, energia, transport i rozrywka. Dąży do szkód gospodarczych i operacyjnych; ransomware sugeruje możliwy motyw finansowy. Dostęp do sieci, pozyskanie danych, szyfrowanie i zakłócenia. Sygnał aktywności 2026: ukierunkowany phishing z 8 kwietnia na rosyjską organizację przemysłową opisany przez F6 i cytowany w raporcie Kaspersky Q2. Podobieństwo z BO Team w maju 2026 r.; wspólne dowodzenie nieudowodnione. Źródła oczekują na przegląd.",
+      "techniques": "Spearphishing, backdoory, kradzież danych logowania, ransomware",
+      "targets": "Rosja i Białoruś; administracja, produkcja, technologia, energia, transport i rozrywka"
+    }
+  },
+  "ua-it-army-of-ukraine": {
+    "en": {
+      "category": "International volunteer network",
+      "overview": "State-initiated international volunteer network formed 26 February 2022, not APT. Australian Army Research Centre 2026 report says ministry shifted to non-operational support with management remaining among members. Targets Russian government, media, banking, ISPs, energy and logistics to pressure war economy and support Ukraine via disruption. Organizational activity in 2026, attack rate unclear. Claimed September 2024 ISP outages in Moscow and St Petersburg; HUR partnership is group's claim. April–May 2026 internal crisis/member transfers to Cyber Corps are not attacks. Origin/sponsorship not established by map label; sources await review.",
+      "techniques": "DDoS, coordinated disruption",
+      "targets": "Russia; government, media, banking, ISPs, energy and logistics"
+    },
+    "pl": {
+      "category": "Międzynarodowa sieć ochotnicza",
+      "overview": "Międzynarodowa sieć ochotnicza z inicjatywy państwa, utworzona 26 lutego 2022 r., nie APT. Raport Australian Army Research Centre z 2026 r. wskazuje przejście ministerstwa do wsparcia pozaoperacyjnego, zarządzanie pozostało u członków. Cele: rosyjska administracja, media, banki, ISP, energia i logistyka dla nacisku na gospodarkę wojenną i wsparcia Ukrainy przez zakłócenia. Aktywność organizacyjna w 2026 r., tempo ataków niejasne. Deklarowane zakłócenia ISP w Moskwie i Petersburgu we wrześniu 2024 r.; współpraca z HUR to twierdzenie grupy. Kryzys wewnętrzny i przejścia do Cyber Corps w kwietniu–maju 2026 r. nie są atakami. Etykieta mapy nie dowodzi pochodzenia/sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "DDoS, skoordynowane zakłócenia",
+      "targets": "Rosja; administracja, media, bankowość, ISP, energia i logistyka"
+    }
+  },
+  "ua-laska": {
+    "en": {
+      "category": "Civil cyber activists",
+      "overview": "Ukrainian civilian cyber activist group, recognized cooperation with HUR since 24 February 2022 according to HUR; neither military unit nor conventional APT. Supports national security/defense; specific countries, sectors and methods not adequately documented. 5 March 2025 reporting on HUR awarding Bohdan Khmelnytsky decoration is an activity indicator, not attack date. Last attack unknown, 2026 operation unconfirmed. Country label does not establish origin/sponsorship; sources await review.",
+      "techniques": "Operational methods not established in public sources in this review",
+      "targets": "Specific target countries and sectors not established"
+    },
+    "pl": {
+      "category": "Cywilni aktywiści cybernetyczni",
+      "overview": "Ukraińska cywilna grupa aktywistów cybernetycznych, według HUR uznana współpraca od 24 lutego 2022 r.; nie jednostka wojskowa ani klasyczna APT. Wspiera bezpieczeństwo narodowe i obronę; konkretne kraje, sektory i metody niewystarczająco udokumentowane. Doniesienie z 5 marca 2025 r. o odznaczeniu Bohdana Chmielnickiego przez HUR jest wskaźnikiem aktywności, nie datą ataku. Ostatni atak nieznany, operacja w 2026 r. niepotwierdzona. Etykieta kraju nie dowodzi pochodzenia/sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "Metody operacyjne nieustalone w źródłach publicznych w tym przeglądzie",
+      "targets": "Konkretne kraje i sektory docelowe nieustalone"
+    }
+  },
+  "ua-twelve": {
+    "en": {
+      "category": "Destructive attack cluster",
+      "overview": "Assessed pro-Ukrainian destructive cluster since April 2023, origin and sponsorship unknown. Kaspersky treats Shadow/Comet/Darkstar as related names, not definitive identity. Targets Russian government, manufacturing and energy for economic/operational damage, possible financial motive in related activity. Acquires, encrypts and deletes data. Last concrete observation late June 2024 by Kaspersky. 2025 Head Mare overlap and 2026 relationship reporting do not prove new Twelve attacks. No independent 2026 attack confirmed; sources await review.",
+      "techniques": "Abuse of valid accounts, data collection, ransomware and data deletion",
+      "targets": "Russia; government, manufacturing and energy"
+    },
+    "pl": {
+      "category": "Klaster ataków destrukcyjnych",
+      "overview": "Oceniany jako proukraiński klaster destrukcyjny od kwietnia 2023 r., pochodzenie i sponsoring nieznane. Kaspersky traktuje Shadow/Comet/Darkstar jako powiązane nazwy, nie definitywną tożsamość. Cele w rosyjskiej administracji, produkcji i energetyce dla szkód gospodarczych i operacyjnych, możliwy motyw finansowy w powiązanej aktywności. Pozyskiwanie, szyfrowanie i usuwanie danych. Ostatnia konkretna obserwacja Kaspersky pod koniec czerwca 2024 r. Podobieństwo z Head Mare z 2025 r. i raport o powiązaniu z 2026 r. nie dowodzą nowych ataków Twelve. Brak niezależnie potwierdzonego ataku w 2026 r.; źródła oczekują na przegląd.",
+      "techniques": "Nadużycie prawidłowych kont, zbieranie danych, ransomware i usuwanie danych",
+      "targets": "Rosja; administracja, produkcja i energetyka"
+    }
+  },
+  "ua-ukrainian-cyber-alliance": {
+    "en": {
+      "category": "Hacktivist alliance",
+      "overview": "Pro-Ukrainian alliance reportedly formed in 2016 by Falcons Flame, Trinity, RUH8 and Cyber Hunta; HUR joint operations reported, permanent control uncertain. Targets Russian defense industry, satellite communications and government for intelligence support and disruption of military capacity. July 2025 Gaskar drone manufacturer operation reportedly involved BO Team and HUR; data loss scope not independently established. August 2025 claim of 2023 Dozor-Teleport attack is not new activity. No 2026 operation confirmed; origin/sponsorship not established; sources await review.",
+      "techniques": "Data collection, leaks, sabotage",
+      "targets": "Russia; defense industry, satellite communications and government"
+    },
+    "pl": {
+      "category": "Sojusz haktywistów",
+      "overview": "Proukraiński sojusz według doniesień utworzony w 2016 r. przez Falcons Flame, Trinity, RUH8 i Cyber Hunta; wspólne operacje z HUR, stała kontrola niepewna. Cele: rosyjski przemysł obronny, łączność satelitarna i administracja dla wsparcia wywiadowczego i zakłócania potencjału wojskowego. Operacja przeciw producentowi dronów Gaskar w lipcu 2025 r. według doniesień z BO Team i HUR; skala utraty danych nieustalona niezależnie. Deklaracja z sierpnia 2025 r. o ataku Dozor-Teleport z 2023 r. nie jest nową aktywnością. Brak potwierdzenia operacji 2026, pochodzenia i sponsoringu; źródła oczekują na przegląd.",
+      "techniques": "Zbieranie danych, wycieki, sabotaż",
+      "targets": "Rosja; przemysł obronny, łączność satelitarna i administracja"
+    }
+  },
+  "xx-killnet": {
+    "en": {
+      "category": "Hacktivists",
+      "overview": "28 December 2026: restructured/channel activity (medium confidence). Public return under new identity reported May 2025; 23 December 2026 channel signal from monitoring provider. No successful attack or continuity of former operators confirmed. Pro-Russian; precise physical origin unknown. Monitor independently verified incidents and organizational/brand changes.",
+      "techniques": "Historical DDoS and public attack claims"
+    },
+    "pl": {
+      "category": "Haktywiści",
+      "overview": "28 grudnia 2026 r.: restrukturyzacja/aktywność kanału (średnia pewność). Publiczny powrót pod nową tożsamością zgłoszono w maju 2025 r.; sygnał kanału 23 grudnia 2026 r. od dostawcy monitoringu. Brak potwierdzenia skutecznego ataku lub ciągłości dawnych operatorów. Prorosyjska; fizyczne pochodzenie nieznane. Monitorować niezależnie zweryfikowane incydenty i zmiany organizacji/marki.",
+      "techniques": "Historyczny DDoS i publiczne deklaracje ataków"
+    }
+  },
+  "xx-salty-spider": {
+    "en": {
+      "category": "Cybercrime",
+      "overview": "28 December 2026: infrastructure disrupted (high confidence for operation); operator status unclear. CrowdStrike 31 August and DOJ 1 September 2026 reported Sality disruption. Residual infections do not establish renewed operations. Russia link is CISA context; operator origin unconfirmed. Monitor verified new networks or command activity.",
+      "techniques": "Historical Sality file infections and P2P botnet"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość",
+      "overview": "28 grudnia 2026 r.: infrastruktura zakłócona (wysoka pewność operacji); status operatorów niejasny. CrowdStrike 31 sierpnia i DOJ 1 września 2026 r. opisali zakłócenie Sality. Pozostałe infekcje nie dowodzą wznowienia działań. Powiązanie z Rosją wynika z kontekstu CISA, pochodzenie operatorów niepotwierdzone. Monitorować zweryfikowane nowe sieci lub aktywność dowodzenia.",
+      "techniques": "Historyczne infekcje plików Sality i botnet P2P"
+    }
+  },
+  "xx-smokey-spider": {
+    "en": {
+      "category": "Cybercrime",
+      "overview": "28 December 2026: SmokeLoader sample seen again (high confidence); actor continuity unclear. Following 2024–2025 Endgame disruptions, new 2025 version and 23 September 2026 sample analysis reported. Does not prove original operator activity or live campaign. CISA lists pro-Russian context; origin uncertain. Monitor independently confirmed campaigns and operators.",
+      "techniques": "Historical loader and botnet ecosystem"
+    },
+    "pl": {
+      "category": "Cyberprzestępczość",
+      "overview": "28 grudnia 2026 r.: ponownie zaobserwowano próbkę SmokeLoader (wysoka pewność); ciągłość aktora niejasna. Po zakłóceniach Endgame w latach 2024–2025 zgłoszono nową wersję z 2025 r. i analizę próbki z 23 września 2026 r. Nie dowodzi to aktywności pierwotnych operatorów ani trwającej kampanii. CISA wskazuje kontekst prorosyjski; pochodzenie niepewne. Monitorować niezależnie potwierdzone kampanie i operatorów.",
+      "techniques": "Historyczny loader i ekosystem botnetów"
+    }
+  }
+}
