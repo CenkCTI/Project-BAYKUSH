@@ -9,6 +9,7 @@ import { CountryActorPanel } from "./country-actor-panel";
 import { AtlasIcon } from "./atlas-icon";
 import { clampCenter, viewportFor, type CameraPoint, type CameraMode } from "./atlas-camera";
 import { searchAtlas } from "./atlas-search";
+import { earthTextureDataUri } from "../../../earth-texture";
 import "./global-map.css";
 
 const W=MAP_WIDTH,H=MAP_HEIGHT;
@@ -115,9 +116,10 @@ export function RasatGlobalMap(){
     onPointerCancel={e=>{gesture.current=null;suppressClick.current=false;if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}>
     <defs>
       <linearGradient id="rasat-land" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#303a3e"/><stop offset="1" stopColor="#20282c"/></linearGradient>
+      <clipPath id="rasat-land-mask">{mapShapes.map(f=><path key={f.id} d={f.path}/>)}</clipPath>
     </defs>
     <g aria-hidden="true" pointerEvents="none" fill="url(#rasat-land)">{mapShapes.map(f=><path key={"terrain-"+f.id} d={f.path}/>)}</g>
-    {showTerrain&&<image href="/api/rasat/atlas-texture" x={0} y={0} width={W} height={H} preserveAspectRatio="none" pointerEvents="none" className="rasat-map-terrain"/>}
+    {showTerrain&&<image href={earthTextureDataUri} clipPath="url(#rasat-land-mask)" x={0} y={0} width={W} height={H} preserveAspectRatio="none" pointerEvents="none" className="rasat-map-terrain"/>}
     <g aria-hidden="true" pointerEvents="none" stroke="#71808a" strokeOpacity=".15" strokeWidth=".6" vectorEffect="non-scaling-stroke">
       {Array.from({length:13},(_,i)=><line key={"lon-"+i} x1={i*W/12} y1={0} x2={i*W/12} y2={H}/>)}
       {Array.from({length:7},(_,i)=><line key={"lat-"+i} x1={0} y1={i*H/6} x2={W} y2={i*H/6}/>)}
