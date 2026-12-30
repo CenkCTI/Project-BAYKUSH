@@ -3,225 +3,189 @@
 import { useCallback,useEffect,useMemo,useRef,useState } from "react";
 import countries from "./countries.json";
 import world from "./world-110m.json";
-import {
- MAP_WIDTH,MAP_HEIGHT,geometryPath,getWorldLabels,visibleMapLabels,
- type WorldFeature
-} from "./world-map-labels";
-import { publicActors, groupActors } from "./public-actors";
+import { MAP_WIDTH, MAP_HEIGHT, geometryPath, getWorldLabels, visibleMapLabels, type WorldFeature } from "./world-map-labels";
+import { publicActors,groupActors } from "./public-actors";
 import { CountryActorPanel } from "./country-actor-panel";
+import { AtlasIcon } from "./atlas-icon";
+import { clampCenter, viewportFor, type CameraPoint } from "./atlas-camera";
+import { searchAtlas } from "./atlas-search";
 import "./global-map.css";
+
 const W=MAP_WIDTH,H=MAP_HEIGHT;
 const countryLookup=Object.fromEntries(countries.map(c=>[c.iso3,{code:c.iso2,name:c.name}]));
 const iso3to2=new Map(countries.map(c=>[c.iso3,c.iso2]));
 const features=world.features as WorldFeature[];
 const mapShapes=features.map(f=>({...f,path:geometryPath(f.geometry)}));
 const mapLabels=getWorldLabels(features,countryLookup);
-
-// Adapted from CİTEM Fusion, PR #113 (aeb7d359). Public, read-only data only.
 const actorGroups=groupActors(publicActors);
 const linkedCodes=new Set(Object.keys(actorGroups));
+const worldCenter:CameraPoint=[W/2,H/2];
+
+// CİTEM Fusion geometry; strictly public, reviewed records only.
 export function RasatGlobalMap(){
- const [popupCountry,setPopupCountry]=useState("");
+ const [countryCode,setCountryCode]=useState("");
+ const [initialActor,setInitialActor]=useState("");
+ const [panelKey,setPanelKey]=useState(0);
+ const mapStage=useRef<HTMLDivElement>(null);
+ const searchInput=useRef<HTMLInputElement>(null);
+ const searchBox=useRef<HTMLDivElement>(null);
+ const layersBox=useRef<HTMLDivElement>(null);
  const previousFocus=useRef<HTMLElement|SVGElement|null>(null);
- const mapStage=useRef<HTMLDivElement|null>(null);
- const [mapDimensions,setMapDimensions]=useState<[number,number]>([960,480]);
+ const [dimensions,setDimensions]=useState<[number,number]>([960,480]);
  const [zoom,setZoom]=useState(1);
- const [center,setCenter]=useState<[number,number]>([W/2,H/2]);
+ const [center,setCenter]=useState<CameraPoint>(worldCenter);
  const [query,setQuery]=useState("");
- const [showLinked,setShowLinked]=useState(false);
+ const [searchOpen,setSearchOpen]=useState(false);
+ const [layersOpen,setLayersOpen]=useState(false);
+ const [publishedOnly,setPublishedOnly]=useState(false);
  const [showActors,setShowActors]=useState(true);
+ const [showTerrain,setShowTerrain]=useState(true);
+ const [showLabels,setShowLabels]=useState(true);
  const [hover,setHover]=useState("");
  const gesture=useRef<{x:number;y:number;cx:number;cy:number;dragged:boolean}|null>(null);
  const suppressClick=useRef(false);
- const go=useCallback((code:string)=>{
+ const viewport=viewportFor(...dimensions,zoom);
+ const camera=clampCenter(center,viewport);
+ const selected=countries.find(c=>c.iso2===countryCode);
+ const labelPriority=useMemo(()=>new Set([...(showActors?linkedCodes:[]),...(countryCode?[countryCode]:[])]),[showActors,countryCode]);
+ const displayedLabels=visibleMapLabels(mapLabels,zoom,camera,labelPriority);
+ const results=useMemo(()=>searchAtlas(countries,publicActors,query,publishedOnly),[query,publishedOnly]);
+ const reset=()=>{setZoom(1);setCenter(worldCenter);};
+ const go=useCallback((code:string,actorId="",focusMap=false)=>{
   const active=document.activeElement;
   previousFocus.current=active instanceof HTMLElement||active instanceof SVGElement?active:null;
-  setPopupCountry(code);
+  setCountryCode(code);setInitialActor(actorId);setPanelKey(n=>n+1);setSearchOpen(false);setQuery("");
+  if(focusMap){const label=mapLabels.find(l=>l.code===code);if(label){setZoom(2.5);setCenter([label.x,label.y]);}}
  },[]);
  const close=useCallback(()=>{
-  setPopupCountry("");
-  window.requestAnimationFrame(()=>previousFocus.current?.focus());
+  setCountryCode("");setInitialActor("");
+  window.requestAnimationFrame(()=>{if(previousFocus.current?.isConnected)previousFocus.current.focus();else searchInput.current?.focus();});
  },[]);
  useEffect(()=>{
   if(!mapStage.current||typeof ResizeObserver==="undefined")return;
   const observer=new ResizeObserver(entries=>{
-   if(entries[0])setMapDimensions([entries[0].contentRect.width,entries[0].contentRect.height]);
+   if(entries[0])setDimensions([entries[0].contentRect.width,entries[0].contentRect.height]);
   });
-  observer.observe(mapStage.current);
-  return ()=>observer.disconnect();
+  observer.observe(mapStage.current);return ()=>observer.disconnect();
  },[]);
- const displayedLabels=useMemo(()=>visibleMapLabels(mapLabels,zoom,center,showActors?linkedCodes:new Set<string>()),[zoom,center,showActors]);
- const selected=countries.find(c=>c.iso2===popupCountry);
- const capitalAliases:Record<string,string[]>={
-  MD:["Moldova","Chisinau"],CZ:["Czechia","Prague"],
-  PL:["Warsaw","Warszawa"],TR:["Ankara","Istanbul","İstanbul"],
-  US:["Washington","New York","Los Angeles"],GB:["London"],DE:["Berlin"],
-  FR:["Paris"],UA:["Kyiv","Kiev"],RU:["Moscow"],CN:["Beijing","Shanghai"],
-  JP:["Tokyo"],IT:["Rome"],ES:["Madrid"],IN:["New Delhi","Mumbai"],
-  CA:["Ottawa","Toronto"],AU:["Canberra","Sydney"],BR:["Brasilia","Brasília"],
-  AR:["Buenos Aires"],MX:["Mexico City"],EG:["Cairo"],SA:["Riyadh"],
-  IR:["Tehran"],KR:["Seoul"],ZA:["Pretoria","Johannesburg","Cape Town"],
-  NG:["Abuja","Lagos"],DZ:["Algiers"],ID:["Jakarta"],VN:["Hanoi"]
+ useEffect(()=>{
+  const outside=(e:PointerEvent)=>{
+   if(!searchBox.current?.contains(e.target as Node))setSearchOpen(false);
+   if(!layersBox.current?.contains(e.target as Node))setLayersOpen(false);
+  };
+  document.addEventListener("pointerdown",outside);
+  return ()=>document.removeEventListener("pointerdown",outside);
+ },[]);
+ useEffect(()=>{
+  const escape=(e:KeyboardEvent)=>{if(e.key==="Escape"){if(searchOpen)setSearchOpen(false);else if(layersOpen)setLayersOpen(false);else if(countryCode)close();}};
+  document.addEventListener("keydown",escape);
+  return ()=>document.removeEventListener("keydown",escape);
+ },[countryCode,close,searchOpen,layersOpen]);
+ const zoomBy=(amount:number)=>{
+  const next=Math.min(8,Math.max(1,zoom*amount));
+  setZoom(next);setCenter(clampCenter(camera,viewportFor(...dimensions,next)));
  };
- const matches=countries.filter(c=>
-  (!showLinked||linkedCodes.has(c.iso2))&&
-  (c.name.toLocaleLowerCase().includes(query.toLocaleLowerCase())||
-   c.region?.toLocaleLowerCase().includes(query.toLocaleLowerCase())||
-   c.subregion?.toLocaleLowerCase().includes(query.toLocaleLowerCase())||
-   capitalAliases[c.iso2]?.some(name=>name.toLocaleLowerCase().includes(query.toLocaleLowerCase()))||
-   c.iso2.toLowerCase()===query.toLowerCase()))
-  .slice(0,50);
- const zoomBy=(amount:number)=>{const next=Math.min(8,Math.max(1,zoom*amount));setZoom(next);setCenter(([x,y])=>[Math.max(W/(2*next),Math.min(W-W/(2*next),x)),Math.max(H/(2*next),Math.min(H-H/(2*next),y))]);};
- const pixelsPerUnit=Math.min(Math.max(1,mapDimensions[0])/(W/zoom),Math.max(1,mapDimensions[1])/(H/zoom));
- const approxKm=40075*(mapDimensions[0]<=640?115:165)/(W*pixelsPerUnit);
  const onPointerDown=(e:React.PointerEvent<SVGSVGElement>)=>{
   if(e.button!==0)return;
-  gesture.current={x:e.clientX,y:e.clientY,cx:center[0],cy:center[1],dragged:false};
+  gesture.current={x:e.clientX,y:e.clientY,cx:camera[0],cy:camera[1],dragged:false};
   suppressClick.current=false;
-  // A tap/click remains on the country path. Capturing immediately on the SVG
-  // would retarget the click to the parent and prevent the Country Popup opening.
  };
  const onPointerMove=(e:React.PointerEvent<SVGSVGElement>)=>{
   const start=gesture.current;if(!start)return;
   const dx=e.clientX-start.x,dy=e.clientY-start.y;
   if(!start.dragged&&Math.hypot(dx,dy)>6){
-   start.dragged=true;suppressClick.current=true;
-   if(e.currentTarget.setPointerCapture && !e.currentTarget.hasPointerCapture?.(e.pointerId))e.currentTarget.setPointerCapture(e.pointerId);
+   start.dragged=true;suppressClick.current=true;e.currentTarget.setPointerCapture(e.pointerId);
   }
-  if(!start.dragged)return;
-  const bounds=e.currentTarget.getBoundingClientRect();
-  if(!bounds.width||!bounds.height)return;
-  const scale=Math.max(W/bounds.width,H/bounds.height)/zoom;
-  setCenter([
-   Math.max(W/(2*zoom),Math.min(W-W/(2*zoom),start.cx-dx*scale)),
-   Math.max(H/(2*zoom),Math.min(H-H/(2*zoom),start.cy-dy*scale))
-  ]);
+  if(start.dragged)setCenter(clampCenter([start.cx-dx/viewport.scale,start.cy-dy/viewport.scale],viewport));
  };
  const onPointerUp=(e:React.PointerEvent<SVGSVGElement>)=>{
-  const dragged=gesture.current?.dragged??false;
-  suppressClick.current=dragged;
-  gesture.current=null;
-  if(e.currentTarget.hasPointerCapture?.(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);
+  suppressClick.current=gesture.current?.dragged??false;gesture.current=null;
+  if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);
  };
- return <section className="fusion-map-workspace" aria-label="Global cyber actor map">
-  <div ref={mapStage} className="fusion-atlas-stage"
-    aria-label="Interactive worldwide country intelligence map">
-   <svg viewBox={`${center[0]-W/(zoom*2)} ${center[1]-H/(zoom*2)} ${W/zoom} ${H/zoom}`}
-    preserveAspectRatio="xMidYMid meet"
-    className="rasat-map-svg"
-    role="group" aria-label="Interactive map of the world with selectable country boundaries and labels"
+ const approxKm=40075*100/(W*viewport.scale);
+ const mapFont=Math.max(2.5,12/viewport.scale);
+ const openSearch=()=>{setSearchOpen(true);searchInput.current?.focus();};
+ return <section className="rasat-atlas" aria-label="Global cyber actor map">
+  <div ref={mapStage} className="rasat-map-stage">
+   <svg viewBox={`${camera[0]-viewport.width/2} ${camera[1]-viewport.height/2} ${viewport.width} ${viewport.height}`}
+    preserveAspectRatio="xMidYMid meet" className="rasat-map-svg" role="group" aria-label="Interactive world map with selectable country boundaries"
     onPointerDown={onPointerDown} onPointerMove={onPointerMove} onPointerUp={onPointerUp}
-    onPointerCancel={e=>{gesture.current=null;suppressClick.current=false;if(e.currentTarget.hasPointerCapture?.(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}>
-    <rect x="0" y="0" width={W} height={H} fill="#081316" pointerEvents="none"/>
-    <g aria-hidden="true" pointerEvents="none" fill="#34443e">
-      {mapShapes.map(f=><path key={"terrain-"+f.id} d={f.path}/>)}
-    </g>
-    <image href="/api/rasat/atlas-texture"
-      x={0} y={0} width={W} height={H} preserveAspectRatio="none"
-      pointerEvents="none" className="fusion-atlas-satellite"/>
-    <g aria-hidden="true" pointerEvents="none" stroke="#817961" strokeOpacity=".08" strokeWidth={.35/zoom}>
-     {Array.from({length:11},(_,i)=><line key={`lon-${i}`} x1={i*W/10} y1="0" x2={i*W/10} y2={H}/>)}
-     {Array.from({length:7},(_,i)=><line key={`lat-${i}`} x1="0" y1={i*H/6} x2={W} y2={i*H/6}/>)}
+    onPointerCancel={e=>{gesture.current=null;suppressClick.current=false;if(e.currentTarget.hasPointerCapture(e.pointerId))e.currentTarget.releasePointerCapture(e.pointerId);}}>
+    <defs>
+      <linearGradient id="rasat-land" x1="0" x2="1" y1="0" y2="1"><stop stopColor="#303a3e"/><stop offset="1" stopColor="#20282c"/></linearGradient>
+    </defs>
+    <g aria-hidden="true" pointerEvents="none" fill="url(#rasat-land)">{mapShapes.map(f=><path key={"terrain-"+f.id} d={f.path}/>)}</g>
+    {showTerrain&&<image href="/api/rasat/atlas-texture" x={0} y={0} width={W} height={H} preserveAspectRatio="none" pointerEvents="none" className="rasat-map-terrain"/>}
+    <g aria-hidden="true" pointerEvents="none" stroke="#71808a" strokeOpacity=".15" strokeWidth=".6" vectorEffect="non-scaling-stroke">
+      {Array.from({length:13},(_,i)=><line key={"lon-"+i} x1={i*W/12} y1={0} x2={i*W/12} y2={H}/>)}
+      {Array.from({length:7},(_,i)=><line key={"lat-"+i} x1={0} y1={i*H/6} x2={W} y2={i*H/6}/>)}
     </g>
     <g strokeLinejoin="round">
      {mapShapes.map(f=>{
       const code=iso3to2.get(f.id);
-      const linked=code&&showActors?linkedCodes.has(code):false;
-      const chosen=Boolean(code&&code===popupCountry);
-      const actorCount=code&&showActors?(actorGroups[code]?.length??0):0;
-      return <path key={f.id} d={f.path}
-        className={`fusion-map-country ${chosen?"is-selected":linked?"has-intelligence":""}`}
-        fill={chosen?"rgba(167,115,57,.37)":actorCount?"rgba(190,110,65,.42)":linked?"rgba(104,92,63,.2)":"rgba(24,43,37,.12)"}
-        stroke={chosen?"#d7b37f":actorCount?"#e8a36d":linked?"#9c8966":"#9b8669"}
-        strokeWidth={(chosen?1.5:linked?0.81:0.68)/zoom} strokeOpacity={chosen?1:.63}
+      const linked=code&&showActors&&linkedCodes.has(code);
+      const chosen=Boolean(code&&code===countryCode);
+      return <path key={f.id} d={f.path} className={`rasat-map-country ${chosen?"is-selected":linked?"has-intelligence":""}`}
+        fill={chosen?"rgba(194,145,67,.28)":linked?"rgba(187,139,70,.20)":"rgba(24,30,34,.10)"}
+        stroke={chosen?"#f2c578":linked?"#d0aa69":"#788287"}
+        strokeWidth={chosen?1.7:linked?1.1:.7} strokeOpacity={chosen?1:.70} vectorEffect="non-scaling-stroke"
         role={code?"button":undefined} tabIndex={code?0:undefined}
-        aria-label={code?`${f.properties.name}: ${actorGroups[code]?.length??0} published actor profiles`:f.properties.name}
+        aria-label={code?`${f.properties.name}: ${actorGroups[code]?.length??0} published profiles`:f.properties.name}
         onMouseEnter={()=>setHover(f.properties.name)} onMouseLeave={()=>setHover("")}
         onFocus={()=>setHover(f.properties.name)} onBlur={()=>setHover("")}
         onKeyDown={e=>{if(code&&(e.key==="Enter"||e.key===" ")){e.preventDefault();go(code);}}}
         onClick={()=>{if(code&&!suppressClick.current)go(code);}}>
-        <title>{code?`${f.properties.name} · Open country actor profiles`:f.properties.name}</title>
+        <title>{f.properties.name}</title>
        </path>;
      })}
     </g>
-    <g aria-hidden="true" pointerEvents="none" className="fusion-atlas-ocean-labels">
-      {[
-       ["A R C T I C   O C E A N",725,25],
-       ["A T L A N T I C",370,200],["O C E A N",370,219],
-       ["P A C I F I C",84,230],["O C E A N",84,248],
-       ["I N D I A N",694,306],["O C E A N",694,324],
-       ["S O U T H E R N  O C E A N",485,452]
-      ].map(([label,x,y],i)=><text key={i} x={Number(x)} y={Number(y)}
-       fontSize={8.2/zoom} fill="#9baca9" opacity=".63"
-       textAnchor="middle" letterSpacing={2/zoom}>{label}</text>)}
-    </g>
-    <g aria-hidden="true" pointerEvents="none" className="fusion-map-labels">
-     {displayedLabels.map(label=><text key={label.code}
-       x={label.x} y={label.y} textAnchor="middle" dominantBaseline="middle"
-       fontSize={(label.area>1000?9.3:8.4)/zoom} letterSpacing={1.16/zoom}
-       stroke="#0c1617" strokeWidth={1.85/zoom} paintOrder="stroke"
-       fill={popupCountry===label.code?"#f4d8a9":"#d9d6cb"}
-       className="fusion-map-country-name">{label.label}</text>)}
-    </g>
-    {showActors&&<g pointerEvents="none" aria-hidden="true">{mapLabels.filter(l=>actorGroups[l.code]?.length).map(l=><g key={l.code} transform={`translate(${l.x},${l.y-13/zoom})`}><circle r={8/zoom} fill="#b86d40" stroke="#f4d8a9" strokeWidth={.8/zoom}/><text textAnchor="middle" dominantBaseline="central" fontSize={8/zoom} fill="white">{actorGroups[l.code].length}</text></g>)}</g>}
+    {showLabels&&<g aria-hidden="true" pointerEvents="none" className="rasat-ocean-labels">
+      {[["ARCTIC OCEAN",725,26],["ATLANTIC OCEAN",365,202],["PACIFIC OCEAN",78,234],["INDIAN OCEAN",690,316],["SOUTHERN OCEAN",480,452]].map(([label,x,y])=><text key={label} x={Number(x)} y={Number(y)} fontSize={mapFont*.78} fill="#8197a4" opacity=".65" textAnchor="middle" letterSpacing={mapFont*.24}>{label}</text>)}
+    </g>}
+    {showLabels&&<g aria-hidden="true" pointerEvents="none" className="rasat-country-labels">
+      {displayedLabels.map(label=><text key={label.code} x={label.x} y={label.y} textAnchor="middle" dominantBaseline="middle" fontSize={mapFont} letterSpacing={mapFont*.055} stroke="#10171a" strokeWidth={2/viewport.scale} paintOrder="stroke" fill={countryCode===label.code?"#ffdb9c":"#c5ced1"}>{label.label}</text>)}
+    </g>}
+    {showActors&&<g pointerEvents="none" aria-hidden="true">{mapLabels.filter(l=>actorGroups[l.code]?.length).map(l=><g key={l.code} transform={`translate(${l.x},${l.y-16/viewport.scale})`}><circle r={9/viewport.scale} fill="#a87b3b" stroke="#eac78b" strokeWidth={1/viewport.scale}/><text textAnchor="middle" dominantBaseline="central" fontSize={10/viewport.scale} fill="#fff">{actorGroups[l.code].length}</text></g>)}</g>}
    </svg>
-   <aside className="fusion-atlas-search" aria-label="Country quick search">
-    <svg aria-hidden="true" viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.5"><circle cx="10" cy="10" r="6"/><path d="m15 15 5 5"/></svg>
-    <input aria-label="Find a country or territory" value={query} onChange={e=>setQuery(e.target.value)}
-      placeholder="Search countries, regions, or cities..." maxLength={100}
-      className="fusion-atlas-search-input"/>
-    <button aria-label="Toggle countries with published profiles" title="Show only countries with published profiles"
-      type="button" onClick={()=>setShowLinked(v=>!v)} aria-pressed={showLinked}
-      className="fusion-atlas-filter-toggle">
-      <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" strokeWidth="1.4">
-       <path d="M4 7h16M4 17h16"/><circle cx="15" cy="7" r="2.5"/><circle cx="9" cy="17" r="2.5"/>
-      </svg>
-    </button>
-    {(query.trim()!==""||showLinked)&&<div className="fusion-atlas-results" aria-label="Country search results">
-     {matches.map(c=><button type="button" key={c.iso2} onClick={()=>{go(c.iso2);setShowLinked(false);}}
-      className="fusion-atlas-search-item"><span>{c.name}</span><span>{c.iso2}</span></button>)}
-     {matches.length===0&&<p className="rasat-search-empty">No matching countries.</p>}
-    </div>}
-   </aside>
-   <div className="fusion-atlas-compass" aria-hidden="true">
-    <svg viewBox="0 0 70 70" width="70" height="70">
-     <circle cx="35" cy="35" r="21" stroke="#a6b2ac" strokeWidth=".7" fill="none"/>
-     <circle cx="35" cy="35" r="14" stroke="#a6b2ac" strokeWidth=".5" fill="none"/>
-     <path d="M35 8 39 32 35 35 31 32Z M62 35 38 39 35 35 38 31Z M35 62 31 38 35 35 39 38Z M8 35 32 31 35 35 32 39Z"
-      fill="#afb5ac" opacity=".7"/>
-     <path d="M35 9V61M9 35H61" stroke="#d7d4c3" strokeWidth=".4"/>
-     <g fontSize="7" textAnchor="middle" fill="#d1d4c8" fontFamily="Georgia, serif">
-      <text x="35" y="6">N</text><text x="35" y="69">S</text><text x="65" y="37">E</text><text x="5" y="37">W</text>
-     </g>
-    </svg>
-   </div>
-   <div className="fusion-atlas-scale" aria-label="Approximate map scale at the equator">
-    <div className="fusion-atlas-scale-text"><span>0</span>
-     <span>{Math.round(approxKm*.32).toLocaleString("en-US")}</span>
-     <span>{Math.round(approxKm*.65).toLocaleString("en-US")}</span>
-     <span>{Math.round(approxKm).toLocaleString("en-US")} km</span></div>
-    <div className="fusion-atlas-scale-rule"/>
-   </div>
-   <div className="fusion-atlas-controls">
-    <div className="fusion-atlas-zoom">
-     <button type="button" aria-label="Zoom in" onClick={()=>zoomBy(1.3)}>+</button>
-     <button type="button" aria-label="Zoom out" onClick={()=>zoomBy(1/1.3)}>−</button>
+   <div className="rasat-map-top-tools">
+    <div className="rasat-tool-rail" ref={layersBox}>
+     <button type="button" aria-label="Reset world view" title="Reset world view" onClick={reset}><AtlasIcon name="map"/></button>
+     <button type="button" aria-label="Map layers" title="Map layers" aria-expanded={layersOpen} onClick={()=>{setLayersOpen(v=>!v);setSearchOpen(false);}}><AtlasIcon name="layers"/></button>
+     <button type="button" aria-label="Search map" title="Search map" onClick={openSearch}><AtlasIcon name="search"/></button>
+     {layersOpen&&<div className="rasat-layer-popover">
+      <h2>Map layers</h2>
+      <label><input type="checkbox" checked={showActors} onChange={e=>setShowActors(e.target.checked)}/> Published actors</label>
+      <label><input type="checkbox" checked={showTerrain} onChange={e=>setShowTerrain(e.target.checked)}/> Historical terrain</label>
+      <label><input type="checkbox" checked={showLabels} onChange={e=>setShowLabels(e.target.checked)}/> Geographic labels</label>
+     </div>}
     </div>
-    <button type="button" className="fusion-atlas-recenter" aria-label="Reset map view"
-      onClick={()=>{setZoom(1);setCenter([W/2,H/2]);}}>
-     <svg aria-hidden="true" viewBox="0 0 20 20" width="17" height="17" stroke="currentColor" fill="none" strokeWidth="1.2">
-      <circle cx="10" cy="10" r="6"/><circle cx="10" cy="10" r="2"/>
-      <path d="M10 0v4M10 16v4M0 10h4M16 10h4"/>
-     </svg>
-    </button>
+    <div className="rasat-map-search" ref={searchBox}>
+     <div className="rasat-search-field">
+      <AtlasIcon name="search" size={17}/>
+      <input ref={searchInput} aria-label="Search country or actor" value={query} onFocus={()=>{setSearchOpen(true);setLayersOpen(false);}} onChange={e=>{setQuery(e.target.value);setSearchOpen(true);}} placeholder="Search country or actor" maxLength={100}/>
+      {query&&<button type="button" aria-label="Clear search" onClick={()=>{setQuery("");openSearch();}}><AtlasIcon name="close" size={16}/></button>}
+     </div>
+     {searchOpen&&<div className="rasat-search-results" aria-label="Search results">
+      <label className="rasat-search-filter"><input type="checkbox" checked={publishedOnly} onChange={e=>setPublishedOnly(e.target.checked)}/> Published countries only</label>
+      {results.actorResults.length>0&&<><h3>Actors</h3>{results.actorResults.map(actor=><button type="button" key={actor.id} onClick={()=>go(actor.countryCode,actor.id,true)}><span>{actor.name}</span><small>{actor.countryCode}</small></button>)}</>}
+      {results.countryResults.length>0&&<><h3>Countries</h3>{results.countryResults.map(c=><button type="button" key={c.iso2} onClick={()=>go(c.iso2,"",true)}><span>{c.name}</span><small>{c.iso2}</small></button>)}</>}
+      {results.countryResults.length===0&&results.actorResults.length===0&&<p>No matching published entries or countries.</p>}
+     </div>}
+    </div>
    </div>
-   <span className="fusion-atlas-corner-status" aria-live="polite">{hover||selected?.name||""} · {Math.round(zoom*100)}%</span>
+   <div className="rasat-map-legend" aria-label="Map legend">
+    <span><i className="rasat-legend-published"/> Published profiles</span>
+    <span><i className="rasat-legend-empty"/> No published profiles</span>
+   </div>
+   <div className="rasat-map-footer"><span>Reported associations · not verified attribution</span><span className="rasat-map-hover" aria-live="polite">{hover||selected?.name||"World view"}</span></div>
+   <div className="rasat-map-controls">
+    <button type="button" aria-label="Zoom in" disabled={zoom>=8} onClick={()=>zoomBy(1.35)}>+</button>
+    <button type="button" aria-label="Zoom out" disabled={zoom<=1} onClick={()=>zoomBy(1/1.35)}>−</button>
+    <span>{Math.round(zoom*100)}%</span>
+    <button type="button" aria-label="Reset map view" title="Reset map view" onClick={reset}><AtlasIcon name="reset" size={18}/></button>
+   </div>
+   <div className="rasat-scale" aria-label="Approximate map scale at the equator"><span>≈ {Math.round(approxKm).toLocaleString("en-US")} km</span><i/></div>
   </div>
-  <div className="rasat-map-legend">
-    <button type="button" aria-pressed={showActors} onClick={()=>setShowActors(v=>!v)}>Actor layer</button>
-    <span><i className="rasat-map-dot"/> Published country associations</span>
-    <span>Unhighlighted countries: no published profiles, not an absence of cyber activity.</span>
-  </div>
-  {popupCountry&&selected&&<CountryActorPanel key={popupCountry} country={selected} actors={actorGroups[popupCountry]??[]} onClose={close}/>}
+  {selected&&<CountryActorPanel key={panelKey} country={selected} actors={actorGroups[countryCode]??[]} initialActorId={initialActor} onClose={close}/>}
  </section>;
 }

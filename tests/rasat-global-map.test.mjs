@@ -29,3 +29,30 @@ test("all published entries have explicit associations and sources",()=>{
   assert.equal(isPublicSource("javascript:alert(1)"),false);
   assert.equal(isPublicSource("https://example.com/public"),true);
 });
+
+
+import { viewportFor, clampCenter, WORLD_WIDTH, WORLD_HEIGHT } from "../app/systems/rasat/global-view/atlas-camera.ts";
+import { searchAtlas } from "../app/systems/rasat/global-view/atlas-search.ts";
+test("camera fits the world in both desktop and mobile layouts without distortion",()=>{
+  for(const [w,h] of [[1600,800],[1000,800],[390,740],[1920,600]]){
+    const viewport=viewportFor(w,h,1);
+    assert.ok(viewport.width>=WORLD_WIDTH-0.01);
+    assert.ok(viewport.height>=WORLD_HEIGHT-0.01);
+    assert.ok(Math.abs(viewport.width/viewport.height-w/h)<.001);
+    assert.deepEqual(clampCenter([0,0],viewport),[WORLD_WIDTH/2,WORLD_HEIGHT/2]);
+  }
+});
+test("zoomed camera stays inside world extent",()=>{
+  const viewport=viewportFor(1200,650,4);
+  const position=clampCenter([0,9999],viewport);
+  assert.equal(position[0],viewport.width/2);
+  assert.equal(position[1],WORLD_HEIGHT-viewport.height/2);
+});
+test("search prioritizes exact country aliases and supports reviewed actor aliases",()=>{
+  const fixture=[{id:"fixture",name:"Test actor",aliases:["Example alias"],countryCode:"MD"}];
+  assert.equal(searchAtlas(countries,fixture,"Russia",false).countryResults[0].iso2,"RU");
+  assert.equal(searchAtlas(countries,fixture,"Moldova",true).countryResults[0].iso2,"MD");
+  assert.equal(searchAtlas(countries,fixture,"Example alias",false).actorResults[0].id,"fixture");
+  assert.equal(searchAtlas(countries,fixture,"Russia",true).countryResults.length,0);
+  assert.equal(searchAtlas(countries,[],"",true).countryResults.length,0);
+});

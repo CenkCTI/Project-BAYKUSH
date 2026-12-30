@@ -11,7 +11,7 @@ export const metadata: Metadata = {
 export default function ReportPage() {
   return (
     <main className="site-main">
-      <Link className="back-link" href="/systems/rasat">← Back to RASAT</Link>
+      <Link className="back-link" href="/systems/rasat/reports">← Back to reports</Link>
       <section className="detail-hero">
         <p className="eyebrow">RASAT / BAYKUSH-INT-001 / VERSION 7</p>
         <h1 style={{ fontSize: "clamp(28px, 4vw, 46px)" }}>Microsoft 365 Outage-Themed Credential Phishing Campaign</h1>
@@ -26,3 +26,4 @@ export default function ReportPage() {
     </main>
   );
 }
+

@@ -4,12 +4,11 @@ import { notFound } from "next/navigation";
 import { modules } from "../../modules";
 import CitemDetail from "./citem-detail";
 import IntelNodeDetail from "./intel-node-detail";
-import { RasatGlobalMap } from "../rasat/global-view/global-map";
 
 type Props = { params: Promise<{ slug: string }> };
 export const dynamicParams = false;
 export function generateStaticParams() {
-  return modules.map(({ slug }) => ({ slug }));
+  return modules.filter(({ slug }) => slug !== "rasat").map(({ slug }) => ({ slug }));
 }
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
@@ -19,49 +18,26 @@ export async function generateMetadata({ params }: Props): Promise<Metadata> {
 export default async function SystemPage({ params }: Props) {
   const { slug } = await params;
   const system = modules.find((entry) => entry.slug === slug);
-  if (!system) notFound();
+  if (!system || slug === "rasat") notFound();
 
   return (
     <main className="site-main">
       <Link className="back-link" href="/#systems">← Back to ecosystem</Link>
       <section className="detail-hero">
         <p className="eyebrow">SYSTEM {system.number} / {system.label}</p>
-        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : system.name}{slug === "rasat" && <em> / Research</em>}</h1>
+        <h1>{slug === "intel-node" ? "BAYKUSH Intelligence Node" : system.name}</h1>
         <span className="status" data-planned={system.status === "PLANNED"}>{system.status}</span>
         {slug !== "citem" && slug !== "intel-node" && <p className="detail-lead">{system.purpose}</p>}
       </section>
-      {slug === "citem" ? <CitemDetail /> : slug === "intel-node" ? <IntelNodeDetail /> : slug === "rasat" ? (
-      <>
-      <section className="rasat-global-section" aria-labelledby="global-view-title">
-        <h2 id="global-view-title">Global Cyber Landscape</h2>
-        <p>Explore published cyber actor profiles by country, including reported associations, motivations, targeting and sources. This is a research catalogue, not a live attack feed.</p>
-        <RasatGlobalMap />
-      </section>
-      <section className="detail-panel" aria-labelledby="publication-title">
-        <p className="eyebrow">PUBLICATION ARCHIVE / 01</p>
-        <article>
-          <p className="eyebrow">BAYKUSH-INT-001 / CİTEM / VERSION 7</p>
-          <h2 id="publication-title">Microsoft 365 Outage-Themed Credential Phishing Campaign</h2>
-          <p>Analytical report · English · 8 pages · Reporting period: 12–17 November 2026</p>
-          <p><strong>Analytic confidence:</strong> Moderate</p>
-          <p>This report examines a phishing campaign exploiting the context of a genuine Microsoft 365 outage. The likely objective was credential theft; successful theft, account compromise and actor identity remain unconfirmed.</p>
-          <p>Includes technical analysis, 16 unverified indicators, MITRE ATT&amp;CK mappings, detection opportunities, incident response recommendations and intelligence gaps.</p>
-          <div style={{ display: "flex", flexWrap: "wrap", gap: 12 }}>
-            <Link className="repo-link" href="/systems/rasat/reports/baykush-int-001">View report (PDF) ↗</Link>
-            <a className="repo-link" href="/reports/BAYKUSH-INT-001-v7-EN.pdf" download>Download PDF ↓</a>
-          </div>
-        </article>
-      </section>
-      </>
-      ) : <>
+      {slug === "citem" ? <CitemDetail /> : slug === "intel-node" ? <IntelNodeDetail /> : <>
       <div className="detail-grid">
         <section className="detail-panel">
           <p className="eyebrow">CURRENT SCOPE</p>
-          <h2>{slug === "rasat" ? "Publication status" : "Documented capabilities"}</h2>
+          <h2>Documented capabilities</h2>
           {system.capabilities.length ? (
             <ul>{system.capabilities.map((item) => <li key={item}>{item}</li>)}</ul>
           ) : (
-            <p>{slug === "rasat" ? "The publication area is being prepared. No published report archive is claimed here." : "This system is a project concept. No operational capability is claimed yet."}</p>
+            <p>This system is a project concept. No operational capability is claimed yet.</p>
           )}
         </section>
         <section className="detail-panel roadmap-panel">
@@ -78,3 +54,4 @@ export default async function SystemPage({ params }: Props) {
     </main>
   );
 }
+
