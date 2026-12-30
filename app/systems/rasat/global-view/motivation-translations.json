@@ -250,5 +250,17 @@
   "Propaganda ve görünürlük": {
     "en": "Propaganda and visibility",
     "pl": "Propaganda i rozgłos"
+  },
+  "Siber sabotaj": {
+    "en": "Cyber sabotage",
+    "pl": "Sabotaż cybernetyczny"
+  },
+  "Kritik altyapı erişimi": {
+    "en": "Critical infrastructure access",
+    "pl": "Dostęp do infrastruktury krytycznej"
+  },
+  "Veri şantajı": {
+    "en": "Data extortion",
+    "pl": "Wymuszenia z użyciem danych"
   }
 }
