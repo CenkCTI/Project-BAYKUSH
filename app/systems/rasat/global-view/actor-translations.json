@@ -1,14 +1,16 @@
 {
   "ru-mummy-spider": {
     "en": {
-      "category": "Cybercrime",
-      "overview": "28 December 2026: current activity unconfirmed (medium confidence). Emotet returned after the 2021 law-enforcement operation; ESET documented activity in 2022–2023. No strong source confirms current operator activity; a monitoring gap does not prove inactivity. CISA lists it in a pro-Russian context, but origin and state links are uncertain. Monitor independently confirmed new Emotet campaigns.",
-      "techniques": "Historical malicious email and Emotet botnet"
+      "category": "Cybercrime / reported cluster",
+      "overview": "Financially motivated cluster tracked as TA542/Mealybug, associated with Emotet since 2014. Strategic objective: profit; tactical focus: information theft and malware distribution. CISA lists it in a Russia-aligned context, not proof of origin or sponsorship. ESET reported 2022–2023 spam campaigns mainly targeting Japan, Italy, Spain, Mexico and South Africa, with activity pausing in early April 2023. Emotet returned in November 2021 after the January 2021 takedown. Targets globally include organizations and individuals. Techniques: malicious email, Emotet botnet and third-party malware distribution. Current operators unconfirmed; lack of observations does not prove inactivity.",
+      "techniques": "malicious email, Emotet botnet and third-party malware distribution",
+      "targets": "Global, Japan, Italy, Spain, Mexico, South Africa; organizations and individuals"
     },
     "pl": {
-      "category": "Cyberprzestępczość",
-      "overview": "28 grudnia 2026: bieżąca aktywność niepotwierdzona (średni poziom pewności). Emotet powrócił po operacji organów ścigania w 2021 r.; ESET udokumentował aktywność w latach 2022–2023. Brak mocnego potwierdzenia aktualnej działalności operatorów nie dowodzi ich nieaktywności. CISA wskazuje kontekst prorosyjski, lecz pochodzenie i powiązania państwowe są niepewne. Należy monitorować niezależnie potwierdzone kampanie Emotet.",
-      "techniques": "Historyczne złośliwe wiadomości e-mail i botnet Emotet"
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Klaster motywowany finansowo, śledzony jako TA542/Mealybug, związany z Emotet od 2014 r. Cel strategiczny: zysk; cel taktyczny: kradzież informacji i dystrybucja malware. CISA wskazuje kontekst prorosyjski, nie dowód pochodzenia ani sponsoringu. ESET opisał kampanie spamowe z lat 2022–2023 kierowane głównie na Japonię, Włochy, Hiszpanię, Meksyk i RPA; na początku kwietnia 2023 r. aktywność ustała w telemetrii. Emotet powrócił w listopadzie 2021 r. po operacji ze stycznia 2021 r. Cele globalne: organizacje i osoby. Techniki: złośliwe e-maile, botnet Emotet i dystrybucja malware osób trzecich. Bieżąca działalność operatorów niepotwierdzona; brak obserwacji nie dowodzi nieaktywności.",
+      "techniques": "złośliwe e-maile, botnet Emotet i dystrybucja malware osób trzecich",
+      "targets": "Globalnie, Japonia, Włochy, Hiszpania, Meksyk, RPA; organizacje i osoby"
     }
   },
   "by-andromeda-spider": {
@@ -433,140 +435,168 @@
   },
   "ru-apt28-gru-85-ana-ozel-hizmet-merkezi": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "GRU Main Special Service Center (GTsSS/Unit 26165), APT active since at least 2004. Targets government, tourism/hospitality, research, civil society and other critical infrastructure. Industry reports describe credential collection through targeted phishing imitating security alerts and login pages, and domains mimicking social media and entertainment services. US government assesses use of Drovorub for espionage; US and UK assess large-scale distributed brute-force attempts against hundreds of public and private targets worldwide. CİTEM cites MITRE ATT&CK APT28; no separate source link in this record."
+      "category": "State-linked APT, MITRE G0007",
+      "overview": "State-linked APT, active since at least 2004; officially attributed to GRU Unit 26165. Strategic objectives are military and political intelligence, understanding adversary intentions and Western support for Ukraine; some historical operations involved political influence. April–September 2026 ESET telemetry documents Sednit activity; a May 2025 NSA advisory documented espionage targeting Western logistics and technology entities supporting Ukraine. Targets: Ukraine, NATO, Europe and the US; government, defence, logistics, transport, technology, research and civil society. Techniques: targeted phishing, credential theft and intelligence collection. Active during the 2026 reporting period; individual outcomes are not necessarily public.",
+      "techniques": "targeted phishing, credential theft and intelligence collection",
+      "targets": "Ukraine, NATO, Europe, US; government, defence, logistics, transport, technology, research, civil society"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "Główne Centrum Służb Specjalnych GRU (GTsSS/jednostka 26165), APT aktywna od co najmniej 2004 r. Cele: administracja, turystyka i hotelarstwo, badania, organizacje obywatelskie i inna infrastruktura krytyczna. Raporty branżowe opisują pozyskiwanie danych logowania przez ukierunkowany phishing naśladujący alerty bezpieczeństwa i strony logowania oraz domeny imitujące media społecznościowe i rozrywkę. USA ocenia użycie Drovorub w szpiegostwie; USA i Wielka Brytania oceniają rozproszone próby brute force wobec setek celów publicznych i prywatnych. CİTEM wskazuje MITRE ATT&CK APT28; brak odrębnego linku źródłowego."
+      "category": "APT powiązana z państwem · G0007",
+      "overview": "APT powiązana z rosyjskim wywiadem wojskowym, aktywna co najmniej od 2004 r.; oficjalnie przypisana jednostce GRU 26165. Cele strategiczne: wywiad wojskowy i polityczny, rozpoznanie zamiarów przeciwników i zachodniego wsparcia dla Ukrainy; część historycznych operacji dotyczyła wpływu politycznego. ESET odnotował działalność Sednit w kwietniu–wrześniu 2026 r.; komunikat NSA z maja 2025 r. udokumentował szpiegostwo wobec zachodnich firm logistycznych i technologicznych wspierających Ukrainę. Cele: Ukraina, NATO, Europa i USA; administracja, obronność, logistyka, transport, technologia, badania i społeczeństwo obywatelskie. Techniki: ukierunkowany phishing, kradzież danych uwierzytelniających i zbieranie informacji. Aktywność w okresie raportowania 2026; skutki poszczególnych operacji nie zawsze są jawne.",
+      "techniques": "ukierunkowany phishing, kradzież danych uwierzytelniających i zbieranie informacji",
+      "targets": "Ukraina, NATO, Europa, USA; administracja, obronność, logistyka, transport, technologia, badania, społeczeństwo obywatelskie"
     }
   },
   "ru-apt29-dis-istihbarat-servisi": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "Russian Foreign Intelligence Service (SVR) operates an APT targeting critical infrastructure since at least 2008. Combines initial compromise with covert activity, cross-platform malware (GoldMax, TrailBlazer) and lateral movement using stolen credentials and browser cookies against privileged cloud accounts. US, Canada and UK assessed SVR responsibility for the SolarWinds Orion supply-chain compromise and associated campaign affecting US government, infrastructure and private sector. No separate current-status assessment or source URL in CİTEM."
+      "category": "State-linked APT, MITRE G0016",
+      "overview": "State-linked APT, active since at least 2008 and officially attributed to Russia's SVR. Strategic objective: long-term foreign policy, diplomatic, defence and technology intelligence; tactical focus: access to sensitive networks and accounts. Check Point documented renewed phishing against European diplomatic entities on 15 April 2025. The 2020 SolarWinds compromise was officially attributed to SVR in 2021. Targets: Europe, NATO and the US; government, diplomacy, research, think tanks and technology. Techniques: spearphishing, supply-chain compromise, cloud identity abuse and espionage. Activity documented in 2025; no independent new 2026 incident confirmed in this review, which does not establish inactivity.",
+      "techniques": "spearphishing, supply-chain compromise, cloud identity abuse and espionage",
+      "targets": "Europe, NATO, US; government, diplomacy, research, think tanks, technology"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "Rosyjska Służba Wywiadu Zagranicznego (SVR) prowadzi APT wymierzoną w infrastrukturę krytyczną od co najmniej 2008 r. Łączy początkowe przejęcie z ukrytą aktywnością, wieloplatformowym malware (GoldMax, TrailBlazer) i przemieszczaniem się w sieci z użyciem skradzionych danych logowania i ciasteczek wobec uprzywilejowanych kont chmurowych. USA, Kanada i Wielka Brytania oceniły odpowiedzialność SVR za naruszenie łańcucha dostaw SolarWinds Orion i kampanię wobec administracji, infrastruktury i sektora prywatnego USA. Brak odrębnej aktualnej oceny aktywności lub linku źródłowego w CİTEM."
+      "category": "APT powiązana z państwem · G0016",
+      "overview": "Państwowa grupa APT działająca co najmniej od 2008 r., oficjalnie przypisana rosyjskiej SWR. Cel strategiczny: długoterminowy wywiad dotyczący polityki zagranicznej, dyplomacji, obronności i technologii; cel taktyczny: dostęp do wrażliwych sieci i kont. Check Point opisał 15 kwietnia 2025 r. wznowioną kampanię phishingową wobec europejskiej dyplomacji. Atak SolarWinds z 2020 r. oficjalnie przypisano SWR w 2021 r. Cele: Europa, NATO i USA; administracja, dyplomacja, badania, think tanki i technologia. Techniki: spearphishing, kompromitacja łańcucha dostaw, nadużycia tożsamości w chmurze i szpiegostwo. Aktywność potwierdzona w 2025 r.; brak niezależnie potwierdzonego nowego incydentu w 2026 r. nie oznacza nieaktywności.",
+      "techniques": "spearphishing, kompromitacja łańcucha dostaw, nadużycia tożsamości w chmurze i szpiegostwo",
+      "targets": "Europa, NATO, USA; administracja, dyplomacja, badania, think tanki, technologia"
     }
   },
   "ru-apt44-gru-ana-ozel-teknolojiler-merkezi": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "GRU Main Center for Special Technologies. Operations targeted NATO countries, Western government and military organizations, and critical infrastructure including energy. Notable for disruption and destruction through DDoS and wipers, sometimes disguised as ransomware or hacktivism. Indirect harm outside primary targets can arise; secondary and tertiary effects were sometimes disregarded or unknown. Original CİTEM excerpt provides no separate current-status assessment or source link."
+      "category": "State-linked APT, MITRE G0034",
+      "overview": "State-linked APT tracked since at least 2009, officially attributed to GRU Unit 74455. Combines espionage, sabotage and influence in support of Russian military and security objectives; seeks to reduce adversaries' operational capacity and collect intelligence. Ukraine's SSSCIP reported social engineering against IT professionals by the Sandworm subcluster UAC-0145 on 12 August 2026. Historical cases include Ukrainian power-sector incidents and 2017 NotPetya, with global collateral business and logistics disruption. Targets: Ukraine, NATO, Georgia and global spillover; energy, government, defence, logistics and critical infrastructure. Techniques: espionage, service disruption, wipers and information operations. Active in the 2026 reporting period; subcluster attribution must remain specific.",
+      "techniques": "espionage, service disruption, wipers and information operations",
+      "targets": "Ukraine, NATO, Georgia; global spillover; energy, government, defence, logistics, critical infrastructure"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "Główne Centrum Technologii Specjalnych GRU. Operacje wymierzone w państwa NATO, zachodnie instytucje rządowe i wojskowe oraz infrastrukturę krytyczną, w tym energię. Charakterystyczne zakłócenia i niszczenie poprzez DDoS i wipery, czasem maskowane jako ransomware lub haktywizm. Możliwe szkody poza głównymi celami; skutki wtórne i trzeciorzędne bywały pomijane lub nieznane. Fragment CİTEM nie zawiera odrębnej aktualnej oceny ani linku źródłowego."
+      "category": "APT powiązana z państwem · G0034",
+      "overview": "APT śledzona co najmniej od 2009 r., oficjalnie przypisana jednostce GRU 74455. Łączy szpiegostwo, sabotaż i operacje wpływu na rzecz rosyjskich celów wojskowych i bezpieczeństwa; dąży do osłabienia zdolności operacyjnych przeciwnika i pozyskiwania informacji. Ukraińska SSSCIP 12 sierpnia 2026 r. opisała socjotechnikę wobec specjalistów IT prowadzoną przez podklaster Sandworm UAC-0145. Historyczne przykłady to ataki na ukraińską energetykę i NotPetya z 2017 r., który wywołał globalne zakłócenia działalności i logistyki. Cele: Ukraina, NATO, Gruzja i skutki globalne; energetyka, administracja, obronność, logistyka i infrastruktura krytyczna. Techniki: szpiegostwo, zakłócenia usług, wipery i operacje informacyjne. Aktywność w okresie raportowania 2026; atrybucję podklastrów należy zachować odrębnie.",
+      "techniques": "szpiegostwo, zakłócenia usług, wipery i operacje informacyjne",
+      "targets": "Ukraina, NATO, Gruzja; skutki globalne; energetyka, administracja, obronność, logistyka, infrastruktura krytyczna"
     }
   },
   "ru-berserk-bear-federal-guvenlik-servisi": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "Russian FSB (successor to KGB) has conducted cyber operations against energy, aviation, government and military personnel, private and cybersecurity organizations and journalists. Reports describe criminal hackers tasked with espionage who also conducted independent ransomware and phishing. Of three FSB-related industry clusters, US and UK formally attributed only BERSERK BEAR. Historically targeted Western Europe and North America, regional government, energy, transport, defense industry, water and wastewater. Reported methods include exploitation of exposed systems, brute force and compromised infrastructure. No separate recent operation or source link recorded."
+      "category": "State-linked APT, MITRE G0035 (related cluster)",
+      "overview": "Russia-linked FSB Center 16 activity cluster; related Dragonfly activity dates to at least 2010 (MITRE G0035). Strategic objectives are intelligence collection and potential access to critical sectors; access alone does not establish sabotage. The FBI's 20 August 2025 warning described Center 16 targeting network devices and critical infrastructure, explicitly distinguishing Berserk Bear and Dragonfly as separate but related clusters. Targets: US, UK, Western Europe, North America; energy, water, transport, aviation, defence and government. Techniques: network compromise, supply-chain intrusion, targeted phishing and espionage. Related FSB activity documented in 2025; specific new 2026 cluster operation unconfirmed.",
+      "techniques": "network compromise, supply-chain intrusion, targeted phishing and espionage",
+      "targets": "US, UK, Western Europe, North America; energy, water, transport, aviation, defence, government"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "Rosyjska FSB (następca KGB) prowadziła operacje przeciw energetyce, lotnictwu, personelowi rządowemu i wojskowemu, prywatnym organizacjom i firmom cyberbezpieczeństwa oraz dziennikarzom. Raporty wskazują przestępców wykonujących zadania szpiegowskie, którzy niezależnie prowadzili ransomware i phishing. Spośród trzech klastrów branżowych związanych z FSB USA i Wielka Brytania formalnie przypisały jedynie BERSERK BEAR. Historyczne cele w Europie Zachodniej i Ameryce Północnej: władze regionalne, energia, transport, przemysł obronny, woda i ścieki. Zgłaszane metody obejmują wykorzystanie podatnych systemów, brute force i przejętą infrastrukturę. Brak odrębnej daty niedawnej operacji lub linku źródłowego."
+      "category": "APT powiązana z państwem · G0035",
+      "overview": "Klaster działań powiązany z Centrum 16 rosyjskiej FSB; działalność pokrewnego Dragonfly sięga co najmniej 2010 r. (MITRE G0035). Cele strategiczne: wywiad i potencjalny dostęp do sektorów krytycznych; sam dostęp nie dowodzi sabotażu. FBI 20 sierpnia 2025 r. ostrzegło przed działaniami Centrum 16 wobec urządzeń sieciowych i infrastruktury krytycznej, rozróżniając Berserk Bear i Dragonfly jako odrębne, powiązane klastry. Cele: USA, Wielka Brytania, Europa Zachodnia i Ameryka Północna; energetyka, woda, transport, lotnictwo, obronność i administracja. Techniki: kompromitacja sieci i łańcucha dostaw, ukierunkowany phishing i szpiegostwo. Powiązana aktywność FSB w 2025 r.; nowa operacja konkretnego klastra w 2026 r. niepotwierdzona.",
+      "techniques": "kompromitacja sieci i łańcucha dostaw, ukierunkowany phishing i szpiegostwo",
+      "targets": "USA, Wielka Brytania, Europa Zachodnia, Ameryka Północna; energetyka, woda, transport, lotnictwo, obronność, administracja"
     }
   },
   "ru-gamaredon-group-aqua-blizzard": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "MITRE G0047, active since at least 2013, attributed by Ukraine to FSB Center 18. Assessed operating location occupied Crimea (not a political status assertion). Primary target Ukraine: government, military, law enforcement, judiciary and NGOs. 29 December 2026: active with reduced volume, high confidence for ESET-covered period. Heavy 2025 activity; mid-May–September 2026 telemetry declined but new tools and Turla cooperation observed. Reason for decline unknown; monitor targeting, volume and cooperation.",
-      "techniques": "Historical spearphishing, malware, theft of sensitive data and files",
-      "targets": "Primarily Ukraine; government, military, law enforcement, judiciary and NGOs"
+      "category": "State-linked APT, MITRE G0047",
+      "overview": "APT tracked since at least 2013 (MITRE G0047), attributed by Ukraine to FSB Center 18; suspected operations from occupied Crimea do not imply a territorial sovereignty claim. Strategic objective: intelligence on Ukraine's military, politics and security; tactical focus: sensitive information. Targets: Ukraine's government, military, law enforcement, justice and NGOs. ESET observed lower activity between mid-May and September 2026 but continued collaboration with Turla and new tools. Active during that period, high confidence; cause of decline unclear. Techniques: targeted phishing, spyware and data collection.",
+      "techniques": "targeted phishing, spyware and data collection",
+      "targets": "Ukraine; government, military, law enforcement, justice, NGOs"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "MITRE G0047, aktywna od co najmniej 2013 r., Ukraina przypisuje ją Centrum 18 FSB. Oceniane miejsce operacji to okupowany Krym (nie twierdzenie o statusie politycznym). Główny cel Ukraina: administracja, wojsko, policja, sądownictwo i NGO. 29 grudnia 2026 r.: aktywna, mniejsza skala, wysoka pewność dla okresu objętego przez ESET. Intensywna aktywność w 2025 r.; spadek w telemetrii od połowy maja do września 2026 r., lecz nowe narzędzia i współpraca z Turla. Powód spadku nieznany; monitorować cele, skalę i współpracę.",
-      "techniques": "Historyczny spearphishing, malware, kradzież danych wrażliwych i plików",
-      "targets": "Głównie Ukraina; administracja, wojsko, policja, sądownictwo i NGO"
+      "category": "APT powiązana z państwem · G0047",
+      "overview": "APT śledzona co najmniej od 2013 r. (MITRE G0047), przypisana przez Ukrainę Centrum 18 FSB; podejrzenie działalności z okupowanego Krymu nie oznacza uznania roszczeń terytorialnych. Cel strategiczny: wywiad o ukraińskim wojsku, polityce i bezpieczeństwie; cel taktyczny: dostęp do wrażliwych informacji. Cele: ukraińska administracja, wojsko, organy ścigania, wymiar sprawiedliwości i NGO. ESET odnotował spadek aktywności od połowy maja do września 2026 r., lecz dalszą współpracę z Turlą i nowe narzędzia. Aktywność w tym okresie z wysoką pewnością; przyczyna spadku niejasna. Techniki: ukierunkowany phishing, oprogramowanie szpiegowskie i zbieranie danych.",
+      "techniques": "ukierunkowany phishing, oprogramowanie szpiegowskie i zbieranie danych",
+      "targets": "Ukraina; administracja, wojsko, organy ścigania, wymiar sprawiedliwości, NGO"
     }
   },
   "ru-scully-spider": {
     "en": {
-      "category": "Cybercrime",
-      "overview": "28 December 2026: DanaBot malware ecosystem returned (high confidence); operator continuity medium/low. After May 2025 law-enforcement operation, Lumen reported DanaBot return in November 2025. DOJ announced allegations of a Russia-based criminal organization, not a conviction. Same operators or successful 2026 attacks unconfirmed. Monitor new campaigns and operator links.",
-      "techniques": "Historical financial malware and information theft"
+      "category": "Cybercrime / reported cluster",
+      "overview": "Financially motivated cybercrime cluster associated with DanaBot. Strategic objective: fraud and revenue from criminal infrastructure; tactical focus: theft of financial and identity data. US DOJ announced charges on 22 May 2025 alleging Russia-based DanaBot operators and global victimization; charges are not convictions or proof of state sponsorship. A recorded Lumen report describes DanaBot returning in November 2025; operator continuity is unconfirmed. Targets: global organizations, individuals and financial services. Techniques: financial malware, information theft and criminal botnet access. New 2026 operational success not confirmed.",
+      "techniques": "financial malware, information theft and criminal botnet access",
+      "targets": "Global; financial services, organizations and individuals"
     },
     "pl": {
-      "category": "Cyberprzestępczość",
-      "overview": "28 grudnia 2026 r.: powrót ekosystemu DanaBot (wysoka pewność); ciągłość operatorów średnia/niska. Po operacji organów ścigania w maju 2025 r. Lumen odnotował powrót DanaBot w listopadzie 2025 r. DOJ ogłosił zarzuty dotyczące organizacji przestępczej w Rosji, nie wyrok. Tożsamość operatorów i skuteczne ataki w 2026 r. niepotwierdzone. Monitorować nowe kampanie i powiązania.",
-      "techniques": "Historyczne malware finansowe i kradzież informacji"
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Klaster cyberprzestępczy związany z DanaBot i motywowany finansowo. Cel strategiczny: oszustwa i dochody z infrastruktury przestępczej; cel taktyczny: kradzież danych finansowych i tożsamości. DOJ 22 maja 2025 r. ogłosił zarzuty dotyczące rzekomych operatorów z Rosji i ofiar na świecie; zarzuty nie są wyrokiem ani dowodem sponsoringu państwowego. Raport Lumen zapisany w CİTEM opisuje powrót DanaBot w listopadzie 2025 r.; ciągłość operatorów niepotwierdzona. Cele: globalne organizacje, osoby i usługi finansowe. Techniki: malware finansowe, kradzież informacji i dostęp przez botnet. Nowy sukces operacyjny w 2026 r. niepotwierdzony.",
+      "techniques": "malware finansowe, kradzież informacji i dostęp przez botnet",
+      "targets": "Globalnie; usługi finansowe, organizacje i osoby"
     }
   },
   "ru-star-blizzard-coldriver": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "MITRE G1033; UK NCSC and partners assess FSB Center 18 link almost certainly. MITRE records activity from 2019, GTIG phishing tracking from 2015. Targets US, UK, other NATO and neighboring states; government, defense, academia, think tanks, NGOs and policy experts. Active in 2026 with high confidence for that period. Mandiant's 17 November 2026 report introduced COLD RELIC and US organization incidents in late 2025/2026; exact 2026 dates unpublished. Monitor confirmed targeting and vendor naming.",
-      "techniques": "Historical spearphishing, credential theft, impersonation, cloud account compromise",
-      "targets": "USA, UK, other NATO and Russia's neighbors; government, defense, academia, think tanks, NGOs and policy experts"
+      "category": "State-linked APT, MITRE G1033",
+      "overview": "State-linked APT (MITRE G1033), assessed by UK NCSC and partners as almost certainly linked to FSB Center 18. GTIG has tracked phishing since 2015; MITRE records activity since at least 2019. Strategic objective: politically and strategically relevant intelligence for Russia, with potential information influence; tactical focus is account compromise and information gathering. Mandiant reported linked cloud intrusions at separate US organizations in late 2025 and 2026 on 17 November 2026; exact incident dates undisclosed. Targets: US, UK, NATO and Russia's neighbours; government, defence, academia, think tanks and civil society. Active in 2026, high confidence. Techniques: targeted phishing, impersonation, account compromise and espionage.",
+      "techniques": "targeted phishing, impersonation, account compromise and espionage",
+      "targets": "US, UK, NATO, Russia's neighbours; government, defence, academia, think tanks, civil society"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "MITRE G1033; NCSC Wielkiej Brytanii i partnerzy oceniają powiązanie z Centrum 18 FSB jako niemal pewne. MITRE odnotowuje działalność od 2019 r., GTIG śledzi phishing od 2015 r. Cele w USA, Wielkiej Brytanii, innych państwach NATO i sąsiadach Rosji: administracja, obronność, akademia, think tanki, NGO i eksperci polityczni. Aktywna w 2026 r., wysoka pewność dla tego okresu. Raport Mandiant z 17 listopada 2026 r. wprowadził nazwę COLD RELIC i opisał incydenty w organizacjach USA z końca 2025 i 2026 r.; dokładne daty nieopublikowane. Monitorować potwierdzone cele i nazewnictwo dostawców.",
-      "techniques": "Historyczny spearphishing, kradzież danych logowania, podszywanie się, przejęcia kont chmurowych",
-      "targets": "USA, Wielka Brytania, inne państwa NATO i sąsiedzi Rosji; administracja, obronność, akademia, think tanki, NGO i eksperci polityczni"
+      "category": "APT powiązana z państwem · G1033",
+      "overview": "Państwowa grupa APT (MITRE G1033), według NCSC i partnerów niemal na pewno powiązana z Centrum 18 FSB. GTIG śledzi phishing od 2015 r.; MITRE podaje aktywność od co najmniej 2019 r. Cel strategiczny: informacje o znaczeniu politycznym i strategicznym dla Rosji oraz potencjalny wpływ informacyjny; cel taktyczny: kompromitacja kont i pozyskiwanie informacji. Mandiant 17 listopada 2026 r. opisał powiązane włamania do chmury w dwóch organizacjach amerykańskich pod koniec 2025 i w 2026 r.; dokładne daty incydentów niejawne. Cele: USA, Wielka Brytania, NATO i sąsiedzi Rosji; administracja, obronność, nauka, think tanki i społeczeństwo obywatelskie. Aktywność w 2026 r. z wysoką pewnością. Techniki: ukierunkowany phishing, podszywanie się, kompromitacja kont i szpiegostwo.",
+      "techniques": "ukierunkowany phishing, podszywanie się, kompromitacja kont i szpiegostwo",
+      "targets": "USA, Wielka Brytania, NATO, sąsiedzi Rosji; administracja, obronność, nauka, think tanki, społeczeństwo obywatelskie"
     }
   },
   "ru-temp-veles-rusya-savunma-bakanligi-kimya-ve-mekanik-merkezi-bilimsel-arastirma-enstitusu": {
     "en": {
-      "category": "State-linked actor",
-      "overview": "TsNIIKhM (Central Scientific Research Institute of Chemistry and Mechanics), according to its own website a Russian Ministry of Defense research institution. Associated actors developed destructive industrial control system malware. The CİTEM record contains no current activity assessment or direct source link."
+      "category": "State-linked APT / ICS, MITRE G0088",
+      "overview": "Critical-infrastructure cluster associated with Russia's defence-linked TsNIIKhM; XENOTIME overlaps with this tracking label (MITRE G0088). Publicly documented in the 2017 TRITON compromise of a Middle Eastern refinery's industrial safety systems; MITRE describes a suspected related IT-access campaign in 2019. Strategic objective assessed as obtaining capability to disrupt industrial operations; intent and actual effect are distinct. A 2022 US indictment concerns historical activity, not a conviction or new attack. Targets: Middle East and US; oil and gas, energy and industrial control. Techniques: unauthorized ICS access and safety-system manipulation. Current operator activity unconfirmed.",
+      "techniques": "unauthorized ICS access and safety-system manipulation",
+      "targets": "Middle East, US; oil and gas, energy, industrial control systems"
     },
     "pl": {
-      "category": "Aktor powiązany z państwem",
-      "overview": "TsNIIKhM (Centralny Naukowo-Badawczy Instytut Chemii i Mechaniki), według własnej strony instytut badawczy rosyjskiego Ministerstwa Obrony. Powiązani aktorzy opracowali niszczące malware dla systemów sterowania przemysłowego. Zapis CİTEM nie zawiera aktualnej oceny aktywności ani bezpośredniego linku źródłowego."
+      "category": "APT powiązana z państwem · G0088",
+      "overview": "Klaster infrastruktury krytycznej powiązany z rosyjskim instytutem TsNIIKhM podlegającym resortowi obrony; XENOTIME to częściowo pokrywająca się nazwa (MITRE G0088). Udokumentowany w 2017 r. w incydencie TRITON dotyczącym systemów bezpieczeństwa rafinerii na Bliskim Wschodzie; MITRE opisuje podejrzewaną powiązaną kampanię dostępu do IT z 2019 r. Oceniany cel strategiczny: uzyskanie zdolności zakłócania procesów przemysłowych; zamiar i rzeczywiste skutki są odrębne. Amerykański akt oskarżenia z 2022 r. dotyczy historycznych działań, nie wyroku ani nowego ataku. Cele: Bliski Wschód i USA; ropa, gaz, energetyka i systemy sterowania. Techniki: nieuprawniony dostęp do ICS i manipulacja systemami bezpieczeństwa. Bieżąca aktywność operatorów niepotwierdzona.",
+      "techniques": "nieuprawniony dostęp do ICS i manipulacja systemami bezpieczeństwa",
+      "targets": "Bliski Wschód, USA; ropa i gaz, energetyka, systemy sterowania przemysłowego"
     }
   },
   "ru-the-coomingproject": {
     "en": {
-      "category": "Cybercrime / extortion",
-      "overview": "Extortion group using publication or threats to publish stolen data; leak site launched August 2021. 28 December 2026: probably inactive (low/medium confidence). A 2023 report described inactive communication channel; no more recent reliable evidence found. CISA includes it in a pro-Russia context; operator origin and state connection unconfirmed. Monitor credible re-emergence or verified attacks."
+      "category": "Cybercrime / reported cluster",
+      "overview": "Data-extortion cybercrime group with a leak site launched in August 2021. Strategic objective: financial gain; tactical objective: extortion through disclosure threats. CISA lists it in a Russia-aligned context, not proof of physical origin or state sponsorship. Recorded Future reported in February 2023 that its communication channel was inactive; this is not an attack date. Reliable target geography, sectors and last attack date are unknown. Probably inactive (low-to-medium confidence); no strong new operational evidence found. Technique: data leaks and extortion threats.",
+      "techniques": "data leaks and extortion threats"
     },
     "pl": {
-      "category": "Cyberprzestępczość / wymuszenia",
-      "overview": "Grupa wymuszająca pieniądze poprzez publikację skradzionych danych lub groźby publikacji; strona wycieków uruchomiona w sierpniu 2021 r. 28 grudnia 2026 r.: prawdopodobnie nieaktywna (niska/średnia pewność). Raport z 2023 r. wskazał nieaktywny kanał komunikacji; brak nowszego wiarygodnego dowodu. CISA wymienia ją w kontekście prorosyjskim; pochodzenie operatorów i więzi państwowe niepotwierdzone. Monitorować wiarygodny powrót lub zweryfikowane ataki."
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Grupa cyberprzestępcza zajmująca się wymuszeniami, której serwis wycieków uruchomiono w sierpniu 2021 r. Cel strategiczny: zysk; cel taktyczny: wymuszenie płatności groźbą ujawnienia danych. CISA wskazuje kontekst prorosyjski, nie dowód pochodzenia ani sponsoringu państwowego. Recorded Future w lutym 2023 r. podał, że kanał komunikacji nie był aktywny; nie jest to data ataku. Wiarygodne kraje i sektory celów oraz data ostatniego ataku nieznane. Prawdopodobnie nieaktywna (niska–średnia pewność); brak nowych mocnych dowodów. Technika: wycieki i groźby ujawnienia danych.",
+      "techniques": "wycieki i groźby ujawnienia danych"
     }
   },
   "ru-the-xaknet-team": {
     "en": {
-      "category": "Hacktivists / reported cluster",
-      "overview": "28 December 2026: current activity unclear (medium confidence). Mandiant April 2024 linked some claimed operations to APT44. LevelBlue attributed 19 December 2024 Ukrainian incident to XakNet; SBU named Russian military intelligence links, not XakNet. Google 2026 refers to it as a historical persona. Current operations and physical origin unconfirmed; monitor independent attribution, channels and scope of state links.",
-      "techniques": "Historical data leaks and public claims; do not attribute every incident to the state"
+      "category": "Hacktivism / related persona",
+      "overview": "Pro-Russian hacktivist persona documented in 2022 in the context of the war in Ukraine. Mandiant assessed coordination with APT44 with moderate confidence, not universal attribution or proof of physical origin. Strategic objective assessed as pro-Russian influence and pressure; tactical focus on public leaks and claiming operations. Ukraine's government and critical infrastructure are reported targets. LevelBlue linked a December 2024 Ukrainian incident to XakNet; the SBU reported Russian intelligence involvement without naming XakNet. Current 2026 activity unconfirmed; claims alone do not prove success. Techniques: public leaks, attack claims and influence.",
+      "techniques": "public leaks, attack claims and influence",
+      "targets": "Ukraine; government, critical infrastructure"
     },
     "pl": {
-      "category": "Haktywiści / zgłaszany klaster",
-      "overview": "28 grudnia 2026 r.: aktualna aktywność niejasna (średnia pewność). Mandiant w kwietniu 2024 r. powiązał część deklarowanych operacji z APT44. LevelBlue przypisał ukraiński incydent z 19 grudnia 2024 r. XakNet; SBU wskazała rosyjski wywiad wojskowy, nie XakNet. Google w 2026 r. opisuje historyczną personę. Aktualne operacje i fizyczne pochodzenie niepotwierdzone; monitorować niezależną atrybucję, kanały i zakres relacji państwowych.",
-      "techniques": "Historyczne wycieki i publiczne deklaracje; nie przypisywać wszystkich zdarzeń państwu"
+      "category": "Haktywizm / powiązana persona",
+      "overview": "Prorosyjska persona haktywistyczna udokumentowana w 2022 r. w kontekście wojny w Ukrainie. Mandiant ocenił koordynację z APT44 ze średnią pewnością; nie oznacza to atrybucji wszystkich działań ani dowodu pochodzenia. Oceniany cel strategiczny: prorosyjski wpływ i wywieranie presji; cel taktyczny: publikowanie wycieków i przyznawanie się do operacji. Raportowane cele: ukraińska administracja i infrastruktura krytyczna. LevelBlue powiązał incydent z grudnia 2024 r. z XakNet; SBU wskazała rosyjski wywiad bez wymienienia XakNet. Aktywność w 2026 r. niepotwierdzona; deklaracje nie dowodzą sukcesu. Techniki: publiczne wycieki, deklaracje ataków i wpływ.",
+      "techniques": "publiczne wycieki, deklaracje ataków i wpływ",
+      "targets": "Ukraina; administracja, infrastruktura krytyczna"
     }
   },
   "ru-turla-secret-blizzard": {
     "en": {
-      "category": "State-linked APT",
-      "overview": "MITRE G0010, linked to FSB Center 16, documented since at least 2004. Global targets include NATO governments, Ukraine and foreign diplomatic missions in Moscow; government, diplomacy, defense, research and education. 29 December 2026: active, high confidence for 2026. ESET reports Gamaredon cooperation April–September 2026; Microsoft issued technical research 11 December 2026 (not a new attack date). Monitor new independent incidents, diplomatic targeting and cooperation.",
-      "techniques": "Historical spearphishing, strategic website compromise, malware and long-term espionage access",
-      "targets": "Worldwide; NATO governments, Ukraine and foreign diplomatic missions in Moscow; government, diplomacy, defense, research and education"
+      "category": "State-linked APT, MITRE G0010",
+      "overview": "State-linked APT (MITRE G0010) associated with FSB Center 16, documented since at least 2004. Strategic objective: long-term intelligence on foreign governments and diplomacy; tactical focus: persistent access and data collection. Targets: global, NATO, Ukraine and foreign diplomatic missions in Moscow; government, diplomacy, defence, research and education. ESET reported cooperation with Gamaredon in April–September 2026. A Microsoft technical publication on 11 December 2026 is not a new attack date. Active during the 2026 reporting period, high confidence. Techniques: targeted phishing, spyware, persistent access and data collection.",
+      "techniques": "targeted phishing, spyware, persistent access and data collection",
+      "targets": "Global, NATO, Ukraine, foreign missions in Moscow; government, diplomacy, defence, research, education"
     },
     "pl": {
-      "category": "APT powiązana z państwem",
-      "overview": "MITRE G0010, powiązana z Centrum 16 FSB, udokumentowana od co najmniej 2004 r. Cele globalne: rządy NATO, Ukraina i zagraniczne placówki dyplomatyczne w Moskwie; administracja, dyplomacja, obronność, badania i edukacja. 29 grudnia 2026 r.: aktywna, wysoka pewność dla 2026 r. ESET opisuje współpracę z Gamaredon w kwietniu–wrześniu 2026 r.; Microsoft opublikował badanie techniczne 11 grudnia 2026 r. (nie data nowego ataku). Monitorować niezależne incydenty, cele dyplomatyczne i współpracę.",
-      "techniques": "Historyczny spearphishing, przejęcia strategicznych witryn, malware i długotrwały dostęp szpiegowski",
-      "targets": "Globalnie; rządy NATO, Ukraina i zagraniczne placówki dyplomatyczne w Moskwie; administracja, dyplomacja, obronność, badania i edukacja"
+      "category": "APT powiązana z państwem · G0010",
+      "overview": "Państwowa grupa APT (MITRE G0010) powiązana z Centrum 16 FSB, udokumentowana od co najmniej 2004 r. Cel strategiczny: długoterminowy wywiad o zagranicznych rządach i dyplomacji; cel taktyczny: trwały dostęp i zbieranie danych. Cele: globalne, NATO, Ukraina i zagraniczne placówki dyplomatyczne w Moskwie; administracja, dyplomacja, obronność, badania i edukacja. ESET opisał współpracę z Gamaredonem w kwietniu–wrześniu 2026 r. Publikacja techniczna Microsoftu z 11 grudnia 2026 r. nie jest datą nowego ataku. Aktywność w okresie raportowania 2026 z wysoką pewnością. Techniki: ukierunkowany phishing, oprogramowanie szpiegowskie, trwały dostęp i zbieranie danych.",
+      "techniques": "ukierunkowany phishing, oprogramowanie szpiegowskie, trwały dostęp i zbieranie danych",
+      "targets": "Globalnie, NATO, Ukraina, zagraniczne placówki w Moskwie; administracja, dyplomacja, obronność, badania, edukacja"
     }
   },
   "ru-wizard-spider": {
     "en": {
-      "category": "Cybercrime",
-      "overview": "28 December 2026: fragmented; continuity unclear. High confidence in historical Russian association, medium for current structure. IBM 2023 documented post-Conti ecosystem ties. EU sanctions rationale dated 11 May 2026 describes evolution, not a specific new attack. Successor groups are not automatically WIZARD SPIDER. Monitor independent actor attribution and organizational continuity.",
-      "techniques": "Historical TrickBot botnet and ransomware ecosystem; targeting Ukraine"
+      "category": "Cybercrime / reported cluster",
+      "overview": "Russia-linked financial cybercrime ecosystem associated with TrickBot and Conti since 2016. Strategic objective: illicit profit; tactical focus: fraud and extortion through access to data and systems. Targets: global organizations including Ukraine; finance, government and private sector. IBM documented post-Conti fragmentation and activity of individual factions in 2023. The EU sanctions entry recorded for 11 May 2026 is not a new attack date. Original group continuity and new 2026 operations unconfirmed. Techniques: TrickBot botnet, ransomware, data theft and extortion. Successor groups must not automatically be attributed to WIZARD SPIDER.",
+      "techniques": "TrickBot botnet, ransomware, data theft and extortion",
+      "targets": "Global, Ukraine; financial services, government, private sector"
     },
     "pl": {
-      "category": "Cyberprzestępczość",
-      "overview": "28 grudnia 2026 r.: rozdrobniona, ciągłość niejasna. Wysoka pewność historycznego powiązania z Rosją, średnia dla obecnej struktury. IBM w 2023 r. opisał relacje ekosystemu po Conti. Uzasadnienie sankcji UE z 11 maja 2026 r. opisuje rozwój, nie konkretny nowy atak. Grup sukcesorskich nie należy automatycznie uznawać za WIZARD SPIDER. Monitorować niezależne atrybucje i ciągłość organizacyjną.",
-      "techniques": "Historyczny botnet TrickBot i ekosystem ransomware; cele w Ukrainie"
+      "category": "Cyberprzestępczość / raportowany klaster",
+      "overview": "Powiązany z Rosją ekosystem cyberprzestępczy TrickBot/Conti, dokumentowany od 2016 r. Cel strategiczny: nielegalny zysk; cel taktyczny: oszustwa i wymuszenia za pomocą dostępu do danych i systemów. Cele: organizacje na świecie, w tym w Ukrainie; finanse, administracja i sektor prywatny. IBM w 2023 r. opisał rozpad po Conti oraz aktywność poszczególnych frakcji. Zapis sankcyjny UE z 11 maja 2026 r. nie jest datą nowego ataku. Ciągłość pierwotnej grupy i nowe operacje w 2026 r. niepotwierdzone. Techniki: botnet TrickBot, ransomware, kradzież danych i wymuszenia. Następców nie należy automatycznie przypisywać WIZARD SPIDER.",
+      "techniques": "botnet TrickBot, ransomware, kradzież danych i wymuszenia",
+      "targets": "Globalnie, Ukraina; usługi finansowe, administracja, sektor prywatny"
     }
   },
   "rs-bia": {
