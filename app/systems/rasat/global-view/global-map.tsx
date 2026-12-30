@@ -4,7 +4,7 @@ import { useCallback,useEffect,useMemo,useRef,useState } from "react";
 import countries from "./countries.json";
 import world from "./world-110m.json";
 import { MAP_WIDTH, MAP_HEIGHT, geometryPath, getWorldLabels, visibleMapLabels, type WorldFeature } from "./world-map-labels";
-import { publicActors,groupActors } from "./public-actors";
+import { publicActors,groupActors,UNASSIGNED_COUNTRY_CODE } from "./public-actors";
 import { CountryActorPanel } from "./country-actor-panel";
 import { AtlasIcon } from "./atlas-icon";
 import { clampCenter, viewportFor, type CameraPoint, type CameraMode } from "./atlas-camera";
@@ -19,7 +19,9 @@ const features=world.features as WorldFeature[];
 const mapShapes=features.map(f=>({...f,path:geometryPath(f.geometry)}));
 const mapLabels=getWorldLabels(features,countryLookup);
 const actorGroups=groupActors(publicActors);
-const linkedCodes=new Set(Object.keys(actorGroups));
+const linkedCodes=new Set(Object.keys(actorGroups).filter(code=>code!==UNASSIGNED_COUNTRY_CODE));
+const unassignedCountry={iso2:UNASSIGNED_COUNTRY_CODE,iso3:"",name:"Unassigned profiles",region:"No recorded country",subregion:null};
+const searchCountries=[...countries,...(actorGroups[UNASSIGNED_COUNTRY_CODE]?.length?[unassignedCountry]:[])];
 const worldCenter:CameraPoint=[W/2,H/2];
 
 // CİTEM Fusion geometry; strictly public, reviewed records only.
@@ -48,10 +50,10 @@ export function RasatGlobalMap(){
  const suppressClick=useRef(false);
  const viewport=viewportFor(...dimensions,zoom,cameraMode);
  const camera=clampCenter(center,viewport);
- const selected=countries.find(c=>c.iso2===countryCode);
+ const selected=searchCountries.find(c=>c.iso2===countryCode);
  const labelPriority=useMemo(()=>new Set([...(showActors?linkedCodes:[]),...(countryCode?[countryCode]:[])]),[showActors,countryCode]);
  const displayedLabels=visibleMapLabels(mapLabels,zoom,camera,labelPriority);
- const results=useMemo(()=>searchAtlas(countries,publicActors,query,publishedOnly),[query,publishedOnly]);
+ const results=useMemo(()=>searchAtlas(searchCountries,publicActors,query,publishedOnly),[query,publishedOnly]);
  const reset=()=>{setZoom(1);setCenter(worldCenter);};
  const go=useCallback((code:string,actorId="",focusMap=false)=>{
   const active=document.activeElement;
@@ -170,9 +172,9 @@ export function RasatGlobalMap(){
       {query&&<button type="button" aria-label="Clear search" onClick={()=>{setQuery("");openSearch();}}><AtlasIcon name="close" size={16}/></button>}
      </div>
      {searchOpen&&<div className="rasat-search-results" aria-label="Search results">
-      <label className="rasat-search-filter"><input type="checkbox" checked={publishedOnly} onChange={e=>setPublishedOnly(e.target.checked)}/> Published countries only</label>
-      {results.actorResults.length>0&&<><h3>Actors</h3>{results.actorResults.map(actor=><button type="button" key={actor.id} onClick={()=>go(actor.countryCode,actor.id,true)}><span>{actor.name}</span><small>{actor.countryCode}</small></button>)}</>}
-      {results.countryResults.length>0&&<><h3>Countries</h3>{results.countryResults.map(c=><button type="button" key={c.iso2} onClick={()=>go(c.iso2,"",true)}><span>{c.name}</span><small>{c.iso2}</small></button>)}</>}
+      <label className="rasat-search-filter"><input type="checkbox" checked={publishedOnly} onChange={e=>setPublishedOnly(e.target.checked)}/> Profiles only</label>
+      {results.actorResults.length>0&&<><h3>Actors</h3>{results.actorResults.map(actor=><button type="button" key={actor.id} onClick={()=>go(actor.countryCode,actor.id,true)}><span>{actor.name}</span><small>{actor.countryCode===UNASSIGNED_COUNTRY_CODE?"Unassigned":actor.countryCode}</small></button>)}</>}
+      {results.countryResults.length>0&&<><h3>Countries</h3>{results.countryResults.map(c=><button type="button" key={c.iso2} onClick={()=>go(c.iso2,"",true)}><span>{c.name}</span><small>{c.iso2===UNASSIGNED_COUNTRY_CODE?"Unassigned":c.iso2}</small></button>)}</>}
       {results.countryResults.length===0&&results.actorResults.length===0&&<p>No matching published entries or countries.</p>}
      </div>}
     </div>
@@ -180,6 +182,7 @@ export function RasatGlobalMap(){
    <div className="rasat-map-legend" aria-label="Map legend">
     <span><i className="rasat-legend-published"/> Published profiles</span>
     <span><i className="rasat-legend-empty"/> No published profiles</span>
+    {!!actorGroups[UNASSIGNED_COUNTRY_CODE]?.length&&<button type="button" className="rasat-unassigned-link" onClick={()=>go(UNASSIGNED_COUNTRY_CODE)}>{actorGroups[UNASSIGNED_COUNTRY_CODE].length} unassigned profiles</button>}
    </div>
    <div className="rasat-map-footer"><span>Reported associations · not verified attribution</span><span className="rasat-map-hover" aria-live="polite">{hover||selected?.name||"World view"}</span></div>
    <div className="rasat-map-controls">

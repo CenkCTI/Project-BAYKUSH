@@ -2,7 +2,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
-import { publicActors } from "./global-view/public-actors";
+import { publicActors, UNASSIGNED_COUNTRY_CODE } from "./global-view/public-actors";
 
 const root = "/systems/rasat";
 const links = [
@@ -10,7 +10,7 @@ const links = [
   { href: root + "/reports", label: "Reports" },
   { href: root + "/methodology", label: "Methodology" },
 ];
-const countryCount = new Set(publicActors.map(actor => actor.countryCode)).size;
+const countryCount = new Set(publicActors.map(actor => actor.countryCode).filter(code => code !== UNASSIGNED_COUNTRY_CODE)).size;
 
 export function RasatNavigation() {
   const pathname = usePathname();

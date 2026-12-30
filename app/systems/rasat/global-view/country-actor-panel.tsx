@@ -1,6 +1,6 @@
 "use client";
 import { useEffect, useRef, useState } from "react";
-import { isPublicSource, type PublicActor } from "./public-actors";
+import { isPublicSource, UNASSIGNED_COUNTRY_CODE, type PublicActor } from "./public-actors";
 import { AtlasIcon } from "./atlas-icon";
 
 type Country = { iso2: string; name: string; region: string | null };
@@ -30,7 +30,7 @@ export function CountryActorPanel({ country, actors, initialActorId="", onClose 
   return <aside className="rasat-country-panel" aria-labelledby="rasat-country-title">
     <header className="rasat-panel-header">
       <div>
-        <span className="rasat-panel-region">{country.region||"Country or territory"} <span> / </span> {country.iso2}</span>
+        <span className="rasat-panel-region">{country.region||"Country or territory"} <span> / </span> {country.iso2===UNASSIGNED_COUNTRY_CODE?"Unassigned":country.iso2}</span>
         <h2 id="rasat-country-title">{displayNames[country.iso2]||country.name}</h2>
         <p>{actors.length} published cyber actor {actors.length===1?"profile":"profiles"}</p>
       </div>
@@ -47,7 +47,7 @@ export function CountryActorPanel({ country, actors, initialActorId="", onClose 
         <span className="rasat-panel-region">{selected.category}</span>
         <h3 ref={detailTitle} tabIndex={-1}>{selected.name}</h3>
         {selected.aliases.length>0&&<p className="rasat-aliases">{selected.aliases.join(" · ")}</p>}
-        <p>{selected.description}</p>
+        <p className="rasat-actor-description">{selected.description}</p>
         <dl>
           <dt>Reported association</dt><dd>{selected.association}</dd>
           <dt>Motivations</dt><dd>{selected.motivations.join(" · ")||"Not established"}</dd>
@@ -60,6 +60,7 @@ export function CountryActorPanel({ country, actors, initialActorId="", onClose 
           <dt>Last reviewed</dt><dd>{selected.reviewedOn}</dd>
         </dl>
         <h4>Sources</h4>
+        {selected.sources.length===0&&<p>No direct source links recorded in the CİTEM profile.</p>}
         <ul className="rasat-source-list">{selected.sources.filter(s=>isPublicSource(s.url)).map(s=><li key={s.url}><a href={s.url} target="_blank" rel="noopener noreferrer">{s.title} ↗</a></li>)}</ul>
       </section>:actors.length===0?<Empty icon="actors" title="No profiles published" message="This country has no entries in the public catalogue."/>:
         <section className="rasat-actor-list">
@@ -72,7 +73,7 @@ export function CountryActorPanel({ country, actors, initialActorId="", onClose 
       {view==="sources"&&(sourceMap.size===0?<Empty icon="source" title="No sources published" message="Sources appear here when reviewed public profiles are added."/>:
         <ul className="rasat-source-list">{Array.from(sourceMap.values()).map(source=><li key={source.url}><a href={source.url} target="_blank" rel="noopener noreferrer">{source.title} ↗</a></li>)}</ul>)}
     </div>
-    <footer className="rasat-panel-footer">Country association is not proof of physical origin, state sponsorship or malicious activity.</footer>
+    <footer className="rasat-panel-footer">Imported CİTEM research; source claims have not been independently reverified for this catalogue. Country association is not proof of physical origin, state sponsorship or malicious activity.</footer>
   </aside>;
 }
 

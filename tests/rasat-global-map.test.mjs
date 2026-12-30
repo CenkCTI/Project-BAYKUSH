@@ -1,7 +1,7 @@
 import test from "node:test";
 import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
-import { publicActors, groupActors, isPublicSource } from "../app/systems/rasat/global-view/public-actors.ts";
+import { publicActors, groupActors, isPublicSource, UNASSIGNED_COUNTRY_CODE } from "../app/systems/rasat/global-view/public-actors.ts";
 import { geometryPath, getWorldLabels, visibleMapLabels, MAP_WIDTH, MAP_HEIGHT } from "../app/systems/rasat/global-view/world-map-labels.ts";
 const load = name => JSON.parse(readFileSync(new URL("../app/systems/rasat/global-view/"+name,import.meta.url),"utf8"));
 const countries=load("countries.json"), world=load("world-110m.json");
@@ -19,12 +19,12 @@ test("grouping does not duplicate or mix country profiles",()=>{
   const groups=groupActors([b,a]);
   assert.deepEqual(groups.RU,[a]);assert.deepEqual(groups.MD,[b]);assert.equal(groups.BY,undefined);
 });
-test("all published entries have explicit associations and sources",()=>{
+test("all catalogue entries have an explicit association or unassigned status and valid recorded source links",()=>{
   const codes=new Set(countries.map(c=>c.iso2)), ids=new Set();
   for(const actor of publicActors){
-    assert.ok(codes.has(actor.countryCode));assert.ok(!ids.has(actor.id));ids.add(actor.id);
+    assert.ok(codes.has(actor.countryCode)||actor.countryCode===UNASSIGNED_COUNTRY_CODE);assert.ok(!ids.has(actor.id));ids.add(actor.id);
     for(const key of ["name","category","description","association","activityStatus","lastObserved","lastOperation","reviewedOn"]) assert.ok(actor[key]?.trim(),key);
-    assert.ok(actor.sources.length>0);assert.ok(actor.sources.every(s=>s.title.trim()&&isPublicSource(s.url)));
+    assert.ok(Array.isArray(actor.sources));assert.ok(actor.sources.every(s=>s.title.trim()&&isPublicSource(s.url)));
   }
   assert.equal(isPublicSource("javascript:alert(1)"),false);
   assert.equal(isPublicSource("https://example.com/public"),true);
@@ -66,4 +66,17 @@ test("fill mode covers the entire canvas and still permits geographic panning",(
   const viewport=viewportFor(1000,800,1,"fill");
   assert.ok(clampCenter([0,240],viewport)[0]<WORLD_WIDTH/2);
   assert.ok(clampCenter([960,240],viewport)[0]>WORLD_WIDTH/2);
+});
+
+test("CİTEM snapshot includes mapped and unassigned profiles without falsely assigning a country",()=>{
+  const groups=groupActors(publicActors);
+  assert.ok(publicActors.length>=64);
+  assert.ok(groups.RU.some(a=>a.name==="MUMMY SPIDER"));
+  for (const name of ["Killnet","SALTY SPIDER","SMOKEY SPIDER"]) {
+    assert.ok(groups[UNASSIGNED_COUNTRY_CODE].some(a=>a.name===name));
+  }
+  assert.ok(groups.UA.length>=10);
+  assert.ok(groups.BY.length>=5);
+  assert.ok(groups.RU.length>=13);
+  assert.equal(searchAtlas(countries,publicActors,"Winter Vivern",true).actorResults[0].countryCode,"BY");
 });

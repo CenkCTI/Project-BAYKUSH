@@ -107,3 +107,7 @@
   .rasat-atlas:has(.rasat-country-panel) .rasat-map-legend,.rasat-atlas:has(.rasat-country-panel) .rasat-scale,.rasat-atlas:has(.rasat-country-panel) .rasat-map-controls { visibility:hidden; }
 }
 @media(prefers-reduced-motion:reduce) { .rasat-map-country { transition:none; } }
+
+.rasat-actor-description { white-space: pre-line; }
+.rasat-unassigned-link { background: transparent; padding: 3px 0 0; border: 0; color: var(--atlas-gold); cursor: pointer; font: inherit; text-align: left; }
+.rasat-unassigned-link:hover { text-decoration: underline; }
